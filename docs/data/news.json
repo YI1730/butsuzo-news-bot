@@ -1,6 +1,37 @@
 {
-  "last_updated": "2026-11-29T03:11:45.485962+09:00",
+  "last_updated": "2026-11-29T03:54:46.605481+09:00",
   "items": [
+    {
+      "id": "e007c5965d94",
+      "title": "ホーム｜MOTOCLE - GooBike",
+      "url": "https://goobike.com/motocle/detail/145008",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-29T03:54:45.451019+09:00",
+      "published_at": "2026-11-28T08:50:56+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: バイク売買サイトのトップページで仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-29T03:57:07+09:00",
+        "score_version": 8
+      }
+    },
     {
       "id": "c9292ac61fe5",
       "title": "西国第七番 岡寺 (@okadera3307) on X - Howl.Link",
@@ -12968,37 +12999,6 @@
         "score_version": 8,
         "page_checked": true,
         "page_date": "2026-11-26"
-      }
-    },
-    {
-      "id": "f76a6efce021",
-      "title": "小型ロボットと長崎散策！ 県内外のオーナーらが交流…企画者「ロボットとの暮らしや観光楽しめる街に」 - 長崎新聞ホームページ",
-      "url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=a52223f795004ad5b230f9377edc11d8",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-27T16:12:01.177493+09:00",
-      "published_at": "2026-11-26T12:00:00+09:00",
-      "image_url": "https://wcdb.nagasaki-np.co.jp/public/images/a52223f795004ad5b230f9377edc11d8/kd-nagasaki-20261126115957-8c216e16b8869a7c22a6bbbeedab27bc1234522b0b0afd525bcbeb1c72fb2379_large.jpg",
-      "description": "小型ロボットと一緒に長崎市内を散策する集いの話を耳にした。どんなロボットや愛好家たちが集まるのだろう。気になって訪ねてみると、ロボットを「癒やしの存在」「心の支え」「家族」として迎え入れ、日々愛情を注…",
-      "search_query": "\"興福寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 小型ロボットの散策イベントで仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-11-27T16:14:23+09:00",
-        "score_version": 8
       }
     },
     {
