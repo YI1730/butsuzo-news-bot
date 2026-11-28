@@ -1,6 +1,36 @@
 {
-  "last_updated": "2026-11-29T01:11:55.094969+09:00",
+  "last_updated": "2026-11-29T02:11:43.714234+09:00",
   "items": [
+    {
+      "id": "c9292ac61fe5",
+      "title": "西国第七番 岡寺 (@okadera3307) on X - Howl.Link",
+      "url": "https://t.co/wr3WVB7WXL",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-29T02:11:41.470804+09:00",
+      "published_at": "2026-11-28T18:01:16+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "X投稿の一覧ページで内容不明。仏像の具体情報なく速報価値も判断できない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-29T02:13:58+09:00",
+        "score_version": 8
+      }
+    },
     {
       "id": "3c1fd1a9903d",
       "title": "「安全・安心・快適な利用を」金沢駅の自動改札機が5メートル移設 改札内の混雑解消へ - ｄメニューニュース",
@@ -12968,36 +12998,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-11-27T16:14:23+09:00",
-        "score_version": 8
-      }
-    },
-    {
-      "id": "2f61f68e9ec6",
-      "title": "高島屋、120万円の体験「福袋」が2027年に登場。その驚愕の内容とは。スマホを封印して世界遺産へ - ハフポスト",
-      "url": "https://www.huffingtonpost.jp/entry/story_jp_6afe6fa0e4b0976dc49f8360",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-27T16:12:00.701273+09:00",
-      "published_at": "2026-11-26T12:12:49+09:00",
-      "image_url": "https://img.huffingtonpost.com/asset/6b0790c41800001808d996a4.jpeg?ops=1200_630",
-      "description": "1組2人で120万円。高島屋が発表した体験型福袋には、どんな内容が詰まっているのでしょうか。気になる中身と応募方法を紹介します。",
-      "search_query": "特別公開 (寺 OR 仏)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "高島屋の福袋宣伝で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-27T16:14:32+09:00",
         "score_version": 8
       }
     },
