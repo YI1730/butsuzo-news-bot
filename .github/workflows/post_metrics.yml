@@ -1,0 +1,54 @@
+name: Post Metrics (score review)
+
+# @butsuzolink の投稿ごとの反応（表示回数・いいね・リポストなど）を記録し、月 1 回「点数と実際の反応」を突き合わせる。
+# 結果は非公開リポジトリ（post_metrics.json・score_review/YYYY-MM.md）に置く。
+# X API: 自分の投稿の読み取り 1 件 $0.001（owned reads）。月 250 件ほどなら月 $0.25 前後。
+on:
+  schedule:
+    - cron: "40 18 * * 0"   # 毎週月曜 3:40（日本時間）: 投稿から 7〜14 日たった投稿の反応を記録
+    - cron: "50 19 15 * *"  # 毎月 16 日 4:50（日本時間）: 先月の投稿の振り返りを作る
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "collect（反応を記録）または report（振り返りを作る）"
+        default: collect
+      month:
+        description: "report のときの対象月（YYYY-MM、空なら先月）"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout private data
+        uses: actions/checkout@v4
+        with:
+          repository: YI1730/butsuzo-private
+          ssh-key: ${{ secrets.PRIVATE_REPO_SSH_KEY }}
+          path: private
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Record or report
+        env:
+          X_API_KEY:             ${{ secrets.X_API_KEY }}
+          X_API_SECRET:          ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN:        ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          PRIVATE_DIR: private
+          MODE: ${{ inputs.mode || (github.event.schedule == '50 19 15 * *' && 'report' || 'collect') }}
+          MONTH: ${{ inputs.month }}
+        run: python tools/record_post_metrics.py "$MODE" $MONTH
+      - name: Save
+        run: |
+          cd private
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A post_metrics.json score_review 2>/dev/null || true
+          git diff --staged --quiet || { git commit -q -m "post metrics" && git push -q; }

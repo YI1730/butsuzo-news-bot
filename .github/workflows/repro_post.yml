@@ -1,0 +1,32 @@
+name: Repro Post (manual)
+
+# 採点・投稿文の決まりを変えたときの再現テスト。news.json の 1 件を取得直後の状態に戻して採点・投稿文を作り直し、
+# ログに表示する（news.json は書き換えない）。費用は 1 回 数セント。
+on:
+  workflow_dispatch:
+    inputs:
+      news_id:
+        description: "news.json の記事 ID"
+        required: true
+      minutes:
+        description: "取得からの経過分（下限点の判定に使う）"
+        default: "95"
+
+permissions:
+  contents: read
+
+jobs:
+  repro:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NEWS_ID: ${{ inputs.news_id }}
+          MINUTES: ${{ inputs.minutes }}
+        run: python tools/repro_post.py "$NEWS_ID" "$MINUTES"

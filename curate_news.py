@@ -63,9 +63,22 @@ POST_FORMAT = 7
 #      指定・特別公開の告知は 48 時間まで経過時間で減点しない
 #   8: 経過時間の減点を AI からシステム（time_penalty）に移し、速報（breaking）は 12h −5・24h −10・48h −20、
 #      日もちする情報（durable: 雑誌特集・展覧会告知・調査修理成果・新指定・特別公開告知）は 72h まで減点なし・以後最大 −10
-SCORE_VERSION = 8
+#   9: 仏像が主役の公開・展示か（is_buddha_main）を答えさせ、公式サイトの第一報 × 優先寺院の下限（OFFICIAL_FIRST_FLOOR）を追加。
+#      会場（place）は公式の「場所」「会場」欄から取る
+SCORE_VERSION = 9
 NEW_DESIGNATION_FLOOR = 85       # 仏像の新指定の下限点（配信から FLOOR_HOURS 時間以内・重複でない場合）
 NEW_DESIGNATION_FLOOR_HOURS = 72
+# 反応が特に高い寺院（SCORE_SYSTEM の「優先寺院」と同じ並び。プロンプトにもこの一覧を埋め込む）
+PRIORITY_TEMPLES = (
+    "三十三間堂", "興福寺", "東大寺", "唐招提寺", "永観堂", "清水寺", "六波羅蜜寺", "薬師寺", "浄瑠璃寺", "秋篠寺",
+    "室生寺", "長谷寺", "東福寺", "伏見稲荷", "広隆寺", "仁和寺", "新薬師寺", "法隆寺", "中宮寺", "南禅寺",
+)
+# 公式サイトの第一報 × 優先寺院 × 仏像が主役の公開・展示は、取得から 72 時間はこの点を下回らせない
+# （2026-11 東福寺の古佛特別展: 82 点だったが反応が大きかった。代表の承認済み）
+OFFICIAL_FIRST_FLOOR = 90
+OFFICIAL_FIRST_FLOOR_HOURS = 72
+OFFICIAL_FIRST_CATEGORIES = {"秘仏・御開帳・特別公開", "展覧会"}
+OFFICIAL_FIRST_MIN_AI = 70       # AI の点（経過時間の減点前）がこれ未満なら持ち上げない（終了済み・仏像が脇役などの誤判定よけ）
 
 PWA_URL = "https://yi1730.github.io/butsuzo-news-bot/"
 TARGET_SOURCES = {"google_news", "official_site", "kaicho_info", "exhibition"}  # official_site は watch_sites.py
@@ -151,6 +164,10 @@ is_buddha_designation: 記事の主題が「仏像（仏像・神像・仏教彫
 （国宝・重要文化財・都道府県・市町村のどの指定でも）なら true。建物・絵画・書跡・庭だけの指定、
 指定文化財の特別公開、過去に指定された文化財の話は false。
 
+is_buddha_main: 記事の主題が、仏像が主役の公開・展示（秘仏の御開帳、本尊・仏像の特別公開、仏像が中心の展覧会）なら true。
+庭園・建物・絵画・書跡・茶道具などが主役の公開、行事・講座・グッズの案内、仏像が脇役の展覧会、終了済みの報告は false。
+迷ったら false。
+
 reason では、点数に速報性がどう効いたかにも触れてください（例:「あすから公開・第一報」「公開は終了済み」）。
 
 # 公式サイトの新着（kind が「公式サイトの新着」の記事）
@@ -171,7 +188,9 @@ reason では、点数に速報性がどう効いたかにも触れてくださ�
 仏像の公開・開帳・展覧会など期間のある出来事なら、記事から次を抜き出してください。
 分からない項目や、期間のない記事は空文字にしてください。推測で埋めないでください。
 - event_name: 出来事の短い名前（例「三方石観世音 本尊御開帳」）
-- place: 寺院・博物館名と市町村（例「三方石観世音（福井県若狭町）」）
+- place: 寺院・博物館名と市町村（例「三方石観世音（福井県若狭町）」）。公式の「場所」「会場」の欄があれば、そこから取る。
+  展覧会名に「美術館」「博物館」などが入っていても、それが会場とは限らない（例: 東福寺の「東京古禅美術館古佛特別展」の
+  会場は「場所：方丈室内」なので「東福寺方丈（京都市東山区）」。東京の美術館ではない）
 - start_date / end_date: YYYY-MM-DD。年が書かれていなければ今日の日付から判断する
 
 # 重複
@@ -201,10 +220,12 @@ SCORE_SCHEMA = {
                     "start_date": {"type": "string"},
                     "end_date": {"type": "string"},
                     "is_buddha_designation": {"type": "boolean"},
+                    "is_buddha_main": {"type": "boolean"},
                     "freshness": {"type": "string", "enum": ["breaking", "durable"]},
                 },
                 "required": ["id", "score", "category", "duplicate", "reason",
-                             "event_name", "place", "start_date", "end_date", "is_buddha_designation", "freshness"],
+                             "event_name", "place", "start_date", "end_date", "is_buddha_designation", "is_buddha_main",
+                             "freshness"],
                 "additionalProperties": False,
             },
         }
@@ -253,6 +274,8 @@ POST_SYSTEM = """あなたは X アカウント「仏像リンク」の中の人
 - 記事本文が短くても、タイトルと本文に書かれた範囲（像の名前・場所・指定や公開の事実）で、
   必ず 1〜2 文の文章を書く。空にしない
 - 記事に書かれていない事実（日付、所在地、像の名前、指定区分など）を推測で書かない
+- 会場は、公式の「場所」「会場」の欄に書かれた場所を使う。展覧会名に「美術館」「博物館」などが入っていても、
+  それを会場と書かない。展覧会名と実際の場所が紛らわしいときは、「会場は◯◯寺の方丈」のように場所をはっきり書く
 - 「記事本文が読めなかった」「詳しくは記事で」「◯◯で確認したい」「続報を待ちたい」のような、
   記事の読み取り状況や記事・情報ページへの誘導は書かない（リンクは後ろに付く）。
   分からないことは書かずに済ませる
@@ -478,6 +501,27 @@ def time_penalty(freshness: str, hours: int | None) -> int:
     return 0
 
 
+def priority_temple_of(it: dict, place: str = "") -> str | None:
+    """記事のタイトル（公式サイトの新着は「寺院名｜お知らせ」）か会場に出てくる優先寺院の名前。"""
+    text = f"{it.get('title', '')} {place}"
+    return next((t for t in PRIORITY_TEMPLES if t in text), None)
+
+
+def official_first_floor_applies(it: dict, r: dict, ai_score: int, hours: int | None) -> bool:
+    """公式サイトの第一報 × 優先寺院 × 仏像が主役の公開・展示で、OFFICIAL_FIRST_FLOOR を当てるか。
+    r は採点結果（AI の答え）、ai_score は経過時間の減点前の AI の点。誤判定よけに次をすべて満たすときだけ:
+    - 取得元が寺院・博物館の公式サイトの新着（official_site）で、重複でない
+    - 分類が御開帳・特別公開か展覧会で、AI が「仏像が主役」（is_buddha_main）と答えた
+    - タイトルか会場に優先寺院の名前がある
+    - 取得から OFFICIAL_FIRST_FLOOR_HOURS 時間以内、AI の点が OFFICIAL_FIRST_MIN_AI 以上（終了済み・脇役は 60 点以下になる）
+    - 古い記事の再配信と分かっていない"""
+    return (it.get("source") == "official_site" and not r.get("duplicate")
+            and r.get("category") in OFFICIAL_FIRST_CATEGORIES and bool(r.get("is_buddha_main"))
+            and priority_temple_of(it, r.get("place", "")) is not None
+            and hours is not None and hours <= OFFICIAL_FIRST_FLOOR_HOURS
+            and ai_score >= OFFICIAL_FIRST_MIN_AI and not (it.get("ai") or {}).get("stale"))
+
+
 def hours_since(iso: str | None) -> int | None:
     """配信からの経過時間（時間単位、不明なら None）。"""
     try:
@@ -669,6 +713,7 @@ def score_items(client, usage: Usage, items: list[dict], recent_candidates: list
                     if k in ("post_text", "post_format", "notified", "post_attempts",
                              "page_checked", "page_date", "stale")}
             score = max(0, min(100, int(r["score"])))
+            ai_score = score
             hours = hours_since(it.get("published_at"))
             freshness = r.get("freshness", "breaking")
             if r["duplicate"] is False:   # 重複の減点は AI が済ませているので、時間の減点は重複でないものだけ
@@ -676,6 +721,8 @@ def score_items(client, usage: Usage, items: list[dict], recent_candidates: list
             if (r.get("is_buddha_designation") and not r["duplicate"] and hours is not None
                     and hours <= NEW_DESIGNATION_FLOOR_HOURS and score < NEW_DESIGNATION_FLOOR):
                 score = NEW_DESIGNATION_FLOOR  # AI の点数のぶれで、仏像の新指定が下がりすぎないようにする
+            if score < OFFICIAL_FIRST_FLOOR and official_first_floor_applies(it, r, ai_score, hours):
+                score = OFFICIAL_FIRST_FLOOR   # 優先寺院の公式サイトの第一報は、上限 85 点の枠に埋もれさせない
             if kept.get("stale"):
                 score = min(score, STALE_SCORE_CAP)  # 古い記事の再配信と分かっているものは、再採点でも低いまま
             it["ai"] = {
@@ -686,6 +733,7 @@ def score_items(client, usage: Usage, items: list[dict], recent_candidates: list
                 "reason": r["reason"],
                 "event": {k: r[k].strip() for k in ("event_name", "place", "start_date", "end_date")},
                 "buddha_designation": bool(r.get("is_buddha_designation")),
+                "buddha_main": bool(r.get("is_buddha_main")),
                 "freshness": freshness,
                 "model": MODEL,
                 "scored_at": now,
@@ -740,6 +788,69 @@ def assertive_ending(text: str) -> str | None:
             "柔らかい言い方に書き換えてください")
 
 
+# ── 会場の正確さ ─────────────────────────────────────────────
+# 公式の告知の「場所：」「会場：」欄。会場は展覧会名からではなく、ここから取る
+# （2026-11 東福寺「東京古禅美術館古佛特別展」を「会場は東京古禅美術館」と誤って投稿した。正しくは「場所：方丈室内」）
+VENUE_RE = re.compile(r"(?:開催場所|会\s*場|場\s*所)\s*[：:]\s*([^\s、。※（(／/｜|]{1,40})")
+FACILITY_NAME_RE = re.compile(
+    r"[一-龥々ぁ-んァ-ヶーA-Za-zＡ-Ｚａ-ｚ0-9０-９・]{1,15}?"
+    r"(?:美術館|博物館|ミュージアム|記念館|資料館|ギャラリー|会館|ホール|文化センター)")
+
+
+def official_venue(text: str) -> str:
+    """告知文の「場所：」「会場：」欄の値（無ければ空文字）。"""
+    m = VENUE_RE.search(text or "")
+    return m.group(1).strip() if m else ""
+
+
+def venue_core(venue: str) -> str:
+    """投稿文に出ているかを確かめるための会場の語（「方丈室内」→「方丈」）。"""
+    return re.sub(r"(?:室内|内|前|ほか|他|にて)$", "", venue) or venue
+
+
+def misleading_facility_names(item: dict, venue: str) -> list[str]:
+    """展覧会名・タイトルに入っている「◯◯美術館」などのうち、実際の会場（公式の場所欄・採点時の place）と違うもの。"""
+    if not venue:
+        return []
+    ev = (item.get("ai") or {}).get("event") or {}
+    real = f"{venue} {ev.get('place', '')}"
+    names = []
+    for src in (ev.get("event_name", ""), item.get("title", "")):
+        for m in FACILITY_NAME_RE.finditer(src or ""):
+            n = m.group(0)
+            if n not in real and n not in names:
+                names.append(n)
+    return names
+
+
+def venue_guidance(item: dict, body: str) -> tuple[str, list[str], str]:
+    """投稿文の指示に足す会場の注意書き・紛らわしい施設名・公式の会場。"""
+    venue = official_venue(body) or official_venue(item.get("description", ""))
+    if not venue:
+        return "", [], ""
+    ev = (item.get("ai") or {}).get("event") or {}
+    note = f"会場（公式の「場所」「会場」欄の記載）: {venue}" + (f"（{ev['place']}）" if ev.get("place") else "")
+    names = misleading_facility_names(item, venue)
+    if names:
+        note += ("\n展覧会名・タイトルに入っている「" + "」「".join(names) + "」は名前の一部で、会場ではありません。"
+                 f"会場を書くときは「{venue_core(venue)}」のように実際の場所をはっきり書き、"
+                 "「会場は" + names[0] + "」のような書き方はしないでください")
+    return note, names, venue
+
+
+def venue_mistake(text: str, names: list[str], venue: str) -> str | None:
+    """投稿文が展覧会名の施設を会場のように書いていれば、書き直させる理由を返す。"""
+    for n in names:
+        if n not in text:
+            continue
+        as_venue = re.search(rf"(?:会場|場所)\s*(?:は|：|:)?[^。！!\n]{{0,8}}{re.escape(n)}"
+                             rf"|{re.escape(n)}(?:で|にて)(?:開|行|展|公開|披露)", text)
+        if as_venue or venue_core(venue) not in text:
+            return (f"展覧会名の一部の「{n}」を会場のように書いています。実際の会場は「{venue}」なので、"
+                    f"会場を書くなら「{venue_core(venue)}」とはっきり書いてください")
+    return None
+
+
 def write_post(client, usage: Usage, item: dict, header: str = NEWS_POST_HEADER,
                extra: str = "", recent_posts: list[str] | None = None, fetch_body: bool = True,
                max_chars: int | None = None, system: str | None = None, tail_extra: str = "",
@@ -749,6 +860,9 @@ def write_post(client, usage: Usage, item: dict, header: str = NEWS_POST_HEADER,
     記事を読んで投稿の文章部分を作る。extra は追加の指示（リマインド時の公開日など）。
     recent_posts は直近に作った投稿文（書き出し・締めが似ないようにするため）。"""
     body = (fetch_article_text(item["url"]) if fetch_body else "") or item.get("description", "")
+    venue_note, venue_names, venue = venue_guidance(item, body)
+    if venue_note:
+        extra = f"{extra}\n{venue_note}".strip()
     user = (
         f"今日: {datetime.now(JST):%Y-%m-%d %H時}\n"
         f"記事タイトル: {item.get('title', '')}\n"
@@ -780,6 +894,8 @@ def write_post(client, usage: Usage, item: dict, header: str = NEWS_POST_HEADER,
                      "「◯◯像」「◯◯さん」と書く、抽象語を使わず具体で書く、のルールで書き直してください）")
             continue
         why = reject(text) if (reject and text) else None
+        if not why and text and venue_names:
+            why = venue_mistake(text, venue_names, venue)
         if not why and system is None and text:
             why = assertive_ending(text)
             if why:
