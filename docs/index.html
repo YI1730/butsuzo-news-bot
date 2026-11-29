@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 11月29日 10:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 11月29日 10:50<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -113,7 +113,7 @@
     <div id="candidates-box" class="rounded-2xl border-2 border-amber-300 bg-amber-50/60 p-3 space-y-3">
       <p class="text-sm font-bold text-amber-800">⭐ 配信候補（AIが選定・23件）</p>
       <p class="text-[11px] text-amber-700 -mt-2">記事を読んで配信価値を採点し、投稿文も作成済み。「にポスト」で下書き入りのXが開きます</p>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="rem-bc4c7f91a3fe-ending" data-fetched="2026-11-28T17:14:41+09:00" data-url="https://topics.smt.docomo.ne.jp/amp/article/chuplus/region/chuplus-1345992">
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="rem-bc4c7f91a3fe-ending" data-fetched="2026-11-28T17:14:41+09:00" data-url="https://topics.smt.docomo.ne.jp/amp/article/chuplus/region/chuplus-1345992" data-skipped="1">
       <img src="https://img.topics.smt.news.goo.ne.jp/picture/chuplus/m_chuplus-1345992.jpg" alt="" loading="lazy"
            class="w-full h-40 object-cover rounded-xl mb-3"
            onerror="this.style.display='none'">
@@ -838,7 +838,7 @@
         <button type="button" onclick="toggleSkip('222b20f7c8fd')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="8bf16e75653c" data-fetched="2026-11-28T17:11:56.037633+09:00" data-url="https://topics.smt.docomo.ne.jp/amp/article/chuplus/region/chuplus-1345992">
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="8bf16e75653c" data-fetched="2026-11-28T17:11:56.037633+09:00" data-url="https://topics.smt.docomo.ne.jp/amp/article/chuplus/region/chuplus-1345992" data-skipped="1">
       <img src="https://img.topics.smt.news.goo.ne.jp/picture/chuplus/m_chuplus-1345992.jpg" alt="" loading="lazy"
            class="w-full h-40 object-cover rounded-xl mb-3"
            onerror="this.style.display='none'">
@@ -30473,7 +30473,7 @@ Almencla タイの仏像 細密彫刻 座禅ポーズの仏像 伝統的 フィ�
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-11-29T10:12:03.529957+09:00';
+    const PAGE_UPDATED = '2026-11-29T10:50:25.535348+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
