@@ -1,6 +1,36 @@
 {
-  "last_updated": "2026-11-29T09:11:53.527106+09:00",
+  "last_updated": "2026-11-29T09:33:52.852122+09:00",
   "items": [
+    {
+      "id": "3d65a119d8fe",
+      "title": "京都市北区の上賀茂神社「特別公開」の国宝で「得難い体験」 千年以上語り継がれた物語に思いはせ - 京都新聞デジタル",
+      "url": "https://www.kyoto-np.co.jp/articles/-/1832224",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-29T09:33:51.262289+09:00",
+      "published_at": "2026-11-27T17:54:00+09:00",
+      "image_url": "https://kyoto-np.ismcdn.jp/mwimgs/6/1/1200wm/img_618e5871797084809dab7a30c37f35876530622.jpg",
+      "description": "観光客で混雑する市中心部を抜け出して洛北、上賀茂神社を訪ねた。バスを降りて一の鳥居をくぐると、芝の草地が広がっている。視界を遮るようなビルもなく、山を背に社殿が点在するのどかな風景。１２月６日までの特別公開では、神職の案内で神様に一歩近づいてお参りできる。 色づいたモミジや細殿前に盛られた白い「立砂」を眺めながら境内を進んで行くと、朱塗りの楼門（重要文化財）にたどり着く。特別公開受け付けの授与所は門を入った西側にある。 一般の参拝者は本殿の手前にある中門で手を合わせるが、特別公開参加者は靴を脱いで",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 25,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "上賀茂神社は神社の社殿公開で仏像が出ない。配信39時間で第一報でもない",
+        "event": {
+          "event_name": "上賀茂神社 特別公開",
+          "place": "上賀茂神社（京都府京都市北区）",
+          "start_date": "",
+          "end_date": "2026-12-06"
+        },
+        "buddha_designation": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-29T09:36:12+09:00",
+        "score_version": 8
+      }
+    },
     {
       "id": "7d92ce9acbc8",
       "title": "【編集部が選ぶ】今週末(11月28日・29日)の東京都内おすすめイベント9選（ウォーカープラス） - Yahoo!ニュース",
@@ -12923,37 +12953,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "一次判定（Haiku）で対象外: 警察署長の記事で仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-11-27T18:14:25+09:00",
-        "score_version": 8
-      }
-    },
-    {
-      "id": "91b968368b8c",
-      "title": "世界初の人工授精に成功 - 岡山経済新聞",
-      "url": "https://okayama.keizai.biz/gpnews/1779396/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-27T18:11:55.024102+09:00",
-      "published_at": "2026-11-27T16:00:33+09:00",
-      "image_url": "https://images.keizai.biz/okayama_keizai/globalphoto/",
-      "description": "和歌山県白浜町のレジャー施設「アドベンチャーワールド」は２７日、絶滅危惧種に指定されているキタイワトビペンギンの人工授精に世界で初めて成功したと発表した＝同日午前 【時事通信社】",
-      "search_query": "(千手観音 OR 十一面観音 OR 愛染明王)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: ペンギンの人工授精で仏教美術と無関係",
         "event": {
           "event_name": "",
           "place": "",
