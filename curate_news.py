@@ -30,7 +30,8 @@ from bs4 import BeautifulSoup
 from news_store import (BANNED_POST_WORDS, CANDIDATE_THRESHOLD, NEWS_POST_HEADER, NOISE_THRESHOLD, X_LIMIT,
                         X_URL_WEIGHT, compose_news_post, detect_page_date, find_banned_words, fit_x_post, is_stale,
                         load_skipped, x_weighted_length)
-from post_news import JST, RESOLVE_USER_AGENT, extract_og_image, load_news_data, save_news_data
+from post_news import (JST, RESOLVE_USER_AGENT, extract_og_image, load_news_data, load_priority_temple_entries,
+                       save_news_data)
 
 # 採点・投稿文・返信の仕分けすべてで使うモデル（2026-10: 費用を抑えるため Opus 5.5 → Sonnet 5.5）
 MODEL = "claude-sonnet-5-5"
@@ -65,14 +66,23 @@ POST_FORMAT = 7
 #      日もちする情報（durable: 雑誌特集・展覧会告知・調査修理成果・新指定・特別公開告知）は 72h まで減点なし・以後最大 −10
 #   9: 仏像が主役の公開・展示か（is_buddha_main）を答えさせ、公式サイトの第一報 × 優先寺院の下限（OFFICIAL_FIRST_FLOOR）を追加。
 #      会場（place）は公式の「場所」「会場」欄から取る
-SCORE_VERSION = 9
+#  10: 優先寺院の見直し（伏見稲荷を外し、国宝の仏像を持つ寺・関東近郊の寺を足す。一覧は config/priority_temples.json）
+SCORE_VERSION = 10
 NEW_DESIGNATION_FLOOR = 85       # 仏像の新指定の下限点（配信から FLOOR_HOURS 時間以内・重複でない場合）
 NEW_DESIGNATION_FLOOR_HOURS = 72
-# 反応が特に高い寺院（SCORE_SYSTEM の「優先寺院」と同じ並び。プロンプトにもこの一覧を埋め込む）
-PRIORITY_TEMPLES = (
-    "三十三間堂", "興福寺", "東大寺", "唐招提寺", "永観堂", "清水寺", "六波羅蜜寺", "薬師寺", "浄瑠璃寺", "秋篠寺",
-    "室生寺", "長谷寺", "東福寺", "伏見稲荷", "広隆寺", "仁和寺", "新薬師寺", "法隆寺", "中宮寺", "南禅寺",
-)
+# 反応が特に高い寺院（config/priority_temples.json）。検索（post_news.py）・採点の加点（SCORE_SYSTEM）・下限点で同じ一覧を使う
+PRIORITY_TEMPLE_ENTRIES = load_priority_temple_entries()
+
+
+def priority_temples_prompt(entries: list[dict]) -> str:
+    """SCORE_SYSTEM に埋め込む優先寺院の一覧（別名・地名つき）。"""
+    out = []
+    for t in entries:
+        notes = [*t.get("aliases", []), *(f"{a}の" for a in t.get("area", [])[:1])]
+        out.append(t["name"] + (f"（{'・'.join(notes)}）" if notes else ""))
+    return "・".join(out)
+
+
 # 公式サイトの第一報 × 優先寺院 × 仏像が主役の公開・展示は、取得から 72 時間はこの点を下回らせない
 # （2026-11 東福寺の古佛特別展: 82 点だったが反応が大きかった。代表の承認済み）
 OFFICIAL_FIRST_FLOOR = 90
@@ -118,9 +128,8 @@ SCORE_SYSTEM = """あなたは X アカウント「仏像リンク」のニュ�
 # 仏像リンクの実績から（反応が多い記事の特徴。点数の調整に使う）
 - 加点: 像が具体的に分かる記事（像の名前・大きさ・腕や顔の数・時代・作者・何年ぶり）。
   抽象的な「仏像を公開」より、「高さ2mの准胝観音、33年ぶり」のような記事が強く反応される
-- 加点（優先寺院）: 三十三間堂・興福寺（東金堂など）・東大寺・唐招提寺・永観堂（見返り阿弥陀）・清水寺・六波羅蜜寺・
-  薬師寺・浄瑠璃寺・秋篠寺・室生寺・長谷寺・東福寺・伏見稲荷・広隆寺・仁和寺・新薬師寺・法隆寺・中宮寺・南禅寺は
-  特に反応が高い。これらの寺院の仏像の公開・開帳・修理・指定・展示の記事は、同程度の他寺院の記事より 5〜10 点高く
+- 加点（優先寺院）: {PRIORITY_TEMPLES}は
+  特に反応が高い（カッコ内は別名、「◯◯の」は所在地。同じ名前のほかの寺は優先寺院として扱わない）。これらの寺院の仏像の公開・開帳・修理・指定・展示の記事は、同程度の他寺院の記事より 5〜10 点高く
   （上限・減点の理由がある記事は、その上限の範囲で）
 - 加点: 大河ドラマなど、いま話題の人物・出来事とゆかりがある寺院・仏像の記事
 - 上限: 仏像が出てこない寺院の話題（庭園・夜間拝観・ライトアップ・絵画・書跡・お砂踏み・
@@ -201,6 +210,7 @@ reason では、点数に速報性がどう効いたかにも触れてくださ�
 - 「配信済み・配信候補の記事」に同じ出来事がある場合も duplicate を true にしてください。
 
 reason には判断理由を日本語 40 字以内で書いてください。"""
+SCORE_SYSTEM = SCORE_SYSTEM.replace("{PRIORITY_TEMPLES}", priority_temples_prompt(PRIORITY_TEMPLE_ENTRIES))
 
 SCORE_SCHEMA = {
     "type": "object",
@@ -501,10 +511,19 @@ def time_penalty(freshness: str, hours: int | None) -> int:
     return 0
 
 
-def priority_temple_of(it: dict, place: str = "") -> str | None:
-    """記事のタイトル（公式サイトの新着は「寺院名｜お知らせ」）か会場に出てくる優先寺院の名前。"""
+def priority_temple_of(it: dict, place: str = "", entries: list[dict] | None = None) -> str | None:
+    """記事のタイトル（公式サイトの新着は「寺院名｜お知らせ」）か会場に出てくる優先寺院の名前。
+    area のある寺（同じ名前の寺がほかにもある）は、地名も出てくるときだけ。別名は地名なしでよい。"""
     text = f"{it.get('title', '')} {place}"
-    return next((t for t in PRIORITY_TEMPLES if t in text), None)
+    site = it.get("title", "").split("｜")[0] if it.get("source") == "official_site" else ""
+    for t in PRIORITY_TEMPLE_ENTRIES if entries is None else entries:
+        if site and (site == t["name"] or site in t.get("aliases", [])):
+            return t["name"]   # その寺の公式サイトの新着（「東寺｜お知らせ」）は地名がなくてよい
+        if t["name"] in text and (not t.get("area") or any(a in text for a in t["area"])):
+            return t["name"]
+        if any(a in text for a in t.get("aliases", [])):
+            return t["name"]
+    return None
 
 
 def official_first_floor_applies(it: dict, r: dict, ai_score: int, hours: int | None) -> bool:

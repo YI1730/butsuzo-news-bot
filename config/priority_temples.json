@@ -1,25 +1,278 @@
 {
- "_comment": "反応の高い寺院。名前ごとに専用の Google News 検索（when:2d）を毎時かけ、仏像に関するキーワードと組み合わせて取りこぼしを防ぐ。AI 採点でも、これらの寺院の公開・開帳・修理・指定などは優先して高めに評価する。aliases は別名（検索は name と同じく個別に行う）。",
+ "_comment": "反応の高い寺院。名前ごとに専用の Google News 検索（when:2d）をかけ、仏像に関するキーワードと組み合わせて取りこぼしを防ぐ（複数の寺名を OR でまとめると Google が返す記事が減るので、1 寺 1 検索）。AI 採点でも、これらの寺院の公開・開帳・修理・指定などは優先して高めに評価する。aliases は別名（検索は name と同じく個別に行う）。area は同じ名前の寺がほかにもある寺の地名: 検索に添え（いずれかを含む記事）、採点の加点・下限点の判定でも、地名が出てくる記事だけを優先寺院として扱う（area は name だけに効き、別名には効かない）。every_hours は検索の間隔（既定 1 = 毎時。3 なら 3 時間に 1 回、寺ごとに時間をずらす。Google への検索回数を抑えるため）。",
  "temples": [
-  {"name": "三十三間堂", "aliases": ["蓮華王院"]},
-  {"name": "興福寺", "aliases": ["東金堂", "北円堂", "南円堂"]},
-  {"name": "東大寺", "aliases": ["二月堂", "法華堂"]},
-  {"name": "唐招提寺", "aliases": []},
-  {"name": "永観堂", "aliases": ["見返り阿弥陀"]},
-  {"name": "清水寺", "aliases": []},
-  {"name": "六波羅蜜寺", "aliases": []},
-  {"name": "薬師寺", "aliases": []},
-  {"name": "浄瑠璃寺", "aliases": []},
-  {"name": "秋篠寺", "aliases": []},
-  {"name": "室生寺", "aliases": []},
-  {"name": "長谷寺", "aliases": []},
-  {"name": "東福寺", "aliases": []},
-  {"name": "伏見稲荷", "aliases": []},
-  {"name": "広隆寺", "aliases": []},
-  {"name": "仁和寺", "aliases": []},
-  {"name": "新薬師寺", "aliases": []},
-  {"name": "法隆寺", "aliases": []},
-  {"name": "中宮寺", "aliases": []},
-  {"name": "南禅寺", "aliases": []}
+  {
+   "name": "三十三間堂",
+   "aliases": [
+    "蓮華王院"
+   ]
+  },
+  {
+   "name": "興福寺",
+   "aliases": [
+    "東金堂",
+    "北円堂",
+    "南円堂"
+   ]
+  },
+  {
+   "name": "東大寺",
+   "aliases": [
+    "二月堂",
+    "法華堂"
+   ]
+  },
+  {
+   "name": "唐招提寺",
+   "aliases": []
+  },
+  {
+   "name": "永観堂",
+   "aliases": [
+    "見返り阿弥陀"
+   ]
+  },
+  {
+   "name": "清水寺",
+   "aliases": []
+  },
+  {
+   "name": "六波羅蜜寺",
+   "aliases": []
+  },
+  {
+   "name": "薬師寺",
+   "aliases": []
+  },
+  {
+   "name": "浄瑠璃寺",
+   "aliases": []
+  },
+  {
+   "name": "秋篠寺",
+   "aliases": []
+  },
+  {
+   "name": "室生寺",
+   "aliases": []
+  },
+  {
+   "name": "長谷寺",
+   "aliases": []
+  },
+  {
+   "name": "東福寺",
+   "aliases": []
+  },
+  {
+   "name": "広隆寺",
+   "aliases": []
+  },
+  {
+   "name": "仁和寺",
+   "aliases": []
+  },
+  {
+   "name": "新薬師寺",
+   "aliases": []
+  },
+  {
+   "name": "法隆寺",
+   "aliases": []
+  },
+  {
+   "name": "中宮寺",
+   "aliases": []
+  },
+  {
+   "name": "南禅寺",
+   "aliases": []
+  },
+  {
+   "name": "東寺",
+   "aliases": [
+    "教王護国寺"
+   ],
+   "area": [
+    "京都"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "平等院",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "醍醐寺",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "神護寺",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "三千院",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "清凉寺",
+   "aliases": [],
+   "area": [
+    "嵯峨",
+    "京都"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "鞍馬寺",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "園城寺",
+   "aliases": [
+    "三井寺"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "向源寺",
+   "aliases": [
+    "渡岸寺観音堂"
+   ],
+   "area": [
+    "長浜",
+    "高月"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "聖林寺",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "西大寺",
+   "aliases": [],
+   "area": [
+    "奈良"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "円成寺",
+   "aliases": [],
+   "area": [
+    "奈良"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "観心寺",
+   "aliases": [],
+   "area": [
+    "河内長野"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "中尊寺",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "勝常寺",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "願成就院",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "高徳院",
+   "aliases": [
+    "鎌倉大仏"
+   ],
+   "area": [
+    "鎌倉"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "深大寺",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "円覚寺",
+   "aliases": [],
+   "area": [
+    "鎌倉"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "建長寺",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "覚園寺",
+   "aliases": [],
+   "every_hours": 3
+  },
+  {
+   "name": "称名寺",
+   "aliases": [
+    "金沢文庫"
+   ],
+   "area": [
+    "金沢区",
+    "金沢文庫",
+    "横浜"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "浄楽寺",
+   "aliases": [],
+   "area": [
+    "横須賀"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "輪王寺",
+   "aliases": [],
+   "area": [
+    "日光"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "光得寺",
+   "aliases": [
+    "樺崎寺"
+   ],
+   "area": [
+    "足利"
+   ],
+   "every_hours": 3
+  },
+  {
+   "name": "大善寺",
+   "aliases": [],
+   "area": [
+    "甲州",
+    "勝沼"
+   ],
+   "every_hours": 3
+  }
  ]
 }

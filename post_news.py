@@ -12,6 +12,7 @@ import sys
 import time as time_module
 import urllib.parse
 from calendar import timegm
+from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -119,22 +120,42 @@ PRIORITY_TEMPLES_FILE = Path(__file__).parent / "config" / "priority_temples.jso
 PRIORITY_TOPIC_WORDS = "(公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)"
 
 
-def load_priority_temples() -> list[str]:
-    """config/priority_temples.json の寺院名（別名を含む）を返す。"""
+def load_priority_temple_entries() -> list[dict]:
+    """config/priority_temples.json の寺院（name・aliases・area・every_hours）。"""
     try:
-        d = json.loads(PRIORITY_TEMPLES_FILE.read_text(encoding="utf-8"))
-        names = []
-        for t in d.get("temples", []):
-            names += [t["name"], *t.get("aliases", [])]
-        return names
+        return json.loads(PRIORITY_TEMPLES_FILE.read_text(encoding="utf-8")).get("temples", [])
     except Exception as e:
         print(f"⚠ 優先寺院の設定を読めません: {e}", file=sys.stderr)
         return []
 
 
-def priority_temple_queries() -> list[str]:
-    """寺院ごとの検索。全キーワード検索の 100 件の枠からこぼれても、ここで拾う。"""
-    return [f'"{n}" {PRIORITY_TOPIC_WORDS} {QUERY_RECENCY}' for n in load_priority_temples()]
+def load_priority_temples() -> list[str]:
+    """config/priority_temples.json の寺院名（別名を含む）を返す。"""
+    names = []
+    for t in load_priority_temple_entries():
+        names += [t["name"], *t.get("aliases", [])]
+    return names
+
+
+def priority_temple_queries(hour: int | None = None) -> list[str]:
+    """寺院ごとの検索。全キーワード検索の 100 件の枠からこぼれても、ここで拾う。
+    複数の寺名を OR でまとめると Google の返す記事が減る（2026-11 に確かめた）ので、1 寺 1 検索。
+    every_hours が 2 以上の寺は、その時間ごとに 1 回だけ検索する（寺ごとに時間をずらし、毎時の検索回数を均す）。
+    area のある寺（同じ名前の寺がほかにもある）は、名前の検索に地名を添える。"""
+    hour = datetime.now(JST).hour if hour is None else hour
+    queries, slot = [], defaultdict(int)
+    for t in load_priority_temple_entries():
+        every = max(1, int(t.get("every_hours", 1)))
+        k = slot[every]
+        slot[every] += 1
+        if k % every != hour % every:
+            continue
+        area = t.get("area") or []
+        area_part = (area[0] if len(area) == 1 else "(" + " OR ".join(area) + ")") if area else ""
+        for i, n in enumerate([t["name"], *t.get("aliases", [])]):
+            q = f'"{n}" {area_part if i == 0 else ""} {PRIORITY_TOPIC_WORDS} {QUERY_RECENCY}'
+            queries.append(" ".join(q.split()))
+    return queries
 
 # 配信元ドメインによる除外リスト（仏像と無関係なサイトを排除）。
 # Google News はキーワードが本文に含まれるだけの無関係サイトも拾うため、
