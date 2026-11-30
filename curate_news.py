@@ -27,7 +27,7 @@ from urllib.parse import urldefrag, urlencode, urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-from news_store import (BANNED_POST_WORDS, CANDIDATE_THRESHOLD, NEWS_POST_HEADER, NOISE_THRESHOLD, X_LIMIT,
+from news_store import (BANNED_POST_WORDS, CANDIDATE_THRESHOLD, NEWS_POST_HEADER, NEWS_TITLE_MAX, NOISE_THRESHOLD, X_LIMIT,
                         X_URL_WEIGHT, compose_news_post, detect_page_date, find_banned_words, fit_x_post, is_stale,
                         load_skipped, x_weighted_length)
 from post_news import (JST, RESOLVE_USER_AGENT, extract_og_image, load_news_data, load_priority_temple_entries,
@@ -894,7 +894,7 @@ def write_post(client, usage: Usage, item: dict, header: str = NEWS_POST_HEADER,
            if recent_posts else "")
     )
     # 後ろに付く「【仏像速報】タイトル」と URL の分を差し引いた残りが文章に使える
-    fixed = x_weighted_length(compose_news_post("", item.get("title", ""), header) + tail_extra) + 1 + X_URL_WEIGHT
+    fixed = x_weighted_length(compose_news_post("", item.get("title", ""), header, NEWS_TITLE_MAX) + tail_extra) + 1 + X_URL_WEIGHT
     budget_chars = max(40, (X_LIMIT - fixed) // 2 - 3)
     if max_chars:
         budget_chars = min(budget_chars, max_chars)   # 書籍など、短めに書かせたいとき
@@ -927,7 +927,7 @@ def write_post(client, usage: Usage, item: dict, header: str = NEWS_POST_HEADER,
         if not text:
             user += "\n\n（前回の案は空でした。本文が短くても、タイトルと記事の範囲で必ず 1〜2 文書いてください）"
             continue
-        total = x_weighted_length(compose_news_post(text, item.get("title", ""), header) + tail_extra) + 1 + X_URL_WEIGHT
+        total = x_weighted_length(compose_news_post(text, item.get("title", ""), header, NEWS_TITLE_MAX) + tail_extra) + 1 + X_URL_WEIGHT
         if total <= X_LIMIT:
             return text
         budget_chars = max(30, budget_chars - 20)
@@ -944,7 +944,8 @@ def write_post(client, usage: Usage, item: dict, header: str = NEWS_POST_HEADER,
 def notify(topic: str, item: dict) -> None:
     ai = item["ai"]
     link = ai.get("official_url") or item.get("url", "")
-    body = (compose_news_post(ai["post_text"], item.get("title", ""), ai.get("post_header", NEWS_POST_HEADER))
+    body = (compose_news_post(ai["post_text"], item.get("title", ""), ai.get("post_header", NEWS_POST_HEADER),
+                              NEWS_TITLE_MAX)
             if ai.get("post_text") else item.get("title", ""))
     if ai.get("post_text"):
         # 文字数超過で投稿画面が開けなくならないよう、文章部分だけを縮める

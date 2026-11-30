@@ -17,7 +17,7 @@ from pathlib import Path
 
 from news_store import (CANDIDATE_THRESHOLD, NOISE_THRESHOLD, X_LIMIT, book_header, book_hashtags, book_link,
                         book_post_tail, j_available_at, with_pr, compose_news_post, fit_headline_post,
-                        fit_x_post, intent_weighted_length, load_skipped, goods_kind, magazine_waiting_amazon, BOOK_HIDE_BELOW)
+                        fit_x_post, intent_weighted_length, NEWS_TITLE_MAX, load_skipped, goods_kind, magazine_waiting_amazon, BOOK_HIDE_BELOW)
 
 DOCS_DIR = Path(__file__).parent / "docs"
 NEWS_JSON_FILE = DOCS_DIR / "data" / "news.json"
@@ -198,7 +198,8 @@ def build_card_html(item: dict) -> str:
     elif ai.get("post_text"):
         # AI（curate_news.py）が記事を読んで書いた文章 → 【仏像速報】記事タイトル（→ X が URL を付ける）
         post_text = fit_x_post("", ai["post_text"].strip(),
-                               compose_news_post("", item.get("title", ""), ai.get("post_header", "【仏像速報】")), link_url)
+                               compose_news_post("", item.get("title", ""), ai.get("post_header", "【仏像速報】"),
+                                                 NEWS_TITLE_MAX), link_url)
     elif desc and source not in ("google_news", "official_site", "reminder"):
         # 特別公開・特別展などの説明文は、収まる分だけ見出しとハッシュタグの間に入れる
         post_text = fit_x_post(f"{header}\n{item.get('title', '')}\n", desc, f"\n{with_pr(hashtags, link_url)}", link_url)

@@ -60,12 +60,27 @@ def clean_news_title(title: str) -> str:
     return head.strip() if sep and head.strip() else title.strip()
 
 
-def compose_news_post(comment: str, title: str, header: str = NEWS_POST_HEADER) -> str:
+NEWS_TITLE_MAX = 70   # 投稿に載せる記事タイトルの上限（字）。長い題名で文章が削られないように
+
+
+def post_title(title: str, limit: int = NEWS_TITLE_MAX) -> str:
+    """投稿に載せる記事タイトル。長すぎるときは、区切り（。・空白）で、無ければ字数で「…」に縮める。"""
+    t = clean_news_title(title)
+    if len(t) <= limit:
+        return t
+    cut = t[:limit]
+    m = max(cut.rfind("。"), cut.rfind(" "), cut.rfind("　"))
+    return (cut[:m + 1] if m >= limit // 2 and cut[m] == "。" else cut[:m] if m >= limit // 2 else cut).rstrip() + "…"
+
+
+def compose_news_post(comment: str, title: str, header: str = NEWS_POST_HEADER, max_title: int | None = None) -> str:
     """ニュース投稿の本文。文章 → 【見出し】記事タイトル の順（URL は X が末尾に付ける）。
 
     見出しは通常【仏像速報】。御開帳カレンダーのリマインドでは【あすから公開】などに変わる。
+    max_title を渡すと、長い記事タイトルを縮める（ニュースは NEWS_TITLE_MAX。書名は切らないので渡さない）。
     """
-    return f"{comment.strip()}\n\n{header}{clean_news_title(title)}"
+    t = post_title(title, max_title) if max_title else clean_news_title(title)
+    return f"{comment.strip()}\n\n{header}{t}"
 
 
 # ── 書籍の並び順（generate_dashboard.py が並べる。rank_books.py が採点） ──

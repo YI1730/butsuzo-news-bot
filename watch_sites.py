@@ -14,6 +14,7 @@ docs/data/news.json に source "official_site" で追加する。
 from __future__ import annotations
 
 import json
+import re
 import sys
 import time
 from datetime import datetime, timedelta
@@ -97,17 +98,43 @@ def page_links(url: str) -> list[tuple[str, str]] | None:
     return links
 
 
-def link_meta(url: str) -> tuple[str, str]:
-    """リンク先の (画像, 要約)。PDF などは空。"""
+def page_title(content: bytes) -> str:
+    """ページの題名（og:title か <title>）から、「 – お知らせ | 聖徳宗総本山 法隆寺」のようなサイト名の部分を除いたもの。"""
+    try:
+        soup = BeautifulSoup(content[:200_000], "html.parser")
+        tag = soup.find("meta", attrs={"property": "og:title"})
+        raw = (tag.get("content", "") if tag else "") or (soup.title.get_text() if soup.title else "")
+    except Exception:
+        return ""
+    raw = " ".join(raw.split())
+    return re.split(r"\s+[|｜–—-]\s+|\s*[|｜]\s*", raw)[0].strip()
+
+
+def link_meta(url: str) -> tuple[str, str, str]:
+    """リンク先の (画像, 要約, ページの題名)。PDF などは空。"""
     if urlparse(url).path.lower().endswith(".pdf"):
-        return "", ""
+        return "", "", ""
     try:
         r = requests.get(url, headers=HEADERS, timeout=10)
         if "html" not in r.headers.get("content-type", ""):
-            return "", ""
-        return extract_og_image(r.content), extract_og_description(r.content)
+            return "", "", ""
+        return extract_og_image(r.content), extract_og_description(r.content), page_title(r.content)
     except Exception:
-        return "", ""
+        return "", "", ""
+
+
+LONG_LINK_TEXT = 50   # リンク文字列がこれより長いとき（記事の書き出しまで入っているとき）は、題名を短くする
+
+
+def news_title(text: str, page: str) -> str:
+    """お知らせの題名。リンク文字列に記事の書き出しまで入っているサイト（法隆寺など）では、
+    ページの題名がリンク文字列に含まれていればそれを使い、無ければ最初の区切りまでに縮める。"""
+    if len(text) <= LONG_LINK_TEXT:
+        return text
+    if page and 6 <= len(page) < len(text) and page[:6] in text:
+        return page
+    head = re.split(r"(?<=。)|\s(?=当(?:寺|館|山|院)|この度|このたび|本日)", text)[0].strip()
+    return head if len(head) <= LONG_LINK_TEXT else head[:LONG_LINK_TEXT].rstrip() + "…"
 
 
 def main() -> int:
@@ -160,10 +187,11 @@ def main() -> int:
             uid = item_id(href)
             if uid in existing:
                 continue
-            image, desc = link_meta(href)
+            image, desc, ptitle = link_meta(href)
+            title = news_title(text, ptitle)
             data["items"].insert(0, {
                 "id": uid,
-                "title": f"{name}｜{text}",
+                "title": f"{name}｜{title}",
                 "url": href,
                 "source": SOURCE,
                 "site_kind": site.get("kind", ""),
@@ -173,7 +201,7 @@ def main() -> int:
                 "fetched_at": now,
                 "published_at": now,
                 "image_url": image,
-                "description": desc,
+                "description": desc or (text if title != text else ""),
             })
             existing.add(uid)
             added += 1
