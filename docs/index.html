@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 11月30日 11:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 11月30日 11:52<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -552,7 +552,7 @@
     </div>
     </div>
     <details id="calendar-box" class="bg-white rounded-2xl border border-brand-100 shadow-sm p-3" open>
-      <summary class="text-sm font-bold text-brand-800 cursor-pointer">📅 これからの公開（公開中・30日以内・61件）</summary>
+      <summary class="text-sm font-bold text-brand-800 cursor-pointer">📅 これからの公開（公開中・30日以内・59件）</summary>
       <p class="text-[11px] text-gray-500 mt-1 mb-1">記事からAIが抜き出した公開期間。「あすから」「終了まであと数日」で自動的に配信候補になります</p>
       <div>
         <a href="https://uji-joyo.goguynet.jp/2026/11/20/manpukuji-night-art/" target="_blank" rel="noopener noreferrer" class="flex items-start gap-2 py-2 border-b border-gray-100 last:border-0">
@@ -730,14 +730,6 @@
         <a href="https://www.shimotsuke.co.jp/articles/-/1467567" target="_blank" rel="noopener noreferrer" class="flex items-start gap-2 py-2 border-b border-gray-100 last:border-0">
           <span class="text-xs font-bold text-brand-800 w-24 shrink-0">?〜12/6</span>
           <span class="text-xs text-gray-700 leading-snug"><span class="text-[10px] font-bold text-white bg-brand-600 px-1.5 py-0.5 rounded">公開中</span> 那須の文化財100点 特別展<span class="block text-[11px] text-gray-400">那須歴史探訪館（栃木県那須町）</span></span>
-        </a>
-        <a href="https://www.kankokeizai.com/2611301100kks/" target="_blank" rel="noopener noreferrer" class="flex items-start gap-2 py-2 border-b border-gray-100 last:border-0">
-          <span class="text-xs font-bold text-brand-800 w-24 shrink-0">?〜12/6</span>
-          <span class="text-xs text-gray-700 leading-snug"><span class="text-[10px] font-bold text-white bg-brand-600 px-1.5 py-0.5 rounded">公開中</span> 醍醐寺 秋期夜間拝観<span class="block text-[11px] text-gray-400">醍醐寺（京都市伏見区）</span></span>
-        </a>
-        <a href="https://news.yahoo.co.jp/articles/57504f6ead8f6d93f57cd2c8656c24808767dc3b" target="_blank" rel="noopener noreferrer" class="flex items-start gap-2 py-2 border-b border-gray-100 last:border-0">
-          <span class="text-xs font-bold text-brand-800 w-24 shrink-0">?〜12/6</span>
-          <span class="text-xs text-gray-700 leading-snug"><span class="text-[10px] font-bold text-white bg-brand-600 px-1.5 py-0.5 rounded">公開中</span> 瑞泉寺七百年<span class="block text-[11px] text-gray-400">鎌倉国宝館（神奈川県鎌倉市）</span></span>
         </a>
         <a href="https://topics.smt.docomo.ne.jp/amp/article/tokkhankyu/trend/tokkhankyu-296319" target="_blank" rel="noopener noreferrer" class="flex items-start gap-2 py-2 border-b border-gray-100 last:border-0">
           <span class="text-xs font-bold text-brand-800 w-24 shrink-0">?〜12/7</span>
@@ -31914,7 +31906,7 @@ Colaxi 瞑想ブッダ像 アンティーク調 座釈迦像 な彫刻 レジン
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-11-30T11:12:15.318372+09:00';
+    const PAGE_UPDATED = '2026-11-30T11:52:25.359168+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
