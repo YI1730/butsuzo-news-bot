@@ -1,6 +1,409 @@
 {
-  "last_updated": "2026-11-30T16:12:20.243550+09:00",
+  "last_updated": "2026-11-30T17:07:43.729373+09:00",
   "items": [
+    {
+      "id": "d03b1b04fdca",
+      "title": "室生寺｜2026.11.30 拝観時間の変更について NEW",
+      "url": "https://www.murouji.or.jp/news/534/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-11-30T17:07:44+09:00",
+      "published_at": "2026-11-30T17:07:44+09:00",
+      "image_url": "",
+      "description": "",
+      "ai": {
+        "score": 15,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "拝観時間変更の案内のみで仏像の公開に触れない。速報性も加点なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T17:10:26+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "cd3f584519e7",
+      "title": "九州国立博物館｜ひつじどし、よきよき！",
+      "url": "https://www.kyuhaku.jp/exhibition/exhibition_t09.html",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-11-30T17:07:44+09:00",
+      "published_at": "2026-11-30T17:07:44+09:00",
+      "image_url": "https://www.kyuhaku.jp/img/ogp/ogp.png",
+      "description": "九州国立博物館の公式サイトです。福岡県太宰府市、太宰府天満宮の隣りに出来た国内４つ目の国立博物館。",
+      "ai": {
+        "score": 5,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "干支の挨拶と思われるページで仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T17:10:26+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "51a9c9d8df94",
+      "title": "「アニメで石川文化を！」アニメ・スタいしかわ2026 クリエイターの世界観を存分に - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3119319",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:43.728267+09:00",
+      "published_at": "2026-11-28T17:10:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mro/m_mro-3119319.jpg",
+      "description": "アニメを通して石川の文化を発信し、地域活性化につなげる「アニメ・スタいしかわ」が石川県金沢市で開かれ…",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: アニメイベントで仏教・寺院との関連が見えない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T17:10:20+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "e5f6c8005132",
+      "title": "映画『国宝』230分超の特典映像の一部公開　吉沢亮らが挑んだ歌舞伎シーンの舞台裏、制作陣のこだわりも - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/oricon/entertainment/oricon-2495937",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:42.383799+09:00",
+      "published_at": "2026-11-28T17:23:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/oricon/m_oricon-2495937.jpg",
+      "description": "吉沢亮主演、李相日監督の映画『国宝』のBlu-ray＆DVDが12月2日に発売される。これに先駆け、豪華版に収録…",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 2,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "映画『国宝』の映像特典の話題で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T17:10:26+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "219bb40a433d",
+      "title": "1日限りで走る・旧北陸本線「TOKIトレイン」約100人の乗客「懐かしの路線楽しむ」新潟〜富山〜石川〜福井 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3119417",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:41.420443+09:00",
+      "published_at": "2026-11-28T18:00:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mro/m_mro-3119417.jpg",
+      "description": "かつて北陸4県を結び、地域の人たちに親しまれてきた鉄道路線が「TOKIトレイン」として、1日限定で復活しま…",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 旧北陸本線の臨時列車の話題で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T17:10:20+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "6dcbe23cb727",
+      "title": "紅葉の時期に特別公開！修禅寺の庭園 裏山を利用した日本庭園を散策しながら - Excite エキサイト",
+      "url": "http://www.excite.co.jp/news/article/sut_1499348922460505063/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:40.029012+09:00",
+      "published_at": "2026-11-28T18:57:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "特別公開 (寺 OR 仏)",
+      "ai": {
+        "score": 25,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "庭園の紅葉特別公開で仏像は出ない。上限内でも低め",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T17:10:26+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "aec31991ad64",
+      "title": "重要文化財「賀名生旧皇居」を未来へ｜茅葺屋根と門を修繕したい - クラウドファンディング - READYFOR",
+      "url": "https://readyfor.jp/projects/kanau",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:39.895914+09:00",
+      "published_at": "2026-11-28T21:17:13+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 10,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "旧皇居の修繕クラファンで仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T17:10:26+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "bc817e36f69b",
+      "title": "石井、５５００万円減 プロ野球 - ヨコハマ経済新聞",
+      "url": "https://www.hamakei.com/gpnews/1779452/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:34.469420+09:00",
+      "published_at": "2026-11-29T16:47:41+09:00",
+      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
+      "description": "阪神の石井は５５００万円減の１億４５００万円。開幕前に左アキレス腱（けん）断裂の大けがをし、９月に１軍復帰を果たした。来季は先発に挑戦する。（金額は推定）＝２９日、兵庫県西宮市 【時事通信社】",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: プロ野球の年俸記事で仏教とは無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T17:10:20+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "a9f4d988f85a",
+      "title": "大阪歴史博物館、杭全神社所蔵の「剣 銘 國永」を27年1月から初一般公開へ - Dellows News",
+      "url": "https://news.dellows.jp/1050660/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:32.220007+09:00",
+      "published_at": "2026-11-29T21:27:45+09:00",
+      "image_url": "https://news.dellows.jp/wp-content/uploads/2026/11/1050660_1.jpg",
+      "description": "大阪歴史博物館は、杭全神社（大阪市平野区平野宮町2－1－67）が所蔵する平安時代の刀剣「剣 銘 國永」を、令和9年（2027）1月6日（水）から2月23日（火・祝）まで公開します。境内にある築300年",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "刀剣の初公開で仏像ではない。仏像関連性が低い",
+        "event": {
+          "event_name": "剣 銘 國永 初一般公開",
+          "place": "大阪歴史博物館（大阪市中央区）",
+          "start_date": "2027-01-06",
+          "end_date": "2027-02-23"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T17:10:26+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "a3d673d1a198",
+      "title": "花巻温泉「日帰り温泉蓬莱湯」12月1日営業再開 中東情勢で重油確保困難、8カ月休止 - なびたび北東北",
+      "url": "https://www.navitabi.jp/article/11751",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:29.465624+09:00",
+      "published_at": "2026-11-30T11:07:37+09:00",
+      "image_url": "https://www.navitabi.jp/data/img/2026/1130/117510100MA45989186.jpg",
+      "description": "花巻市湯本の花巻温泉が運営する「日帰り温泉 蓬莱湯（ほうらいとう）」は１２月１日、営業を再開する。 中東情勢の影響による重油確保の問題と給湯配管の劣化で約８カ月間の休止を余儀なくされたが、地元客の「…",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 温泉の営業再開の話で仏像・寺院の話題ではない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T17:10:20+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "2a138989558d",
+      "title": "フランスが初代王者に ラグビー - ヨコハマ経済新聞",
+      "url": "https://www.hamakei.com/index.php/gpnews/1779475/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:27.260613+09:00",
+      "published_at": "2026-11-30T11:25:53+09:00",
+      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
+      "description": "ラグビーの新国際大会ネーションズチャンピオンシップは２９日、ロンドン郊外のトゥイッケナムで最終戦の最終日が行われ、北半球グループ１位のフランスが南半球１位の南アフリカに競り勝ち、初代王者となった。 【AFP時事】",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ラグビーの国際大会結果で仏教とは無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T17:10:20+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "e9a06f7c9daf",
+      "title": "スペイン総選挙、右派が過半数制す - ヨコハマ経済新聞",
+      "url": "https://www.hamakei.com/index.php/gpnews/1779474/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:25.011983+09:00",
+      "published_at": "2026-11-30T11:25:54+09:00",
+      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
+      "description": "２９日投開票のスペイン総選挙は、不法移民問題や住宅難を巡る政府の対応を批判した中道右派・国民党と新興極右ボックスの２党で過半数を制した。写真は総選挙での勝利を受け、演説に臨む国民党のフェイホー党首。 【AFP時事】",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: スペイン総選挙の政治ニュースで仏教とは無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T17:10:20+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "397212856960",
+      "title": "人気作家・重松清の短編『あっつあつの、ほっくほく』 を朗読！ラジオ文芸館 - NHK",
+      "url": "https://www.nhk.or.jp/yamaguchi/info/articles/310/079/10/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T17:07:22.717686+09:00",
+      "published_at": "2026-11-30T15:40:17+09:00",
+      "image_url": "https://www.nhk.or.jp/yamaguchi/info/articles/310/079/10/img/og.jpg",
+      "description": "【NHK】直木賞作家・重松清の短編『あっつあつの、ほっくほく』を副島萌生アナウンサーの朗読でお届け。11月23日(月・祝)11:00FMで放送、11月30日まで聴き逃し配信",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 重松清の小説朗読で仏像・寺院とは無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T17:10:20+09:00",
+        "score_version": 10
+      }
+    },
     {
       "id": "7329c562bd50",
       "title": "「顔整いすぎ」AKB48“致死量の多幸感ポップス”全力パフォーマンスにアイドルファン驚き「最高メンバーすぎる」「AKBの顔面重要文化財まじすごいわ…」【GIFTフェス】 - ABEMA TIMES",
@@ -13284,347 +13687,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-11-29T14:14:45+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "a094b0906f13",
-      "title": "映画で『ちいかわ』にハマった横山ルリカ、母と京都旅で“ちい活”満喫 プライベートショット公開「ハマってますね〜」 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2017261",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T22:12:02.169770+09:00",
-      "published_at": "2026-11-27T03:22:29+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/1/6/0/4/160470f3419b4618eb2aea612b5bb68e_1.jpg",
-      "description": "元アイドリング!!!のメンバーでタレントの横山ルリカ（35）が5日、自身のインスタグラムを更新。 “ちい活”を満喫する近況を報告し、プ...",
-      "search_query": "\"伏見稲荷\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "タレントの京都旅で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:45+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "5ee6deb4c9c4",
-      "title": "根津美術館で企画展「彫る漆」が開催。収蔵後初公開となる填漆の重要文化財も（美術手帖） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/ef14208834b5a19f7bd90503e09fec7e2d7ca04b",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T22:12:01.080638+09:00",
-      "published_at": "2026-11-27T22:46:43+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00000009-btecho-000-2-view.jpg?exp=10800",
-      "description": "東京・南青山の根津美術館で、漆工技法のなかでも「彫る」表現に焦点を当てた企画展「彫る漆」が開催される。会期は12月5日〜2027年1月17日。東〜東南アジアで発展した多彩な「彫る」技法を体系的に紹介",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "漆工の企画展で仏像が主役でない",
-        "event": {
-          "event_name": "彫る漆",
-          "place": "根津美術館（東京都港区）",
-          "start_date": "2026-12-05",
-          "end_date": "2027-01-17"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:45+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "4ee89d1ee5da",
-      "title": "クリスマスの特別メニューも登場 - 香港経済新聞",
-      "url": "https://hongkong.keizai.biz/photoflash/3592/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T22:12:00.169586+09:00",
-      "published_at": "2026-11-28T01:45:24+09:00",
-      "image_url": "https://images.keizai.biz/hongkong_keizai/photonews/1795797841_b.jpg",
-      "description": "香港ディズニーランド・リゾートの冬の恒例イベント「A Disney Christmas（ディズニー・クリスマス）」が11月17日に開幕した。",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "ディズニーのイベントで無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:45+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "9637f1765865",
-      "title": "ホーム｜MOTOCLE - GooBike",
-      "url": "https://www.goobike.com/motocle/detail/160388",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T22:11:58.153567+09:00",
-      "published_at": "2026-11-28T09:13:48+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "バイク販売サイトで無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:45+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "99711e8f22e8",
-      "title": "【写真・画像】「顔整いすぎ」AKB48“致死量の多幸感ポップス”全力パフォーマンスにアイドルファン驚き「最高メンバーすぎる」「AKBの顔面重要文化財まじすごいわ…」【GIFTフェス】 2枚目 - ABEMA TIMES",
-      "url": "https://times.abema.tv/articles/photo/10292695?pn=2",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T22:11:47.905974+09:00",
-      "published_at": "2026-11-28T16:20:00+09:00",
-      "image_url": "https://times-abema.ismcdn.jp/mwimgs/c/d/1200w/img_cdee6080bd7615acf303129afdc31446682750.jpg",
-      "description": "【写真】AKB48が11月27日から29日にかけて東京・SGC HALL ARIAKEおよびTOYOTA ARENA TOKYOで開催中のアイドルフェス「GIFT ～Girls Idol Festival Tokyo～ supported by ABEMA」に出演。その中で“顔面重要文化財”とも評される人気メンバーのビジュアルに注目が集…",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "アイドルの比喩表現で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:45+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "4be8f7fbfc8a",
-      "title": "紅葉の時期に特別公開！修禅寺の庭園 裏山を利用した日本庭園を散策しながら（テレビ静岡ニュース） - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/suttv/region/suttv-40155",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T22:11:44.629425+09:00",
-      "published_at": "2026-11-28T18:50:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/suttv/m_suttv-40155.jpg",
-      "description": "静岡県伊豆市の修禅寺で紅葉が見ごろを迎え、境内の庭園が特別公開されています。 裏山を利用した「修禅寺…",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 30,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "修禅寺の庭園公開。仏像に触れず庭園主役で上限内",
-        "event": {
-          "event_name": "修禅寺庭園 特別公開",
-          "place": "修禅寺（静岡県伊豆市）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:45+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "3848254f2cb0",
-      "title": "寺島実郎さん、ＡＩ社会でも「人間は損得や合理性だけでは動かない」…「薬師寺まほろば塾」山梨塾 - 読売新聞",
-      "url": "https://www.yomiuri.co.jp/national/20261128-GYT1T00203/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T22:11:42.070711+09:00",
-      "published_at": "2026-11-28T20:25:00+09:00",
-      "image_url": "https://www.yomiuri.co.jp/media/2026/11/20261128-GYT1I00205-1.jpg?type=ogp",
-      "description": "【読売新聞】 日本人の心のあり方を考える「薬師寺まほろば塾」（法相宗大本山薬師寺、読売新聞社主催）の山梨塾が２８日、甲府市の山梨県地場産業センター「かいてらす」で開かれた。塾長の大谷 徹奘 （ てつじょう ） ・薬師寺副住職と、日本",
-      "search_query": "\"薬師寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "薬師寺の講座で仏像に触れず。講演レポート",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:57+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "1a9c09e9c146",
-      "title": "山添村毛原廃寺へ 山添村70周年シンポジウムも - 選挙ドットコム",
-      "url": "https://go2senkyo.com/seijika/185434/posts/1594031",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T22:11:39.607499+09:00",
-      "published_at": "2026-11-28T21:23:04+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "\"唐招提寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 10,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "廃寺の話題でシンポジウム告知。仏像なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:57+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "c55730dc742f",
-      "title": "《群馬のイベント情報》横浜日帰りツアー（館林市発着） - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/jomo/region/jomo-20261126133101",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T21:11:53.909368+09:00",
-      "published_at": "2026-11-27T14:30:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/-/20261125112023/img/dmenu_service-brand-logo_200x200.png",
-      "description": "横浜日帰りツアー 横浜中華街＆クリスマスマーケットin横浜赤レンガ倉庫日帰りバスツアー（12月12日、10時…",
-      "search_query": "特別公開 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "バスツアー情報で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:57+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "e3fb4b8622c8",
-      "title": "益山・石仏寺で出会う、600年頃の百済石造如来坐像と大きな光背 - www.famtimes.co.kr",
-      "url": "https://www.famtimes.co.kr/ja/news/articleView.html?idxno=705841",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T21:11:50.117337+09:00",
-      "published_at": "2026-11-28T17:06:52+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 35,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "韓国の石仏紹介。国内向けでなく速報性も低い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:57+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "caec424f4781",
-      "title": "寺島実郎さん、ＡＩ社会でも「人間は損得や合理性だけでは動かない」…「薬師寺まほろば塾」山梨塾 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/yomiuri/nation/yomiuri-20261128-GYT1T00203",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T21:11:48.765403+09:00",
-      "published_at": "2026-11-28T20:25:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/-/20261125112023/img/dmenu_service-brand-logo_200x200.png",
-      "description": "日本人の心のあり方を考える「薬師寺まほろば塾」（法相宗大本山薬師寺、読売新聞社主催）の山梨塾が２８…",
-      "search_query": "\"薬師寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": true,
-        "reason": "読売記事の転載で重複、仏像なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T14:14:57+09:00",
         "score_version": 10
       }
     },
