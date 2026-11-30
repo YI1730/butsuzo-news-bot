@@ -1,6 +1,99 @@
 {
-  "last_updated": "2026-11-30T08:12:04.808728+09:00",
+  "last_updated": "2026-11-30T09:06:10.216770+09:00",
   "items": [
+    {
+      "id": "848f893c8903",
+      "title": "東京国立博物館「大徳寺展」会館中に照明機材落下 客・作品に被害なし、翌日は通常開館 - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/05aa70c9b925ebdc94c6f956126002ffb827a6fa",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T09:06:04.537896+09:00",
+      "published_at": "2026-11-29T13:16:00+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261127-00000016-jct-000-2-view.jpg?exp=10800",
+      "description": "東京・上野公園にある「東京国立博物館」で開催中の特別展「大徳寺 本朝無双之禅苑」の会場で照明機材が落下する事故が起きた。同館広報室によると、落下した照明機材は撤去し、事故の翌日は通常通り開館した。【",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 33,
+        "category": "事件・被害",
+        "duplicate": false,
+        "reason": "大徳寺展で照明落下事故。被害なく仏像の話でもないため低め。速報枠として扱う",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T09:09:59+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "23e1ad4f44da",
+      "title": "日本初 重要文化財の監獄建築→ラグジュアリーホテルに 秘密を紐解く 5日放送『新美の巨人たち』 - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/1984082?kw=%E7%A6%8F%E7%A5%88",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T09:06:03.320599+09:00",
+      "published_at": "2026-11-30T03:33:06+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/b/8/3/3/b8334b1075406532b378f8af29a5c5b1_1.jpg",
+      "description": "テレビ東京で5日午後10時から、『新美の巨人たち』が放送される。【写真】監獄だったとは思えない…超豪華な内装 日本初となる重要文化財の...",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "監獄建築のホテル化で寺院・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T09:09:59+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "ba65bd862fa0",
+      "title": "『ケロロ軍曹』完全新作TVアニメ、10月3日朝に放送開始 キャスト交代で全て一新！小市眞琴ら5人発表 - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/1985040?kw=%E6%9C%AB%E9%95%B7",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T09:06:02.174859+09:00",
+      "published_at": "2026-11-30T06:56:15+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/3/b/d/f/3bdf8feee5021e1ea43d854607fb4f82_1.jpg",
+      "description": "テレビアニメ『ケロロ軍曹』の完全新作『ケロロ軍曹☆』が、10月3日から毎週土曜日午前9時30分より、テレ東系列6局ネットにて放送される...",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: アニメ『ケロロ軍曹』の放送情報で仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T09:09:56+09:00",
+        "score_version": 10
+      }
+    },
     {
       "id": "0efa181ed5cd",
       "title": "画像 | 秀吉毒殺計画でも茶道具転売でもない…千利休が切腹を命じられる決め手となった\"大徳寺にある物\" - PRESIDENT Online（プレジデントオンライン）",
@@ -12608,99 +12701,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "応挙展の絵画中心。三十三間堂は図の題材のみ",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T15:14:59+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "aa1c4b6fa5c2",
-      "title": "くだまつ健康パークに期間限定でオープンするカキ小屋「黄色いさかな」が提供するカキ - 周南経済新聞",
-      "url": "https://shunan.keizai.biz/photoflash/11631/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T13:12:19.187464+09:00",
-      "published_at": "2026-11-25T22:43:12+09:00",
-      "image_url": "https://images.keizai.biz/shunan_keizai/photonews/1795605949_b.jpg",
-      "description": "カキ小屋「黄色いさかな」が11月6日、くだまつ健康パーク（下松市平田）のガーデンエリアに期間限定オープンした。",
-      "search_query": "観音堂 開帳",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "カキ小屋で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T15:14:59+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "21b8375a8fc2",
-      "title": "週末に行きたい紅葉おすすめスポット 神宮外苑や京都・東福寺が見頃に - ウェザーニュース",
-      "url": "https://weathernews.jp/news/202611/250081/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T13:12:18.256574+09:00",
-      "published_at": "2026-11-26T13:38:00+09:00",
-      "image_url": "https://gvs.weathernews.jp/s/topics/img/202611/202611250081_top_img_A.jpg?1795654629",
-      "description": "今週末は都内で紅葉が見頃です。明治神宮外苑のいちょう並木や高尾山のほか、京都・東福寺や香川・栗林公園でも楽しめます。28日(土)は東北から中部で雨ですが、29日(日)は太平洋側を中心に晴れて、紅葉狩りにおすすめです。",
-      "search_query": "\"東福寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "紅葉情報で仏像に触れず",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T15:14:59+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "cf20881d4aa4",
-      "title": "りくりゅう、そあいさんら一堂に - 岡山経済新聞",
-      "url": "https://okayama.keizai.biz/gpnews/1779368/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-28T13:12:16.888399+09:00",
-      "published_at": "2026-11-26T17:55:28+09:00",
-      "image_url": "https://images.keizai.biz/okayama_keizai/globalphoto/",
-      "description": "今年の世相を振り返る「変わりびな」が２６日、東京都内で報道各社に披露された。フィギュアスケート・ペアの「りくりゅう」や、ノーベル化学賞に選ばれた、そあい憲三さんらのひな人形が並んだ＝東京都台東区 【時事通信社】",
-      "search_query": "(千手観音 OR 十一面観音 OR 愛染明王)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "変わりびなで無関係",
         "event": {
           "event_name": "",
           "place": "",
