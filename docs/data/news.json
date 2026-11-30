@@ -1,6 +1,285 @@
 {
-  "last_updated": "2026-11-30T18:12:07.903196+09:00",
+  "last_updated": "2026-11-30T19:12:22.632653+09:00",
   "items": [
+    {
+      "id": "e3e845130f7e",
+      "title": "オリコンニュース - FM NACK5 79.5MHz（エフエムナックファイブ）",
+      "url": "https://www.nack5.co.jp/oricon/2495937/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T19:12:22.631829+09:00",
+      "published_at": "2026-11-28T20:38:47+09:00",
+      "image_url": "https://www.nack5.co.jp/resources/images/open_graph_logo.png",
+      "description": "FM NACK5では最新のニュースや特集をいち早くお届けするために「ORICON NEWS」を配信しております。",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ラジオ局の一般説明で仏像・寺院の話題なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T19:14:51+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "93fb7d9440e0",
+      "title": "子役事務所の副社長が不同意性交等の疑いで逮捕… 俳優の妻に災難がふりかかる 30日放送『妻を引退します』第9話【あらすじ】 - 朝日新聞",
+      "url": "https://www.asahi.com/and/entertainment/17090092",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T19:12:14.833964+09:00",
+      "published_at": "2026-11-30T06:05:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 芸能・事件の話題で仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T19:14:51+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "13ace328b425",
+      "title": "【台湾】南国フルーツにお酒まで。絶対に食べるべきジェラート店おすすめ5選 (Hanako Web) - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/877efc8d18c922be8adab8f69a11ce42167060e7",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T19:12:05.606372+09:00",
+      "published_at": "2026-11-30T11:20:09+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261130-00010002-hanako-000-1-view.jpg?exp=10800",
+      "description": "台湾ではジェラート店が急増中！ ブームの秘密は？ おすすめ店を紹介します。",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 台湾のジェラート店紹介で仏教関連なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T19:14:51+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "a9ef128ce66b",
+      "title": "皇室の至宝 国宝や重要文化財も！ 皇居三の丸尚蔵館【グッド！いちおし】 - ABEMA",
+      "url": "https://abema.tv/video/episode/89-42_s0_p548341",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T19:12:02.894321+09:00",
+      "published_at": "2026-11-30T16:55:56+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 22,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "皇居三の丸尚蔵館の紹介で仏像の言及なし。仏像との関連薄い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T19:14:56+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "d38771431174",
+      "title": "増田陸「成長感じる」 ボクシング - 伊勢志摩経済新聞",
+      "url": "https://iseshima.keizai.biz/gpnews/1779486/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T19:12:01.536717+09:00",
+      "published_at": "2026-11-30T17:04:39+09:00",
+      "image_url": "https://images.keizai.biz/iseshima_keizai/globalphoto/",
+      "description": "初防衛成功から一夜明け、記者会見したＷＢＡバンタム級王者の増田陸。約３年前の日本タイトル戦で敗れた相手、堤聖也に激闘の末３―０の判定で雪辱し、「自分の成長を感じられて満足」と笑みを浮かべた＝３０日 【時事通信社】",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ボクシングの記事で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T19:14:51+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "4bde5a288a1d",
+      "title": "クリスマスを彩るトラム - 伊勢志摩経済新聞",
+      "url": "https://iseshima.keizai.biz/gpnews/1779485/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T19:11:59.442929+09:00",
+      "published_at": "2026-11-30T17:04:40+09:00",
+      "image_url": "https://images.keizai.biz/iseshima_keizai/globalphoto/",
+      "description": "２８日、チェコのプラハに、まばゆいばかりのイルミネーションで彩られたトラムが登場した。クリスマスが近づくこの時期恒例。光をまとったトラムやバスが街を巡ると、中世の街並みが一層華やかな雰囲気に包まれた。 【EPA時事】",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: プラハのクリスマストラムで仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T19:14:51+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "c6d0fd6e714b",
+      "title": "第10回「おじいちゃんの甲子園」古希の部 で「元気いしかわ古希」が準優勝 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3122477",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T19:11:57.391950+09:00",
+      "published_at": "2026-11-30T17:33:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mro/m_mro-3122477.jpg",
+      "description": "生涯現役で、白球を追い続けます。還暦を過ぎた元球児らが日本一を競う野球大会が27日、甲子園球場を舞台に…",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 高齢者野球大会で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T19:14:51+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "f2a4c16cfce7",
+      "title": "情報維新!やまぐち 木竜麻生さんが下松の魅力を満喫▽菊川そうめん使った絶品レシピ - NHK",
+      "url": "https://www.nhk.or.jp/yamaguchi/info/articles/310/080/21/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T19:11:55.087393+09:00",
+      "published_at": "2026-11-30T18:41:58+09:00",
+      "image_url": "https://www.nhk.or.jp/yamaguchi/info/articles/310/080/21/img/og.jpg",
+      "description": "【NHK】ちょこっとブラッサムは、俳優の木竜麻生さんが下松市を訪問。職人の高度な技にも初挑戦▼くらしプラスでは下関市の特産品「菊川そうめん」を使った絶品レシピを紹介",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 俳優の地域紹介・料理番組で仏教関連なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-11-30T19:14:51+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "413cb1241c7d",
+      "title": "南足柄市の「あしがら写友会」が大雄山最乗寺で作品展〈南足柄市・大井町・松田町・山北町・開成町〉 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/townnews/region/townnews-863918?fm=latestnews",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-11-30T19:11:51.967358+09:00",
+      "published_at": "2026-11-30T18:48:52+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/townnews/m_townnews-863918.jpg",
+      "description": "南足柄市の「あしがら写友会」が大雄山最乗寺で作品展〈南足柄市・大井町・松田町・山北町・開成町〉（タウンニュース）",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 12,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "写真愛好会の作品展で仏像に触れておらず無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-11-30T19:14:56+09:00",
+        "score_version": 10
+      }
+    },
     {
       "id": "131c9101f8d3",
       "title": "映画『国宝』230分超の特典映像の一部公開 吉沢亮らが挑んだ歌舞伎シーンの舞台裏、制作陣のこだわりも - 山陽新聞",
@@ -13406,287 +13685,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-11-29T13:32:07+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "f343730326df",
-      "title": "卓越した技能で文化遺産を修理、復元 木彫刻有馬白匠要治 有馬要治さん/「現代の名工」山口県内から選出の２人が語る - 山口新聞 電子版",
-      "url": "https://yama.minato-yamaguchi.co.jp/e-yama/articles/113763",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T06:11:56.544275+09:00",
-      "published_at": "2026-11-29T06:00:00+09:00",
-      "image_url": "https://yama.minato-yamaguchi.co.jp/e-yama/articles/picture/id/97526/fn/Et26y280038m.jpg",
-      "description": "厚労省が発表した卓越した技能者「現代の名工」に選ばれた木彫刻有馬白匠要治（山口県山口市）の有馬要治さん（７３）＝木彫刻＝は、数多くの社寺建築彫刻や欄間、仏像彫刻を手がけ、卓越した技能を生かしてユネスコ無形文化遺産の亀崎潮干祭（愛知県半田...",
-      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
-      "ai": {
-        "score": 30,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "名工の紹介で仏像彫刻は一部。公開や開催の話ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:15+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "350ab7d6b75a",
-      "title": "【2027年・京都】お正月限定の特別な「御朱印」巡り！ 未（ひつじ）年に手に入れたいおすすめの社寺3選 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/miyoca/trend/miyoca-5155",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T06:11:53.613427+09:00",
-      "published_at": "2026-11-29T06:04:14+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/miyoca/m_miyoca-5155.jpg",
-      "description": "2027年のお正月限定御朱印を授与する社寺をご紹介 旧年の感謝を伝えるとともに、新しい一年の無病息災…",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "正月御朱印の紹介で仏像に触れていない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:15+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "045fd038f471",
-      "title": "日本三景、松島の歴史と魅力とは？ 長野県含む全国の小学生が取材し体感 - 信濃毎日新聞デジタル",
-      "url": "https://www.shinmai.co.jp/news/article/gf01dc4f8fg6gaeo67bomf80",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T06:11:51.524925+09:00",
-      "published_at": "2026-11-29T06:05:00+09:00",
-      "image_url": "https://image.shinmai.co.jp/web-image/20261129/gf01dc4f92g6gaeo67bomfhg_M.jpg",
-      "description": "全国こども記者交流会in宮城【2】 宮城県で10月31日、11月1日に開いた「全国こども記者交流会」に参加した小学生は、1日、松島町を訪れました。本堂などが国宝に指定されている瑞巌寺や、日本三景の一つである松島のシンボル「五大堂」を見学。最後は遊覧船で松島湾を巡って点在する島々がつくる美しい景色を",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 10,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "小学生の松島取材で仏像に触れていない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:15+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "8f1c95d2aef6",
-      "title": "丹波亀山城址、出雲大神宮が初参加 京都・秋の非公開文化財特別公開（朝日新聞） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/404bf6c22039ce211f2246cf7b7a1ee11eb68b63",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T05:11:58.833382+09:00",
-      "published_at": "2026-11-26T10:45:01+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00000040-asahi-000-1-view.jpg?exp=10800",
-      "description": "開催中の「京都非公開文化財特別公開」（朝日新聞社特別協力）に、京都府亀岡市の丹波亀山城址（じょうし）と出雲大神宮が初参加している。普段は公開されない建物や仏像などを披露する寺社が多い中、ひとひねりし",
-      "search_query": "文化財 特別公開 仏像 市",
-      "ai": {
-        "page_checked": true,
-        "page_date": "2026-11-26",
-        "score": 45,
-        "category": "その他の仏像関連",
-        "duplicate": true,
-        "reason": "京都非公開文化財特別公開の紹介。仏像は一般論で、配信から74時間経過",
-        "event": {
-          "event_name": "京都非公開文化財特別公開",
-          "place": "丹波亀山城址・出雲大神宮（京都府亀岡市）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:15+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "5414428a83ba",
-      "title": "「顔整いすぎ」AKB48“致死量の多幸感ポップス”全力パフォーマンスにアイドルファン驚き「最高メンバーすぎる」「AKBの顔面重要文化財まじすごいわ…」【GIFTフェス】（ABEMA TIMES） - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/abematimes/trend/abematimes-10292695",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T05:11:55.997029+09:00",
-      "published_at": "2026-11-28T16:20:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/abematimes/m_abematimes-10292695.jpg",
-      "description": "AKB48が11月27日から29日にかけて東京・SGC HALL ARIAKEおよびTOYOTA ARENA TOKYOで開催中のアイドルフェ…",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "アイドルの比喩表現で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:15+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "c3e6f43cfd52",
-      "title": "寺島実郎さん、ＡＩ社会でも「人間は損得や合理性だけでは動かない」…「薬師寺まほろば塾」山梨塾 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/yomiuri/nation/yomiuri-20261128-GYT1T00203",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T05:11:53.385737+09:00",
-      "published_at": "2026-11-28T20:25:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/-/20261125112023/img/dmenu_service-brand-logo_200x200.png",
-      "description": "日本人の心のあり方を考える「薬師寺まほろば塾」（法相宗大本山薬師寺、読売新聞社主催）の山梨塾が２８…",
-      "search_query": "\"薬師寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 20,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "薬師寺の講演会報告で仏像に触れず、終了済み",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:15+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "df23a7265af5",
-      "title": "奈良：薬師寺まほろば塾山梨塾 寺島実郎さん講演：地域ニュース - 読売新聞",
-      "url": "https://www.yomiuri.co.jp/local/nara/news/20261128-GYTNT00250/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T05:11:48.577574+09:00",
-      "published_at": "2026-11-29T05:00:00+09:00",
-      "image_url": "https://www.yomiuri.co.jp/media/2026/11/20261128-GYTNI00254-1.jpg?type=ogp",
-      "description": "【読売新聞】 甲府市の山梨県地場産業センター「かいてらす」で２８日に開かれた「薬師寺まほろば塾」（法相宗大本山薬師寺、読売新聞社主催）の山梨塾。国際政治や経済の分野で活躍し、日本総合研究所の会長を務める寺島実郎さんが登壇し、現代の",
-      "search_query": "\"薬師寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 15,
-        "category": "寺院の行事",
-        "duplicate": true,
-        "reason": "同じ講演会の報告記事で重複、仏像に触れず",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:15+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "5335f31f6a75",
-      "title": "京都の世界遺産・仁和寺「クマ目撃」で異例の入山禁止 霊場に半年以上入れず対応苦慮「忘れ去られる」 - 京都新聞デジタル",
-      "url": "https://www.kyoto-np.co.jp/articles/-/1834880",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T05:11:46.760642+09:00",
-      "published_at": "2026-11-29T05:05:00+09:00",
-      "image_url": "https://kyoto-np.ismcdn.jp/mwimgs/c/d/1200wm/img_cd932d2602ad4d3b4993893591207a3f2062993.jpg",
-      "description": "真言宗御室派の総本山で世界遺産の仁和寺（京都市右京区）が、２００年の歴史を持つ境内の「御室八十八カ所霊場」への入山禁止を半年以上も解除できずにいる。原因は周辺で相次ぐクマの目撃情報で、今も受け入れ再開の見通しは立っていない。閉山が長期間に及ぶのは異例といい、寺院関係者は対応に苦慮している。 御室八十八カ所霊場は、仁和寺の裏手にある成就山（じょうじゅさん）（標高約２３６メートル）の山道約３キロに点在するお堂を指す。四国八十八カ所の札所に巡礼できない人々のために、寺院が１８２７（文政２）年に開いた。各堂を巡ることで本場の四国八十八カ所霊場を巡礼する「お遍路」と同じご利益を得られるとして、参拝者に人気を集める。 ２０２７年の創建２００年を目前に、仁和寺に苦渋の決断を迫ったのが全国で出没が相次ぐクマだった。寺院の周辺でも",
-      "search_query": "\"仁和寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 35,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "仁和寺の霊場入山禁止。仏像の話ではなく霊場・クマ対応",
-        "event": {
-          "event_name": "",
-          "place": "仁和寺（京都市右京区）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:15+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "24e183530461",
-      "title": "京都・室町に本店を構える「然花抄院」と『劇場版 薬屋のひとりごと 亡妃の秘宝』の特別コラボレーションが決定！ - 時事ドットコム",
-      "url": "https://www.jiji.com/jc/article?k=000000005.000174568&g=prt",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T04:11:43.808352+09:00",
-      "published_at": "2026-11-26T11:16:00+09:00",
-      "image_url": "https://prcdn.freetls.fastly.net/release_image/174568/5/174568-5-f20b07029bea24bdeac3c86c063e1d43-1921x1281.jpg",
-      "description": "［株式会社然花抄院］～作品の世界観と秘宝の輝きを表現した限定創作菓子をはじめ、優美な雅菓を期間限定で発売～株式会社 然花抄院（本社：京都府京都市中京区蛸薬師町271-1、代表取締役：荒木茂野）は、2026年12月11日（金）公開の『劇場版 薬屋のひとりごと 亡妃の秘宝』とのコラボレーション商品を、2026年12月上旬より直営店舗および公式オンラインショップにて期間限定で販売いたします。『劇場版 薬屋のひとりごと 亡妃の秘宝』× 然花抄院コラボレーション詳細■ コラボレーションの背景 京都室町通り…",
-      "search_query": "薬師如来 公開 町",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "菓子店と映画のコラボ宣伝で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:15+09:00",
         "score_version": 10
       }
     },
