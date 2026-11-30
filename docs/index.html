@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 11月30日 17:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 11月30日 17:18<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -11891,7 +11891,7 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・776件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・774件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://iseshima.keizai.biz/gpnews/1779476/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">中村敬斗、リーグ戦初得点 サッカー - 伊勢志摩経済新聞</a><span class="block text-[11px] text-gray-400">11-30・サッカーの試合結果で仏像・寺院と無関係</span></li>
@@ -12668,8 +12668,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/chuplus/region/chuplus-1340205" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">コミカル演技で笑いを誘う　「名張子ども狂言の会」35周年の能楽祭 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">11-16・狂言の会で仏像・寺院・仏教美術と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://shunan.keizai.biz/gpnews/1779068/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">フアン前ＣＥＯ、復帰模索か - 周南経済新聞</a><span class="block text-[11px] text-gray-400">11-16・半導体企業の経営問題で仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://hongkong.keizai.biz/gpnews/1779076/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">定数削減、少数意見反映に難 - 香港経済新聞</a><span class="block text-[11px] text-gray-400">11-16・衆院議員定数削減の政治記事で仏教と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/article/chuplus/region/chuplus-1340205" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">コミカル演技で笑いを誘う　「名張子ども狂言の会」35周年の能楽祭 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">11-16・狂言・能楽の話で仏像・寺院・仏教美術と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://shunan.keizai.biz/photoflash/11597/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">「岩国カークルージング＆モーターショウ」過去の様子 会場に並ぶアメリカン雑貨 - 周南経済新聞</a><span class="block text-[11px] text-gray-400">11-16・カーイベントで仏像・寺院・仏教美術と無関係</span></li>
       </ul>
     </details>
     </div>
@@ -31826,7 +31824,7 @@ Colaxi 瞑想ブッダ像 アンティーク調 座釈迦像 な彫刻 レジン
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-11-30T17:12:15.367822+09:00';
+    const PAGE_UPDATED = '2026-11-30T17:18:25.890444+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
