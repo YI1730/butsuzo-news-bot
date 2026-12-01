@@ -1,6 +1,347 @@
 {
-  "last_updated": "2026-12-01T08:12:06.563330+09:00",
+  "last_updated": "2026-12-01T09:12:19.015377+09:00",
   "items": [
+    {
+      "id": "56d69692f4a5",
+      "title": "伏見稲荷大社｜1月1日 歳旦祭",
+      "url": "https://inari.jp/rite/?month=1月",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-01T09:12:19+09:00",
+      "published_at": "2026-12-01T09:12:19+09:00",
+      "image_url": "",
+      "description": "1300年にわたって、人々の信仰を集め続ける「お稲荷さん」の総本宮 伏見稲荷大社の公式ホームページ",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "伏見稲荷の歳旦祭の案内で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T09:16:14+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "cffb2be69742",
+      "title": "喜ぶＧ大阪イレブン Ｊリーグ - ヨコハマ経済新聞",
+      "url": "https://www.hamakei.com/gpnews/1779458/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:12:19.013896+09:00",
+      "published_at": "2026-11-29T18:47:41+09:00",
+      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
+      "description": "明治安田Ｊ１リーグは２９日、各地で第１７節の残り５試合が行われ、Ｇ大阪は川崎に逆転勝ちし、５試合ぶりの白星。写真は喜ぶＧ大阪イレブン＝神奈川・ＵｖａｎｃｅとどろきスタジアムｂｙＦｕｊｉｔｓｕ 【時事通信社】",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: サッカーJリーグの試合結果で仏教関連なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T09:16:10+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "528fff8efc2b",
+      "title": "琵琶湖観光のおすすめスポット12選！湖畔の絶景と船旅の楽しみ方 - 滋賀報知新聞",
+      "url": "https://shigahochi.co.jp/trip/lake-biwa-sightseeing/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:12:16.744991+09:00",
+      "published_at": "2026-11-30T09:00:49+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "琵琶湖の観光まとめで仏像に触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T09:16:14+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "d9ca1744c9b1",
+      "title": "今永昇太、レンジャーズと合意 - ヨコハマ経済新聞",
+      "url": "https://www.hamakei.com/gpnews/1779471/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:12:15.329594+09:00",
+      "published_at": "2026-11-30T09:47:42+09:00",
+      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
+      "description": "米大リーグのカブスからフリーエージェント（ＦＡ）になっていた今永昇太投手（３３）が、レンジャーズと３年総額５１００万ドル（約８１億円）の契約で合意したと、２９日に複数の米メディアが報じた。 【AFP時事】",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 野球選手の契約報道で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T09:16:10+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "f5f97bc04a88",
+      "title": "世界一の「牛久大仏」を訪れて《ふるほんや見聞記》23 - NEWSつくば",
+      "url": "https://newstsukuba.jp/63255/01/12/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:12:11.926938+09:00",
+      "published_at": "2026-12-01T06:00:00+09:00",
+      "image_url": "https://newstsukuba.jp/news/wp-content/uploads/2026/11/1ce97aeda2cbd58d86a3154be063f9fe-scaled.jpg",
+      "description": "【コラム・岡田富朗】常陸国（現在の茨城県）は、鎌倉時代に親鸞聖人が約20年にわたって布教活動に専念したゆかりの地です。",
+      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
+      "ai": {
+        "score": 30,
+        "category": "その他の仏像関連",
+        "duplicate": false,
+        "reason": "牛久大仏の訪問コラムで新情報なし。速報性も低い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T09:16:14+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "541ee7cf293b",
+      "title": "映画『国宝』230分超の特典映像の一部公開 吉沢亮らが挑んだ歌舞伎シーンの舞台裏、制作陣のこだわりも - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/2028870",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:12:08.908651+09:00",
+      "published_at": "2026-12-01T06:11:39+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/c/4/2/6/c426c8e4ffeca43fac51f2946ad155cf_1.jpg",
+      "description": "吉沢亮主演、李相日監督の映画『国宝』のBlu-ray＆DVDが12月2日に発売される。これに先駆け、豪華版に収録される230分超の特典...",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 2,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "映画『国宝』の特典映像で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T09:16:14+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "f212fa553bfa",
+      "title": "金沢区 消防出初式 1/5 - 横浜金沢観光協会",
+      "url": "https://yokohama-kanazawakanko.com/2026/12/01/202612event303/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:12:06.594951+09:00",
+      "published_at": "2026-12-01T06:22:20+09:00",
+      "image_url": "",
+      "description": "金沢区 消防出初式 2027/1/5のご紹介。神奈川県横浜市金沢区：横浜金沢観光協会では地元金沢区にある多くの歴史的・文化的資産＆豊かな観光資源を有効に活用し「地域から発信する観光のまち金沢」の実現に向け、様々な事業を展開しております。",
+      "search_query": "\"金沢文庫\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 消防出初式の案内で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T09:16:10+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "015d7ad4d575",
+      "title": "海の公園フリーマーケット 12/6･13 - 横浜金沢観光協会",
+      "url": "https://yokohama-kanazawakanko.com/2026/12/01/202612event130/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:12:04.135829+09:00",
+      "published_at": "2026-12-01T06:41:55+09:00",
+      "image_url": "",
+      "description": "海の公園フリーマーケット 2026/12/6･13のご紹介。神奈川県横浜市金沢区：横浜金沢観光協会では地元金沢区にある多くの歴史的・文化的資産＆豊かな観光資源を有効に活用し「地域から発信する観光のまち金沢」の実現に向け、様々な事業を展開しております。",
+      "search_query": "\"金沢文庫\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: フリーマーケットの案内で仏像・寺宝の話題なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T09:16:10+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "02f309dc5758",
+      "title": "株式会社ブルックリンの全株式取得（完全子会社化）のお知らせ - ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20052257?news_ref=watch_20_nw19998949",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:12:01.515863+09:00",
+      "published_at": "2026-12-01T06:48:36+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "\"仁和寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 企業の株式取得ニュースで仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T09:16:10+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "b466e1eceea5",
+      "title": "12月の限定ご朱印、「末広稲荷」様・「招杜羅（かとら）大将」様・「月光菩薩」様のご朱印を頒布開始【一畑山薬師寺】 - 千葉テレビ放送株式会社",
+      "url": "https://www.chiba-tv.com/plus/detail/2026122275610",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:12:00.133040+09:00",
+      "published_at": "2026-12-01T08:02:38+09:00",
+      "image_url": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1500271318392767792/origin_1.png",
+      "description": "一畑山薬師寺は、月替わりの12月限定ご朱印の頒布を開始いたします。「大祭ご朱印」から末広稲荷様、十二... （ラブすぽ）（チバテレ+プラス）",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 35,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "月光菩薩の限定御朱印で仏像の公開ではなく授与品の案内",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T09:16:14+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "08e0d8355118",
+      "title": "渡良瀬遊水地の魅力を写真で　小山市がフォトコン　きょうから作品募集　 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/tokyo/region/tokyo-531865",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T09:11:57.808216+09:00",
+      "published_at": "2026-12-01T08:23:05+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/tokyo/m_tokyo-531865.jpg",
+      "description": "栃木県小山市は「渡良瀬遊水地フォトコンテスト2027」の作品を1日から募集する。遊水地をテーマにした唯一…",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 遊水地の写真コンテストで仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T09:16:10+09:00",
+        "score_version": 10
+      }
+    },
     {
       "id": "0d28372aff0d",
       "title": "石山寺｜お知らせ 2026年12月1日 石山寺 12月の行事予定",
@@ -13783,316 +14124,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-11-29T17:45:01+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "cb1a1dfec832",
-      "title": "「顔面重要文化財」でV字回復、紅白も…AKB48が「昔と全然違う」、新規ファン爆増　新エースの素顔 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/encount/entertainment/encount-1104904",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:42:31.923137+09:00",
-      "published_at": "2026-11-29T10:10:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/encount/m_encount-1104904.jpg",
-      "description": "アイドル界の勢力図を塗り替える新エース・伊藤百花 かつて国民的アイドルグループとして一時代を築いたAKB…",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "アイドルの比喩表現で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T17:45:05+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "c1f41672bcd3",
-      "title": "韓国ドラマ『神の宝珠』アマプラで視聴する方法！配信いつから？｜ラブリーkayoppiブログ - Howl.Link",
-      "url": "https://t.co/aBCmE0HWWo",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:42:29.725984+09:00",
-      "published_at": "2026-11-29T14:50:46+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 韓国ドラマの配信情報で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-11-29T17:45:01+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "0f3635a4c743",
-      "title": "御開帳にまつわる逸話 善光寺福生院の93歳･前住職が紹介 - 信濃毎日新聞デジタル",
-      "url": "https://www.shinmai.co.jp/news/article/gf01dc5tsncqj6e1ga878rh0",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:42:28.458179+09:00",
-      "published_at": "2026-11-29T17:22:00+09:00",
-      "image_url": "https://image.shinmai.co.jp/web-image/20261129/gf01dc5tsncqj6e1ga878rhg_M.jpg",
-      "description": "善光寺福生院（長野市）の前住職で大僧正の村上光田（こうでん）さん（93）が29日、「ディープな善光寺あれこれ」と題して福生院で講演した。来年の善光寺御開帳を前に、御開帳にまつわる逸話などを紹介し、市民ら約50人が熱心に聞いた。 村上さんは10代から比叡山延暦寺（大津市）で修行し、山中を歩き礼拝を",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 45,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "善光寺御開帳の逸話の講演。仏像の公開自体ではなく講演の報告で優先度低",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T17:45:05+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "d2dda766c486",
-      "title": "「食べやすい味付けに」旬の加賀野菜3種を惣菜化 金沢市や近郊のスーパーで販売 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3118090",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:12:08.434407+09:00",
-      "published_at": "2026-11-27T17:46:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mro/m_mro-3118090.jpg",
-      "description": "源助ダイコンや五郎島金時など加賀野菜をたっぷり使った惣菜がお目見えです。金沢市が地元の旬の野菜を使っ…",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 加賀野菜の惣菜販売で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-11-29T17:14:25+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "5089e586158c",
-      "title": "東京国立博物館「大徳寺展」会館中に照明機材落下 客・作品に被害なし、翌日は通常開館 - UQライフ",
-      "url": "https://portal.uqmobile.jp/detail/1/5/9/10188_9_r_20261127_1795778681664559",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:12:07.251171+09:00",
-      "published_at": "2026-11-27T20:21:00+09:00",
-      "image_url": "https://www.uqwimax.jp/common2/images/ogp.png",
-      "description": "UQ mobile（モバイル）の公式サイトです。UQ mobileの「UQ LiFE ダウンロードのご案内」のサポートページ。au 5G/4G LTEで快適に、eSIM対応もUQ mobile！",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 35,
-        "category": "事件・被害",
-        "duplicate": false,
-        "reason": "大徳寺展で照明落下、被害なし。仏像との関係が薄く44時間経過",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "breaking",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T17:14:29+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "8b63c9f48a21",
-      "title": "3000年の歴史を持つスパ銭!? 重要文化財に日帰り入浴「日本最古の温泉」超人気！ イモ洗いにならないための攻略法 - Excite エキサイト",
-      "url": "http://www.excite.co.jp/news/article/Trafficnews_728170/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:12:05.112349+09:00",
-      "published_at": "2026-11-28T14:12:00+09:00",
-      "image_url": "https://s.eximg.jp/exnews/feed/Trafficnews/47/Trafficnews_728170/Trafficnews_728170_1.jpg",
-      "description": "「重要文化財の建物で日帰り入浴」という、日本でも稀有な体験ができる道後温泉本館は国内外の観光客で賑わいます。旅行者がまず面食らうのは、そのスーパー銭湯並みのコースの多さ。選択を誤ると辛い体験になる恐れ...",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "道後温泉の入浴案内で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T17:14:29+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "bba1e920ec85",
-      "title": "「顔整いすぎ」AKB48“致死量の多幸感ポップス”全力パフォーマンスにアイドルファン驚き「最高メンバーすぎる」「AKBの顔面重要文化財まじすごいわ…」【GIFTフェス】 - ライブドアニュース",
-      "url": "https://news.livedoor.com/article/detail/32925658/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:12:03.546728+09:00",
-      "published_at": "2026-11-28T16:20:00+09:00",
-      "image_url": "https://image.news.livedoor.com/newsimage/stf/7/4/74655_1585_900ae958c6ee9fd03d5e8f1ce27647f7.jpg",
-      "description": "AKB48が11月28日、アイドルフェスGIFTのDAY2に出演し、全14曲を披露した。伊藤百花が「顔面重要文化財」と評されるビジュアルで注目を集め、称賛が寄せられた。約50分のステージにファンから「最高メンバーすぎる」などの歓喜の声が上がった",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 1,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "アイドルの「顔面重要文化財」は比喩で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T17:14:29+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "d84c9ca4bbc1",
-      "title": "二階堂蓮は６位 Ｗ杯ジャンプ男子 - ヨコハマ経済新聞",
-      "url": "https://www.hamakei.com/gpnews/1779443/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:11:59.500902+09:00",
-      "published_at": "2026-11-29T11:08:54+09:00",
-      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
-      "description": "ノルディックスキーのワールドカップ（Ｗ杯）ジャンプは２８日、フィンランドのルカで男子個人第３戦が行われ、二階堂蓮が１３９．５メートルと１４７メートルを飛び、合計２８９．７点で６位に入った。 【EPA時事】",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: ジャンプ競技の結果でスポーツ記事",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-11-29T17:14:25+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "55c684453369",
-      "title": "元ABC増田紗織アナ「生足」すらーり！ミニスカゴルフファッション公開「さすがの美脚！」 - Infoseek",
-      "url": "https://news.infoseek.co.jp/article/nikkansports_202611290001079/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:11:57.386770+09:00",
-      "published_at": "2026-11-29T16:41:06+09:00",
-      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/nikkansports/nikkansports_202611290001079_0-enlarge.jpg",
-      "description": "フリーアナウンサー増田紗織（29）が29日までにインスタグラムを更新。ゴルフを楽しんだことを報告した。「ゴルフに行",
-      "search_query": "\"東福寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "アナウンサーのゴルフ記事で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T17:14:29+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "6903e9f69998",
-      "title": "細野勇策、初の年間王者 男子ゴルフ - ヨコハマ経済新聞",
-      "url": "https://www.hamakei.com/gpnews/1779450/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T17:11:55.758890+09:00",
-      "published_at": "2026-11-29T16:47:41+09:00",
-      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
-      "description": "男子ゴルフ・カシオ・ワールドオープン最終日。細野勇策が通算１２アンダーで７位となり、今季１試合を残して初の年間王者に決まった＝２９日、高知・Ｋｏｃｈｉ黒潮ＣＣ 【時事通信社】",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 男子ゴルフの年間王者記事でスポーツ記事",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-11-29T17:14:25+09:00",
         "score_version": 10
       }
     },
@@ -31259,34 +31290,6 @@
         "post_header": "【きょうから公開】",
         "post_format": 6,
         "notified": true
-      }
-    },
-    {
-      "id": "cd6b72de1af0",
-      "title": "東京国立博物館｜会员制度、校园成员",
-      "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=164",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-10-17T03:48:34+09:00",
-      "published_at": "2026-10-17T03:48:34+09:00",
-      "image_url": "https://www.tnm.jp/jp/exhibition/images/tmp/ogp/TNM_ogp.jpg",
-      "description": "会員制度、キャンパスメンバーズ",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "会員制度の案内で仏像公開と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-10-17T03:50:42+09:00",
-        "score_version": 5
       }
     },
     {
