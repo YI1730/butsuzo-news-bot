@@ -1,6 +1,411 @@
 {
-  "last_updated": "2026-12-01T14:12:12.455161+09:00",
+  "last_updated": "2026-12-01T15:12:33.053555+09:00",
   "items": [
+    {
+      "id": "884f4a06b2ba",
+      "title": "成田山新勝寺｜成田山の大しめ縄作り",
+      "url": "https://www.naritasan.or.jp/2026/12/01/14243/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-01T15:12:33+09:00",
+      "published_at": "2026-12-01T15:12:33+09:00",
+      "image_url": "https://www.naritasan.or.jp/nswp/wp-content/uploads/2026/12/IMG_E4619①-scaled.jpg",
+      "description": "毎年恒例の大しめ縄作りが進んでいます。成田山の大しめ縄は「照範じめ」といわれ、稲穂をつるしたような形が特徴で、横6.6メートル、縦1.2メートル、重さ200キロを超えます。約２ヶ月の制作期間を経て、今月25日に大本堂前に取り付けられ、新年を",
+      "ai": {
+        "score": 15,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "大しめ縄作りで仏像に触れず。行事のみで低評価",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T15:14:57+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "f48d18c08536",
+      "title": "円覚寺｜【居士林坐禅会】年末年始 休会のお知らせ",
+      "url": "https://www.engakuji.or.jp/news/39301/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-01T15:12:33+09:00",
+      "published_at": "2026-12-01T15:12:33+09:00",
+      "image_url": "https://www.engakuji.or.jp/wp-content/uploads/2019/11/ogp.png",
+      "description": "",
+      "ai": {
+        "score": 5,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "坐禅会の休会案内で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T15:14:57+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "449dc513f651",
+      "title": "親父 ライダーさんの投稿 - GooBike",
+      "url": "https://www.goobike.com/motocle/detail/2193931",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:12:33.052308+09:00",
+      "published_at": "2026-11-29T16:02:12+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: バイクの投稿で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T15:14:50+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "82f33c13dbc5",
+      "title": "ふわもこ刺繍が可愛い！ミッフィーの「サガラ刺繍ポーチ」がカプセルトイに登場 - 朝日新聞",
+      "url": "https://www.asahi.com/and/entertainment/17092367",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:12:24.944397+09:00",
+      "published_at": "2026-11-30T17:30:04+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ミッフィーのカプセルトイで仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T15:14:50+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "fc19f415121b",
+      "title": "吉岡秀隆、昨年は禁酒していた 田中泯手製のお茶を愛飲も「いまはお酒のほうに…」 - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/2003738?kw=%E8%B0%B7%E6%AD%8C%E6%B5%8F%E8%A7%88%E5%99%A8%E6%80%8E%E4%B9%88%E7%95%99%E7%97%95,google%E6%90%9C%E7%B4%A2%E7%95%99%E7%97%95%E5%A4%96%E9%93%BE%E4%BB%A3%E5%8F%91(%E7%94%B5%E6%8A%A5%EF%BC%9A@trace88)%E3%8A%99%EF%B8%8F24%E5%B0%8F%E6%97%B6%E6%94%B6%E5%BD%95%EF%BC%8C%E5%85%8D%E8%B4%B9%E6%B5%8B%E8%AF%95%E3%8A%99%EF%B8%8F%E8%B0%B7%E6%AD%8C%E6%90%9C%E7%B4%A2%E7%95%99%E7%97%95%E8%9C%98%E8%9B%9B%E6%B1%A0,google%E7%95%99%E7%97%95%E6%94%B6%E5%BD%95,%E8%B0%B7%E6%AD%8C%E6%90%9C%E7%B4%A2%E7%95%99%E7%97%95%E6%8E%A8%E5%B9%BF,google%E7%95%99%E7%97%95%E4%BB%A3%E5%8F%91(%E7%94%B5%E6%8A%A5%EF%BC%9A@trace88)%E6%90%9C%E7%B4%A2%E7%95%99%E7%97%95%E6%80%8E%E4%B9%88%E5%81%9A,google%E6%90%9C%E7%B4%A2%E7%95%99%E7%97%95%E8%BD%AF%E4%BB%B6,%E8%B0%B7%E6%AD%8C%E7%95%99%E7%97%95%E5%BC%95%E6%B5%81,google%E7%95%99%E7%97%95%E6%8A%80%E6%9C%AF,%E5%A6%82%E4%BD%95%E5%81%9A%E8%B0%B7%E6%AD%8Cseo%E6%8E%A8%E5%B9%BF%E7%95%99%E7%97%95,%E8%B0%B7%E6%AD%8C%E7%95%99%E7%97%95%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D,%E8%B0%B7%E6%AD%8Cseo%E7%95%99%E7%97%95,google%E7%95%99%E7%97%95%E5%B7%A5%E5%85%B7.ueb.0612",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:12:13.764065+09:00",
+      "published_at": "2026-12-01T03:45:14+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/c/d/f/8/cdf8d565c71cf0b9a0f8e3aec2ce8615_1.jpg",
+      "description": "俳優の吉岡秀隆が13日、東京国立博物館 平成館で行われた開創700年記念 特別展『大徳寺 本朝無双之禅苑』取材会に出席。【写真】木像と...",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 22,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "俳優の取材会記事で仏像の話が薄い。会期末近いが主役でない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T15:14:57+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "a1f5d6e09fa1",
+      "title": "津田健次郎、『旅サラダ』出演 岩手・盛岡＆平泉巡る 国宝の美しさに圧倒 - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/2005689?rct=oricon_geino&kw=WhatsApp%E8%80%81%E7%BE%A4%E8%B5%84%E6%BA%90%E6%9B%B4%E6%96%B0/ws%E8%80%81%E7%BE%A4%E8%B5%84%E6%BA%90%E8%A1%A5%E5%85%85%F0%9F%A4%96%3E[%E8%AE%A4%E5%87%86%E5%A4%A7%E8%BD%A9TG:@TC2397431747]%3Cws%E7%82%92%E7%BE%A4%E4%B8%93%E7%94%A8%E8%80%81%E7%BE%A4/ws%E9%AB%98%E6%B4%BB%E8%B7%83%E8%B5%84%E6%BA%90.anuv",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:12:11.482362+09:00",
+      "published_at": "2026-12-01T03:47:37+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/0/e/4/c/0e4c9d2cbeae3f72d2ae4e887849cc2a_1.jpg",
+      "description": "声優の津田健次郎が17日放送のABCテレビ・テレビ朝日系『朝だ！生です旅サラダ』（毎週土曜 前8：00）に出演する。【番組カット】コー...",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 22,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "旅番組の出演告知。放送日も過ぎており低評価",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T15:14:57+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "1d200c303b7f",
+      "title": "善光寺で「お注連張り」　300年以上続く正月行事　宿坊の門に新しい注連縄を飾り、穏やかな年越し願う「来年こそ良い年に」 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/nbs/region/nbs-31137",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:12:08.761313+09:00",
+      "published_at": "2026-12-01T11:52:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/nbs/m_nbs-31137.jpg",
+      "description": "お注連張り 常円坊（長野市） 長野市の善光寺で、正月行事の始まりとなる「お注連張り」が行われました。 …",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 18,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "善光寺の注連縄行事で仏像に触れず。事後報告",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T15:14:57+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "d157299e63ac",
+      "title": "国家人権博物館、白色テロの「女性」被害者に焦点当てた特別展 - Taiwan Today",
+      "url": "https://jp.taiwantoday.tw/AMP/151/287462",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:12:06.876537+09:00",
+      "published_at": "2026-12-01T11:58:47+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "台湾の人権博物館の特別展で無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T15:14:57+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "51f1d6ff3ef8",
+      "title": "「現代の名工」受賞を報告　山口 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/tys/region/tys-3123975",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:12:04.668645+09:00",
+      "published_at": "2026-12-01T12:11:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/tys/m_tys-3123975.jpg",
+      "description": "国がものづくりの分野ですぐれた技能者に贈る「現代の名工」。受賞した2人が県庁を訪れ、村岡知事に報告しま…",
+      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "現代の名工の受賞報告で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T15:14:57+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "5932b2da1135",
+      "title": "与党、防衛財源を議論 - 伊勢志摩経済新聞",
+      "url": "https://iseshima.keizai.biz/gpnews/1779508/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:12:01.764814+09:00",
+      "published_at": "2026-12-01T12:55:02+09:00",
+      "image_url": "https://images.keizai.biz/iseshima_keizai/globalphoto/",
+      "description": "自民党と日本維新の会は１日、政府が月内に予定する安全保障関連３文書の改定に関し、実務者による協議会を国会内で開いた。今後５年間の防衛費の財源に関し、増税や国債の増発、歳出改革が選択肢だとの意見が出た。 【時事通信社】",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 防衛財源の政治ニュースで仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T15:14:50+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "bd34516b6a44",
+      "title": "広島市 大塚駅西と大塚下観音東の２地区計画案を縦覧 - 建通新聞",
+      "url": "https://digital.kentsu.co.jp/articles/artcl_rglr/01M8QYZBGW9D8NCYF1K6GF54WQ",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:11:58.455050+09:00",
+      "published_at": "2026-12-01T13:54:00+09:00",
+      "image_url": "https://digital.kentsu.co.jp/logo_sns.png",
+      "description": "広島市は、西風新都のまちづくりで、大塚駅西地区と大塚下観音東地区の２地区の地区計画案をまとめ、縦覧手続きを開始した。",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "地名に観音が入るだけの都市計画記事",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T15:14:57+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "43027cb21fb2",
+      "title": "後醍醐天皇と一休を魅了した大徳寺の禅 開創700年の至宝と反骨精神に迫る - テレ朝NEWS",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/900205507.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:11:56.377060+09:00",
+      "published_at": "2026-12-01T14:28:00+09:00",
+      "image_url": "https://news.tv-asahi.co.jp/articles_img/900205507_1200.jpg",
+      "description": "東京国立博物館で開催中の「開創700年記念 特別展『大徳寺 本朝無双之禅苑』」。700年の歴史を物語る国宝や重要文化財の数々が一挙に公開されています。会期は12月6日までです。第2弾となる今回は、大",
+      "search_query": "(釈迦如来 OR 大日如来 OR 聖観音)",
+      "ai": {
+        "score": 58,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "大徳寺展は12月6日まで終了間近だが、禅画・墨蹟中心で仏像は脇役",
+        "event": {
+          "event_name": "開創700年記念 特別展「大徳寺 本朝無双之禅苑」",
+          "place": "東京国立博物館 平成館（東京都台東区）",
+          "start_date": "",
+          "end_date": "2026-12-06"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-01T15:14:57+09:00",
+        "score_version": 10,
+        "page_checked": true,
+        "page_date": "2026-12-01"
+      }
+    },
+    {
+      "id": "9a82d89cf365",
+      "title": "【義太夫節×落語】「敷居が高い」を覆す新感覚の伝統芸能体験！桂紋四郎の爆笑事前解説付き・素浄瑠璃公演が東京（日本橋） - ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20056852?news_ref=20_20",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-01T15:11:54.288171+09:00",
+      "published_at": "2026-12-01T14:51:28+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "\"二月堂\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 義太夫節と落語の公演で仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-01T15:14:50+09:00",
+        "score_version": 10
+      }
+    },
     {
       "id": "4a89629e8aac",
       "title": "文化庁 報道発表｜「スポーツ文化ツーリズムアワード2026」受賞団体の決定",
@@ -13933,351 +14338,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-11-30T00:14:31+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "c5d7e435f051",
-      "title": "上原浩治、お酒でイチローを激怒させた過去「めちゃくちゃ怒られました」 - 朝日新聞",
-      "url": "https://www.asahi.com/and/entertainment/17088119",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-30T00:12:07.882500+09:00",
-      "published_at": "2026-11-28T09:00:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 野球選手の逸話で仏教・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-11-30T00:14:31+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "94b4e112b19a",
-      "title": "枯山水の確立者・夢窓疎石が創建、水戸黄門も滞在…鎌倉・瑞泉寺の700年をたどる特別展 - Infoseek",
-      "url": "https://news.infoseek.co.jp/amp/article/sankein__life_arts_SKJ7C5R5UNNZNLGKPZG3FKZJRE/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-30T00:11:59.574561+09:00",
-      "published_at": "2026-11-28T09:03:31+09:00",
-      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/sankein/sankein__life_arts_SKJ7C5R5UNNZNLGKPZG3FKZJRE_0-enlarge.jpg",
-      "description": "作庭家として名高い禅僧、夢窓疎石（むそう・そせき、1275～1351年）によって創建された瑞泉寺（神奈川県鎌倉市）",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 50,
-        "category": "展覧会",
-        "duplicate": true,
-        "reason": "瑞泉寺展。12/6まで開催中、仏像主役か不明。同件の重複",
-        "event": {
-          "event_name": "瑞泉寺七百年",
-          "place": "鎌倉国宝館（神奈川県鎌倉市）",
-          "start_date": "",
-          "end_date": "2026-12-06"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T00:14:35+09:00",
-        "score_version": 10,
-        "page_checked": true,
-        "page_date": "2026-11-28"
-      }
-    },
-    {
-      "id": "59d7e74e4c80",
-      "title": "枯山水の確立者・夢窓疎石が創建、水戸黄門も滞在…鎌倉・瑞泉寺の700年をたどる特別展（産経新聞） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/57504f6ead8f6d93f57cd2c8656c24808767dc3b",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-30T00:11:58.602301+09:00",
-      "published_at": "2026-11-28T09:06:51+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261128-00000043-san-000-1-view.jpg?exp=10800",
-      "description": "作庭家として名高い禅僧、夢窓疎石（むそう・そせき、1275～1351年）によって創建された瑞泉寺（神奈川県鎌倉市）。その歴史をたどる特別展「瑞泉寺七百年」が、鎌倉国宝館で開催されている。12月6日ま",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 55,
-        "category": "展覧会",
-        "duplicate": false,
-        "reason": "瑞泉寺の歴史展。庭と歴史中心で仏像は脇役、終了間近",
-        "event": {
-          "event_name": "瑞泉寺七百年",
-          "place": "鎌倉国宝館（神奈川県鎌倉市）",
-          "start_date": "",
-          "end_date": "2026-12-06"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T00:14:35+09:00",
-        "score_version": 10,
-        "page_checked": true,
-        "page_date": "2026-11-28"
-      }
-    },
-    {
-      "id": "7ead0dd8f904",
-      "title": "千利休が切腹する約1年前に書いた直筆書簡、テレビに登場 聖徳太子の弟が創建したとされる古刹で - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2026853?kw=.ywcl",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-30T00:11:54.371819+09:00",
-      "published_at": "2026-11-29T03:47:55+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/c/1/6/6/c16690dcd343ed3b66ef67c93765e8c0_1.jpg",
-      "description": "きょう25日放送のBS日テレ『磯田道史の歴史をゆく』（毎週水曜 後9：00）は、切腹約1年前の千利休の直筆書簡が紹介される。【写真複数...",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "利休書簡のテレビ番組紹介で仏像に触れず放送済み",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T00:14:35+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "6d0d39a7dac5",
-      "title": "お寺マルシェ第２弾 - 下野新聞社",
-      "url": "https://www.shimotsuke.co.jp/articles/-/1467569",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T23:12:04.966897+09:00",
-      "published_at": "2026-11-28T05:00:00+09:00",
-      "image_url": "https://soon.ismcdn.jp/mwimgs/c/a/1200wm/img_cad0d6253308a74bc81024de6ffc22f179492.jpg",
-      "description": "お寺マルシェ第２弾 那須烏山 正光寺であす、規模も拡大 ｜朝刊・夕刊ニュース｜下野新聞デジタル",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 寺院は会場のみで仏像・寺宝の話題がないマルシェ",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-11-29T23:15:51+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "0bc0ade1151d",
-      "title": "銀杏産地の大分県、国宝・富貴寺大堂をライトアップ - 千葉テレビ放送",
-      "url": "https://www.chiba-tv.com/plus/detail/2026112267333",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T23:12:02.272251+09:00",
-      "published_at": "2026-11-28T07:07:00+09:00",
-      "image_url": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1499170156550210301/origin_1.jpg",
-      "description": "銀杏の収穫量が全国1位の大分県で、イチョウが色づく国宝の夜間拝観が始まる。県内の主産地の一つ、豊後高... （ツーリズムメディアサービス）（チバテレ+プラス）",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 20,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "国宝建物のライトアップ中心で仏像に触れず。上限内で低め",
-        "event": {
-          "event_name": "富貴寺大堂ライトアップ",
-          "place": "富貴寺（大分県豊後高田市）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T23:15:56+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "d736a099c651",
-      "title": "縁つむぐ大銀杏、黄金に色づく　足利の国宝・鑁阿寺で見頃 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/tokyo/region/tokyo-531281",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T23:12:00.925995+09:00",
-      "published_at": "2026-11-28T07:47:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/tokyo/m_tokyo-531281.jpg",
-      "description": "江戸時代、お見合いの場だったという鑁阿（ばんな）寺（栃木県足利市家富町）で大銀杏（おおいちょう）が…",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 15,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "大銀杏の見頃紹介で仏像に触れていない",
-        "event": {
-          "event_name": "",
-          "place": "鑁阿寺（栃木県足利市）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T23:15:56+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "da1906c789fc",
-      "title": "高島屋、120万円の体験型「福袋」の内容は一見の価値アリ。京都の世界遺産で「普段は非公開」な場所で特別体験 - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/4e3c30b175bab0f9251507bfed7e18903b2894c1",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T23:11:59.685989+09:00",
-      "published_at": "2026-11-28T11:00:51+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261126-00015018-huffpost-000-1-view.jpg?exp=10800",
-      "description": "高島屋が11月5日、2027年の福袋を発表しました。中でも目を引くのが、120万円（税込）の福袋です。【画像】120万円の福袋。仁和寺の宿坊や食事のイメージいったい何が入っているのでしょうか？気にな",
-      "search_query": "\"仁和寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "福袋の商品宣伝が主目的で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T23:15:56+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "c24fee9e3021",
-      "title": "映画「国宝」豪華版ソフトの特典映像を一部公開、メイキング映像など - ナタリー",
-      "url": "https://natalie.mu/eiga/news/700106",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T23:11:58.493468+09:00",
-      "published_at": "2026-11-28T17:00:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "映画『国宝』のソフト特典で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T23:15:56+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "2c9a4e00248f",
-      "title": "重文の襖絵にカビや虫の被害　円山応挙の弟子たちが描いた100面以上の複製へ　クラファンで費用2000万円を募る　兵庫・香美町 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/ktv_news/region/ktv_news-31307",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T23:11:53.386906+09:00",
-      "published_at": "2026-11-29T15:13:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/-/20261125112023/img/dmenu_service-brand-logo_200x200.png",
-      "description": "兵庫県香美町にある寺では、画家・円山応挙の弟子たちによる襖絵の複製画を作るため、クラウドファンディン…",
-      "search_query": "特別公開 (寺 OR 仏)",
-      "ai": {
-        "score": 30,
-        "category": "修理・保存",
-        "duplicate": false,
-        "reason": "襖絵の保存クラファンで絵画が主役。仏像なし",
-        "event": {
-          "event_name": "",
-          "place": "香美町の寺（兵庫県香美町）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T23:15:56+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "5911ed3ebd7c",
-      "title": "ARTISTS’ FAIR KYOTO 2027、京都市内の3会場で開催へ - Dellows News",
-      "url": "https://news.dellows.jp/1335033/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-11-29T23:11:49.703993+09:00",
-      "published_at": "2026-11-29T21:09:30+09:00",
-      "image_url": "https://news.dellows.jp/wp-content/uploads/2026/11/1335033_1.jpg",
-      "description": "ARTISTS’ FAIR KYOTO 2027は、京都国立博物館 明治古都館、大本山東福寺、嵯峨嵐山文華館（SAMAC）の3会場で2027年3月5日から開催する。10回目となる今回は、若",
-      "search_query": "\"東福寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 25,
-        "category": "展覧会",
-        "duplicate": false,
-        "reason": "現代アート展で仏像が主役でない。先の予定",
-        "event": {
-          "event_name": "ARTISTS' FAIR KYOTO 2027",
-          "place": "京都国立博物館 明治古都館・東福寺ほか（京都市）",
-          "start_date": "2027-03-05",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T23:15:56+09:00",
         "score_version": 10
       }
     },
@@ -30914,62 +30974,6 @@
         },
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-10-20T15:04:46+09:00",
-        "score_version": 5
-      }
-    },
-    {
-      "id": "9ab6f1000848",
-      "title": "成田山新勝寺｜行事 第143回 成田山菊花大会 本日、10月20日～11月15日までの間、成田山境内を会場として菊花大会が開催されま… 2026年10月20日",
-      "url": "https://www.naritasan.or.jp/2026/10/20/13728/",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-10-20T09:19:47+09:00",
-      "published_at": "2026-10-20T09:19:47+09:00",
-      "image_url": "https://www.naritasan.or.jp/nswp/wp-content/uploads/2026/10/IMG_E6352①-scaled.jpg",
-      "description": "本日、10月20日～11月15日までの間、成田山境内を会場として菊花大会が開催されます。明治16年に始まったこの大会は今年で143回を迎え、期間中は大本堂前休憩所周辺に成田山菊花大会のご奉納による「競技花」「厚物」「江戸菊」など多種多様な菊",
-      "ai": {
-        "score": 25,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "菊花大会は仏像に触れず。本日開始だが仏像無関係",
-        "event": {
-          "event_name": "成田山菊花大会",
-          "place": "成田山新勝寺（千葉県成田市）",
-          "start_date": "2026-10-20",
-          "end_date": "2026-11-15"
-        },
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-10-20T09:21:50+09:00",
-        "score_version": 5
-      }
-    },
-    {
-      "id": "dbfc9969cfc8",
-      "title": "三十三間堂｜2026.10.20 文化講座 令和8年11月",
-      "url": "https://www.sanjusangendo.jp/news/1713/",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-10-20T09:19:47+09:00",
-      "published_at": "2026-10-20T09:19:47+09:00",
-      "image_url": "",
-      "description": "",
-      "ai": {
-        "score": 15,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "文化講座の案内で仏像公開と関係薄い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-10-20T09:21:50+09:00",
         "score_version": 5
       }
     },
