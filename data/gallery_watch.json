@@ -32,7 +32,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-01",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 68
     },
@@ -41,10 +41,10 @@
      "museum": "tnm",
      "name": "如来立像",
      "owner": "東京国立博物館",
-     "designation": "",
+     "designation": "重要文化財",
      "room": "本館 2階 日本美術の流れ 11室",
-     "origin": "法隆寺献纳宝物",
-     "era": "飞鸟时代 7世纪",
+     "origin": "法隆寺献納宝物",
+     "era": "飛鳥時代・7世紀",
      "code": "N-193",
      "link": "",
      "page_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8334",
@@ -67,8 +67,8 @@
       }
      },
      "last_seen": "2026-12-04",
-     "rank": 2,
-     "priority": 28
+     "rank": 1,
+     "priority": 78
     },
     "7db33751af25": {
      "id": "7db33751af25",
@@ -2166,14 +2166,25 @@
        "seed": true
       },
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
      "rank": 2,
-     "priority": 58
+     "priority": 58,
+     "feature": {
+      "era": "クシャーン朝・2世紀",
+      "material": "",
+      "height": "",
+      "designation": "",
+      "note": "",
+      "source_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8378",
+      "searched": 3,
+      "enriched_at": "2026-12-04T20:02:49+09:00"
+     }
     },
     "310803d23f76": {
      "id": "310803d23f76",
@@ -2205,14 +2216,25 @@
        "seed": true
       },
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
      "rank": 2,
-     "priority": 58
+     "priority": 58,
+     "feature": {
+      "era": "クシャーン朝・2～3世紀",
+      "material": "",
+      "height": "",
+      "designation": "",
+      "note": "",
+      "source_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8378",
+      "searched": 3,
+      "enriched_at": "2026-12-04T20:02:28+09:00"
+     }
     },
     "f995eb827a20": {
      "id": "f995eb827a20",
@@ -2244,9 +2266,10 @@
        "seed": true
       },
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -2395,7 +2418,7 @@
      "code": "TC-728",
      "link": "https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=TC728",
      "page_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8378",
-     "image_url": "https://www.tnm.jp/jp/exhibition/images/tmp/ogp/TNM_ogp.jpg",
+     "image_url": "",
      "notable": true,
      "reason": "館のおすすめ",
      "periods": [
@@ -2413,9 +2436,10 @@
        "seed": true
       },
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": false
+       "featureless": false,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -2502,9 +2526,10 @@
        "seed": true
       },
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": false
+       "featureless": false,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -2601,7 +2626,7 @@
      "code": "TC-411",
      "link": "https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=TC411",
      "page_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8378",
-     "image_url": "",
+     "image_url": "https://www.tnm.jp/jp/exhibition/images/tmp/ogp/TNM_ogp.jpg",
      "notable": true,
      "reason": "館のおすすめ",
      "periods": [
@@ -2619,14 +2644,25 @@
        "seed": true
       },
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": false,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
      "rank": 2,
-     "priority": 58
+     "priority": 54,
+     "feature": {
+      "era": "3～5世紀",
+      "material": "ストゥッコ",
+      "height": "高25.7",
+      "designation": "",
+      "note": "ガンダーラの彫刻には石造の他ストゥッコ（漆喰）の作例も数多くあります。型を用いて大量生産され、仏塔の壁面や仏龕内に安置されました。",
+      "source_url": "https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=TC411",
+      "searched": 0,
+      "enriched_at": "2026-12-04T20:02:05+09:00"
+     }
     },
     "22011ba1d0dd": {
      "id": "22011ba1d0dd",
@@ -2738,9 +2774,10 @@
        "seed": true
       },
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -3073,7 +3110,7 @@
      "code": "TC-456",
      "link": "https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=TC456",
      "page_url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=8544",
-     "image_url": "https://www.tnm.jp/jp/exhibition/images/tmp/ogp/TNM_ogp.jpg",
+     "image_url": "",
      "notable": true,
      "reason": "館のおすすめ",
      "periods": [
@@ -3091,9 +3128,10 @@
        "seed": true
       },
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": false
+       "featureless": false,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -6514,9 +6552,10 @@
        "seed": true
       },
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -7517,9 +7556,10 @@
      "first_seen": "2026-12-04",
      "notified": {
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -7551,9 +7591,10 @@
      "first_seen": "2026-12-04",
      "notified": {
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -7595,14 +7636,25 @@
      "first_seen": "2026-12-04",
      "notified": {
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": false,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
      "rank": 2,
-     "priority": 58
+     "priority": 58,
+     "feature": {
+      "era": "唐時代・7～10世紀",
+      "material": "",
+      "height": "",
+      "designation": "",
+      "note": "中国・敦煌莫高窟の菩薩立像で、大谷探検隊将来品である。20世紀初頭にシルクロードを探検した大谷探検隊の将来品を中心とするテーマ「西域の美術」の展示で紹介される。",
+      "source_url": "https://webarchives.tnm.jp/imgsearch/show/E0010183",
+      "searched": 3,
+      "enriched_at": "2026-12-04T20:03:12+09:00"
+     }
     },
     "881b40ed18ac": {
      "id": "881b40ed18ac",
@@ -7629,9 +7681,10 @@
      "first_seen": "2026-12-04",
      "notified": {
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -7698,9 +7751,10 @@
      "first_seen": "2026-12-04",
      "notified": {
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -7732,9 +7786,10 @@
      "first_seen": "2026-12-04",
      "notified": {
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -7766,9 +7821,10 @@
      "first_seen": "2026-12-04",
      "notified": {
       "appear@2027-01-01": {
-       "at": "2026-12-04T06:28:46+09:00",
+       "at": "2026-12-04T19:59:52+09:00",
        "candidate": "",
-       "featureless": true
+       "featureless": true,
+       "rescored": 4
       }
      },
      "last_seen": "2026-12-04",
@@ -8721,7 +8777,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 0,
      "priority": 81
     },
@@ -8755,7 +8811,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 58
     },
@@ -8789,7 +8845,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 1,
      "priority": 68
     },
@@ -8823,7 +8879,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 58
     },
@@ -8857,7 +8913,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 1,
      "priority": 68
     },
@@ -8891,7 +8947,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 1,
      "priority": 78
     },
@@ -8925,7 +8981,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 1,
      "priority": 78
     },
@@ -8959,7 +9015,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 1,
      "priority": 78
     },
@@ -8993,7 +9049,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 1,
      "priority": 78
     },
@@ -9027,7 +9083,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 68
     },
@@ -9061,7 +9117,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 4,
      "priority": 66
     },
@@ -9104,7 +9160,7 @@
        "candidate": "gallery-narahaku-20261110-swap"
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 1,
      "feature": {
       "era": "平安時代（10～11世紀）",
@@ -9147,7 +9203,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 1,
      "priority": 63
     },
@@ -9181,7 +9237,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 60
     },
@@ -9215,7 +9271,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 53
     },
@@ -9249,7 +9305,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 4,
      "priority": 53
     },
@@ -9283,7 +9339,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 53
     },
@@ -9317,7 +9373,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 60
     },
@@ -9351,7 +9407,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 66
     },
@@ -9385,7 +9441,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 1,
      "priority": 70
     },
@@ -9419,7 +9475,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 53
     },
@@ -9453,7 +9509,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 53
     },
@@ -9487,7 +9543,7 @@
        "seed": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 4,
      "priority": 68
     },
@@ -9521,7 +9577,7 @@
        "digest": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 60
     },
@@ -9555,7 +9611,7 @@
        "digest": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 53
     },
@@ -9588,7 +9644,7 @@
        "candidate": "gallery-narahaku-20261110-swap"
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 4,
      "feature": {
       "era": "鎌倉時代（十二～十三世紀）",
@@ -9630,7 +9686,7 @@
        "candidate": "gallery-narahaku-20261110-swap"
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 4,
      "feature": {
       "era": "平安時代（十二世紀）",
@@ -9674,7 +9730,7 @@
        "digest": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 60
     },
@@ -9709,7 +9765,7 @@
        "rescored": 4
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 4,
      "feature": {
       "era": "平安時代（12世紀）",
@@ -9754,7 +9810,7 @@
        "digest": true
       }
      },
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "rank": 5,
      "priority": 60
     }
@@ -11489,5 +11545,5 @@
    "priority": 58
   }
  ],
- "last_updated": "2026-12-04T06:32:15+09:00"
+ "last_updated": "2026-12-04T20:03:21+09:00"
 }
