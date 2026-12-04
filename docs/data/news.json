@@ -1,6 +1,316 @@
 {
-  "last_updated": "2026-12-05T00:12:03.588019+09:00",
+  "last_updated": "2026-12-05T01:12:13.331044+09:00",
   "items": [
+    {
+      "id": "7a88e99d3bb0",
+      "title": "礼山1100年記念館|1階は50mプール、3階は地名1100年展 - www.famtimes.co.kr",
+      "url": "https://www.famtimes.co.kr/ja/news/articleView.html?idxno=706147",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:12:11.288683+09:00",
+      "published_at": "2026-12-03T11:08:26+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 礼山の記念館と地名展で仏像・寺院との関係なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-05T01:15:59+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "4b8753f9ed6a",
+      "title": "宇喜多秀家の命日に慰霊法要 岡山・光珍寺、先人の遺徳しのぶ - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/2024637",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:12:10.996375+09:00",
+      "published_at": "2026-12-03T17:00:00+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/3/6/2/0/3620cd5cb7291c41c5562072b39a7bdc_1.jpg",
+      "description": "戦国大名宇喜多秀家（１５７２～１６５５年）の命日となる２０日、宇喜多家の菩提（ぼだい）寺・光珍寺（岡山市北区磨屋町）で慰霊法要が営まれ...",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 12,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "武将の慰霊法要で仏像に触れず。仏像との関連が薄い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-05T01:16:02+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "0b6ea25f4b19",
+      "title": "『atmos x Denki Groove x Crocs EchoII』 三者によるスペシャルトリプルコラボレーションが登場 - 朝日新聞",
+      "url": "https://www.asahi.com/and/pressrelease/17035833",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:12:09.767746+09:00",
+      "published_at": "2026-12-03T23:59:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ファッション・音楽コラボで仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-05T01:15:59+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "1ec2b586c6a4",
+      "title": "湘南鎌倉総合病院 妊産婦向け無料オンデマンドバス 市内全域に拡大 鎌倉市がシステム改修費などを助成 - タウンニュース",
+      "url": "https://www.townnews.co.jp/0602/2026/12/04/864922.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:12:00.450642+09:00",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "image_url": "https://www.townnews.co.jp/0602/images/a001496293_04.jpg",
+      "description": "湘南鎌倉総合病院（岡本）が産科受診者を対象に運行している無料オンデマンドバスの対象エリアが、12月21日（月）から市内全域に拡大する。これまで同院が一部地域限定で実施し...",
+      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 病院の無料バス運行の話で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-05T01:15:59+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "5be033b005a6",
+      "title": "腰越の風景、未来へつなぐ 専修大生 地域密着店を提案 - タウンニュース",
+      "url": "https://www.townnews.co.jp/0602/2026/12/04/864919.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:11:59.749061+09:00",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "image_url": "https://www.townnews.co.jp/0602/images/a001496291_01.jpg",
+      "description": "腰越の地域活性化を目指し、地元の「腰越未来共創組合」（中丸潤組合長）と連携して事業計画を練ってきた専修大学の学生チーム（４人）が11月28日、同組合メンバーらを前に公開...",
+      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 2,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "地域活性化の学生提案で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-05T01:16:02+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "310946041c51",
+      "title": "市民活動フェスティバル たまなわ交流センターで12月13日 - タウンニュース",
+      "url": "https://www.townnews.co.jp/0602/2026/12/04/864916.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:11:58.992912+09:00",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "image_url": "https://www.townnews.co.jp/0602/images/a001495951_01.jpg",
+      "description": "鎌倉市市民活動センター主催の｢かまくら市民活動フェスティバル『あえる』｣が12月13日（日）、たまなわ交流センター（きらら玉縄分室・大船駅西口徒歩約３分）で開催される。...",
+      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 市民活動フェスで寺院・仏教美術の話題なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-05T01:15:59+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "035e5863fc66",
+      "title": "鶴岡八幡宮 破魔矢奉製を特別公開 「希望の一年になりますように」 - タウンニュース",
+      "url": "https://www.townnews.co.jp/0602/2026/12/04/864917.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:11:58.308043+09:00",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "image_url": "https://www.townnews.co.jp/0602/images/a001495949_01.jpg",
+      "description": "鶴岡八幡宮で11月27日、正月前の風物詩となっている破魔矢奉製風景の特別公開が行われた。 当日は上宮 神楽殿にて、３人の巫女と男性神職の４人が奉製を行った。破魔矢の奉製...",
+      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 10,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "神社の破魔矢奉製で仏像無関係。事後報告",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-05T01:16:02+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "09977d3426da",
+      "title": "高津区久本・大蓮寺で「ワンコの七五三」を開催した 壽見 玲子さん 市内在住 48歳 - タウンニュース",
+      "url": "https://www.townnews.co.jp/0202/2026/12/04/864779.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:11:57.636271+09:00",
+      "published_at": "2026-12-04T00:00:00+09:00",
+      "image_url": "https://www.townnews.co.jp/0202/images/a001496048_42.jpg",
+      "description": "地域に根差す「自分らしさ」 ○…愛犬の健やかな成長と長寿を願う「わんこの七五三」を企画の中心となって開催した。当日は高津区久本の大蓮寺本堂を会場に、愛犬と共に参列できる本...",
+      "search_query": "特別公開 (寺 OR 仏)",
+      "ai": {
+        "score": 6,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "犬の七五三の人物紹介で仏像に触れず",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-05T01:16:02+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "848ec35ea5f0",
+      "title": "細野、今平、米沢が首位 男子ゴルフ - 伊勢志摩経済新聞",
+      "url": "https://iseshima.keizai.biz/gpnews/1779607/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:11:54.040505+09:00",
+      "published_at": "2026-12-04T18:29:28+09:00",
+      "image_url": "https://images.keizai.biz/iseshima_keizai/globalphoto/",
+      "description": "日本シリーズＪＴカップ第２日。細野勇策（写真）が１イーグル、７バーディー、３ボギーの６４をマークして通算８アンダーに伸ばし、いずれも６５で回った今平周吾、米沢蓮と共にトップ＝４日、東京よみうりＣＣ 【時事通信社】",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 男子ゴルフの試合結果でスポーツ記事",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-05T01:15:59+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "61675a95a1bd",
+      "title": "冬鳥観察とフロッタージュ、12月20日（日）、源氏山公園で開催 - タウンニュース",
+      "url": "https://www.townnews.co.jp/0602/2026/12/05/865243.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-05T01:11:51.938366+09:00",
+      "published_at": "2026-12-05T00:00:00+09:00",
+      "image_url": "https://www.townnews.co.jp/0602/images/a001497209_02.jpg",
+      "description": "源氏山公園で12月20日（日）、自然観察会の一環で「冬鳥の観察と落葉のフロッタージュ」が行われる。主催は、公益財団法人鎌倉市公園協会。 フロッタージュは、凹凸のある物の...",
+      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 源氏山公園の自然観察会で寺院・仏像の話なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-05T01:15:59+09:00",
+        "score_version": 10
+      }
+    },
     {
       "id": "bdbdd216a79f",
       "title": "善光寺で縁起物に魂を入れる「開眼法要」　2027年の干支「ひつじ」の置物、だるまなど100種類　4月4日から「御開帳」を迎える節目の年　12月25日から入手可能　長野市 - ｄメニューニュース",
@@ -11349,225 +11659,6 @@
       }
     },
     {
-      "id": "907c76d6b819",
-      "title": "トニー・レオンさんが来日 - 伊勢志摩経済新聞",
-      "url": "https://iseshima.keizai.biz/gpnews/1779592/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T03:12:02.776183+09:00",
-      "published_at": "2026-12-04T00:14:37+09:00",
-      "image_url": "https://images.keizai.biz/iseshima_keizai/globalphoto/",
-      "description": "映画「静かな友人」のジャパンプレミアに登壇した主演のトニー・レオンさん＝３日、都内 【時事通信フォト】",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 俳優の来日イベントで仏教美術と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-04T03:16:59+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "134630268ce5",
-      "title": "12月6日（日）に閉幕する展覧会・美術展 大徳寺展（東京国立博物館）、禅とジブリ（京都市京セラ美術館）、 山本茜（そごう美術館）など約40展 - 美術展ナビ",
-      "url": "https://artexhibition.jp/topics/news/20261201-AEJ3052742/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T03:12:00.270989+09:00",
-      "published_at": "2026-12-04T02:41:00+09:00",
-      "image_url": "https://artexhibition.jp/wp-content/uploads/2026/12/e2ec2d71035b8d57d7d15e2cda50eef4-1200x630.png",
-      "description": "今週末12月5日（土）、6日（日）、7日（月）に閉幕する全国の美術展・展覧会をまとめました。特別展「大徳寺 本朝無双之禅苑」（東京国立博物館）、「多田美波―光、凛と ゆれる」（東京都現代美術館）、「禅とジブリ」（京都市京",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 50,
-        "category": "展覧会",
-        "duplicate": false,
-        "reason": "大徳寺展など閉幕間近のまとめ。仏像中心とは限らず上限",
-        "event": {
-          "event_name": "特別展「大徳寺 本朝無双之禅苑」",
-          "place": "東京国立博物館（東京都台東区）",
-          "start_date": "",
-          "end_date": "2026-12-06"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "breaking",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-04T03:17:04+09:00",
-        "score_version": 10,
-        "page_checked": true,
-        "page_date": "2026-12-04"
-      }
-    },
-    {
-      "id": "7e059841d0ab",
-      "title": "MANON（辻村麻乃） (@ManoTsujimura) on X - Howl.Link",
-      "url": "https://t.co/cgdzTDVTMW",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T02:12:04.546146+09:00",
-      "published_at": "2026-12-03T15:25:40+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "Xの個人投稿で内容不明。仏像との関係が確認できない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-04T02:14:25+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "45a9ba467967",
-      "title": "豊川稲荷で年末恒例の「大煤払い」 72年ぶりの御開帳では約240万人が参拝 新年を迎える準備を進める (2026年12月3日掲載) - ライブドアニュース",
-      "url": "https://news.livedoor.com/topics/detail/32972963/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T02:12:02.670374+09:00",
-      "published_at": "2026-12-03T21:57:00+09:00",
-      "image_url": "https://image.news.livedoor.com/newsimage/stf/8/d/8dc4d_1762_c0caf425e4e086f2ae19a849377a2a94.jpg",
-      "description": "メ～テレ（名古屋テレビ） 愛知県豊川市の豊川稲荷で新年を迎えるための大掃除「大煤（すす）払い」が行われました。 今年11月に72年ぶりの御開帳が行われ、期間中に約240万人が訪れた豊川稲荷では毎年この",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 30,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "豊川稲荷の煤払い。仏像に触れず、御開帳も終了済みの話題",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-04T02:14:25+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "70bbe9018e05",
-      "title": "菩薩 (@bosatsu_kemuri) on X - Howl.Link",
-      "url": "https://t.co/3syGUIzDQ2",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T02:12:00.490436+09:00",
-      "published_at": "2026-12-03T23:29:49+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "Xのアカウントページで内容なし。仏像情報なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-04T02:14:25+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "2d42059c1acd",
-      "title": "観音裏のフレンチ「しみいる」10周年 夫婦でナチュラルワインと料理提供 - 浅草経済新聞",
-      "url": "https://asakusa.keizai.biz/headline/1143",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T02:11:59.138550+09:00",
-      "published_at": "2026-12-04T00:45:34+09:00",
-      "image_url": "https://images.keizai.biz/asakusa_keizai/headline/1796307933_photo.jpg",
-      "description": "フランス料理とナチュラルワインの店「しみいる」（台東区浅草4）が11月22日で10周年を迎えた。",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "観音裏のフレンチ店の話題で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-04T02:14:25+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "6e63f2e59193",
-      "title": "東京の歴史的な博物館庭園 夜間開放で禅の体験 - アラブニュース",
-      "url": "https://www.arabnews.jp/features/%E6%9D%B1%E4%BA%AC%E3%81%AE%E6%AD%B4%E5%8F%B2%E7%9A%84%E3%81%AA%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%BA%AD%E5%9C%92-%E5%A4%9C%E9%96%93%E9%96%8B%E6%94%BE%E3%81%A7%E7%A6%85%E3%81%AE%E4%BD%93%E9%A8%93-3001735",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T02:11:56.841993+09:00",
-      "published_at": "2026-12-04T01:24:28+09:00",
-      "image_url": "https://assets.maestronewsroom.com/media/c4aa1a27-6688-419d-801f-352634a88afc/proxies/da4f54f1-7d3c-4469-816e-8af16cfcf2e0.webp",
-      "description": "東京の歴史的な博物館庭園 夜間開放で禅の体験",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 20,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "博物館庭園の夜間開放で禅体験。仏像の言及なく庭園中心",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-04T02:14:25+09:00",
-        "score_version": 10
-      }
-    },
-    {
       "id": "f94761c75199",
       "title": "円覚寺｜12/3 本日の円覚寺の様子です。 #円覚寺#北鎌倉#鎌倉#紅葉#もみじ",
       "url": "https://www.instagram.com/p/DgehIcPD4rB/",
@@ -11595,99 +11686,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-04T01:14:50+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "dfef2289cf84",
-      "title": "【千葉県市原市】市原の至宝「王賜銘鉄剣」を読み解く 重要文化財指定記念シンポジウムを12月13日に開催 - PR TIMES",
-      "url": "https://prtimes.jp/main/html/rd/p/000000293.000127749.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T01:12:16.122955+09:00",
-      "published_at": "2026-12-03T12:10:01+09:00",
-      "image_url": "https://prcdn.freetls.fastly.net/release_image/127749/293/127749-293-54fe8d337632d92e598604b26233cc82-1536x1024.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "市原市役所のプレスリリース（2026年12月3日 12時10分）【千葉県市原市】市原の至宝「王賜銘鉄剣」を読み解く 重要文化財指定記念シンポジウムを12月13日に開催",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "鉄剣の重文指定シンポジウムで仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-04T01:14:50+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "8f8657413dae",
-      "title": "豊川稲荷で年末恒例の「大煤払い」　72年ぶりの御開帳では約240万人が参拝　新年を迎える準備を進める - 名古屋テレビ【メ～テレ】",
-      "url": "https://www.nagoyatv.com/news/index_amp.html?id=038323",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T01:12:13.814859+09:00",
-      "published_at": "2026-12-03T23:26:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 22,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "豊川稲荷の大煤払い。仏像の公開ではなく過去の開帳に触れる程度",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-04T01:14:50+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "532467bb979f",
-      "title": "神奈川県民オーケストラの団長を務める 谷口 仁宏さん 横浜市在住 70歳 - タウンニュース",
-      "url": "https://www.townnews.co.jp/0602/2026/12/04/864920.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-04T01:12:10.400106+09:00",
-      "published_at": "2026-12-04T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0602/images/a001496205_01.jpg",
-      "description": "終わりなき音楽の追求 ○…「神奈川の名を冠したアマチュアオーケストラを作りたい」。そんな思いから２０２４年に仲間と立ち上げた。県に縁のある各楽団のトップ奏者やプロ経験者ら...",
-      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: オーケストラ団長の人物紹介で仏教・仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-04T01:14:44+09:00",
         "score_version": 10
       }
     },
