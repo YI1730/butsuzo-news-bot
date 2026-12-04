@@ -1,6 +1,378 @@
 {
-  "last_updated": "2026-12-04T10:50:31.441679+09:00",
+  "last_updated": "2026-12-04T11:12:15.253240+09:00",
   "items": [
+    {
+      "id": "31777ffd05e6",
+      "title": "東大寺｜年末年始の行事・法要について（除夜の鐘・初詣・坊雑）",
+      "url": "https://www.todaiji.or.jp/ritual-261204/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-04T11:12:15+09:00",
+      "published_at": "2026-12-04T11:12:15+09:00",
+      "image_url": "https://www.todaiji.or.jp/wp-content/uploads/2022/05/daibutsuden00.jpg",
+      "description": "年末年始の行事・法要は以下の通りです。 【除夜の鐘】 令和９年１月１日(金)午前０時から例年通り鐘楼（大鐘",
+      "ai": {
+        "score": 50,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "東大寺の年末年始行事案内。仏像の公開ではなく行事のみ。公式一次情報",
+        "event": {
+          "event_name": "東大寺 年末年始の行事・法要",
+          "place": "東大寺（奈良市）",
+          "start_date": "2026-12-31",
+          "end_date": "2027-01-01"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "0c3be3aab0b6",
+      "title": "東京国立博物館｜年末年始の館内レストランの営業について",
+      "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=124",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-04T11:12:15+09:00",
+      "published_at": "2026-12-04T11:12:15+09:00",
+      "image_url": "https://www.tnm.jp/jp/exhibition/images/tmp/ogp/TNM_ogp.jpg",
+      "description": "来館案内 施設案内 レストラン・カフェ",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "博物館レストランの営業案内で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "178eac01a4f8",
+      "title": "「ＺüＴＴｏ」来場１０万人 海津市 オープン２年で到達 - 岐阜新聞デジタル",
+      "url": "https://www.gifu-np.co.jp/articles/-/809432",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:12:14.192711+09:00",
+      "published_at": "2026-12-03T05:00:00+09:00",
+      "image_url": "https://gifu-np.ismcdn.jp/mwimgs/2/3/-/img_234d1df9b180256bcf3a33f177f6698b57595.jpg",
+      "description": "",
+      "search_query": "(寺宝 OR 仏師)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: テーマパーク来場者数の話題で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-04T11:14:38+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "fcf77b5e8956",
+      "title": "＜しが旅のススメ＞先人の厚い信仰に触れて　日吉大社で重文の神輿公開＝大津市 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/chuplus/region/chuplus-1348415?fm=latestnews",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:12:12.075026+09:00",
+      "published_at": "2026-12-03T05:05:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/chuplus/m_chuplus-1348415.jpg",
+      "description": "大津市坂本の日吉大社は滋賀県でも屈指の紅葉の名所として知られています。日吉大社が位置する比叡山麓で…",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 30,
+        "category": "その他の仏像関連",
+        "duplicate": false,
+        "reason": "日吉大社の重文神輿公開で仏像でなく神輿が主役。上限内",
+        "event": {
+          "event_name": "日吉大社 重文神輿公開",
+          "place": "日吉大社（大津市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "98ad7b4bbc74",
+      "title": "【日光東照宮】3時間で日帰り観光！地元民による世界遺産のおすすめ周遊コース - ライブドアニュース",
+      "url": "https://news.livedoor.com/topics/detail/32964888/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:12:09.879996+09:00",
+      "published_at": "2026-12-03T07:43:07+09:00",
+      "image_url": "https://image.news.livedoor.com/newsimage/stf/8/a/8ae21_1845_c6353cd8_eb78b646.jpg",
+      "description": "日光世界遺産を3時間で巡る大人向けコースをYouTubeチャンネルが紹介した。勝道上人の伝説や家康と家光の対比、神仏分離後の対立の歴史を解説している。混雑時は4〜5時間かかるといい、建物の背景にも注目してほしいと語った",
+      "search_query": "\"輪王寺\" 日光 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "日光の観光周遊紹介で仏像に触れず、速報性もなし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "ac714341b342",
+      "title": "栃木県のおすすめ初詣スポット、2027年の初詣行事やご利益は？ - るるぶWeb",
+      "url": "https://rurubu.jp/andmore/article/5328",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:12:09.204093+09:00",
+      "published_at": "2026-12-03T08:58:32+09:00",
+      "image_url": "https://rurubu.jp/img_srw/andmore/images/0000725638/l_hzomYAdqEa0Dralh9yxfefHKh0ZeUxICP8I0Dcxn.jpg",
+      "description": "2027年の始まりは初詣に出かけませんか。栃木県（日光、佐野など）で初詣におすすめの神社や寺院などをご紹介。各寺社の由来や初詣行事、「厄除け、開運、商売繁盛…」などの主なご利益、お正月の混雑時間などをチェック。2027年のお正月にお参りしたいスポットを探してみて。",
+      "search_query": "\"輪王寺\" 日光 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "初詣スポットの観光まとめで仏像に触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "f19010dcfcb1",
+      "title": "長野県のおすすめ初詣スポット、2027年の初詣行事やご利益は？ - るるぶWeb",
+      "url": "https://rurubu.jp/andmore/article/5340",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:12:08.670209+09:00",
+      "published_at": "2026-12-03T08:58:33+09:00",
+      "image_url": "https://rurubu.jp/img_srw/andmore/images/0000388061/l_tUmSnV0wb2h6A2NOG5Tbxbuf2HBaFFE5Lq0SYiRo.jpeg",
+      "description": "2027年の始まりは初詣に出かけませんか。長野県（諏訪、上田など）で初詣におすすめの神社や寺院などをご紹介。各寺社の由来や初詣行事、「厄除け、開運、商売繁盛、交通安全…」などの主なご利益、お正月の混雑時間などをチェック。2027年のお正月にお参りしたいスポットを探してみて。",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "初詣スポットの観光まとめで仏像に触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "4b473b028786",
+      "title": "愛知県のおすすめ初詣スポット、2027年の初詣行事やご利益は？ - るるぶWeb",
+      "url": "https://rurubu.jp/andmore/article/5343",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:12:07.537382+09:00",
+      "published_at": "2026-12-03T08:58:34+09:00",
+      "image_url": "https://rurubu.jp/img_srw/andmore/images/thumbnail/l_AdpcEb3C9oEs4H0wyMyXEC6qOZP11ERaG9RMKgjs.jpeg",
+      "description": "2027年の始まりは初詣に出かけませんか。愛知県（名古屋、一宮、豊川など）で初詣におすすめの神社や寺院などをご紹介。各寺社の由来や初詣行事、「厄除け、開運、商売繁盛、家内安全…」などの主なご利益、お正月の混雑時間などをチェック。2027年のお正月にお参りしたいスポットを探してみて。",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "初詣スポットの観光まとめで仏像に触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "fd511b3a49e4",
+      "title": "【新宿西口集合】吉祥の山歩みち 善光寺御開帳と天へ昇る「桜の龍」光城山・長峰山縦走 - 山と溪谷オンライン",
+      "url": "https://www.yamakei-online.com/tour/detail.php?tour_id=298853",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:12:06.566490+09:00",
+      "published_at": "2026-12-03T23:19:06+09:00",
+      "image_url": "https://www.yamakara.com/image/nc/puGT2ZJ5hE6s6nWxmbXdcL7hxAZvhSMl.webp",
+      "description": "2027年は7年に一度と言われる善光寺の御開帳の年です。善光寺は特定の宗派に属さない無宗派の寺院であり、すべての人を受け入れる霊場として知られています。今回の春のツアーでは1日目に善光寺に訪れ、ご参拝...",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 35,
+        "category": "その他の仏像関連",
+        "duplicate": false,
+        "reason": "善光寺御開帳に絡む登山ツアー広告で宣伝主体。先の予定",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "af4dfb4974f5",
+      "title": "「神の宝珠」、アン・ボヒョンとイ・ソンミンが護送隊に…着想は高麗時代の記録 - Infoseek",
+      "url": "https://news.infoseek.co.jp/amp/article/koreawave_3665583/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:12:01.768902+09:00",
+      "published_at": "2026-12-04T08:44:30+09:00",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_entertainment-1.0.png",
+      "description": "(c)news1/STARNEWS【KOREAWAVE】韓国JTBCの時代劇「神の宝珠」に出演するアン・ボヒョンと",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 韓国の時代劇ドラマの出演者情報で仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-04T11:14:38+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "87d224d53eeb",
+      "title": "国重文「伊能忠敬測量図」の修復費 徳島大がクラウドファンディング [徳島県] - 朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVD33S6LVD3OXIE00HM.html?iref=_area_area_list_n",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:11:59.884980+09:00",
+      "published_at": "2026-12-04T10:30:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "伊能忠敬測量図の修復費募集で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "849b8998c509",
+      "title": "豊川稲荷の秘仏御開帳にあわせ 愛知県豊川署が詐欺撲滅の啓発キャンペーン - 日刊警察",
+      "url": "https://nikkankeisatsu.co.jp/news/261204-4.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-04T11:11:50.537165+09:00",
+      "published_at": "2026-12-04T10:30:49+09:00",
+      "image_url": "",
+      "description": "72年ぶりとなる豊川稲荷の秘仏・豊川吒枳尼眞天（だきにしんてん）の御開帳にあわせ、愛知県豊川署は11月3日、特殊詐欺対策アプリの利用促進キャンペーンを私立豊川高校と連携して行った。キャンペーンでは、対策アプリの二次元コードなどが印刷された御朱印専用紙500部に、同校書道部の生徒が一枚ずつ「詐欺撲滅」と揮ごうした後、柴田秀樹署長らが同寺院の御朱印を押印（写真）。参拝者に配りながら被害防止を呼びかけた。さらに特設ブースでは、代表生徒2人が「地域安全」の文字を大書する書道パ",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 35,
+        "category": "秘仏・御開帳・特別公開",
+        "duplicate": false,
+        "reason": "豊川稲荷72年ぶり御開帳関連だが詐欺防止キャンペーンで事後報告",
+        "event": {
+          "event_name": "豊川稲荷 秘仏御開帳",
+          "place": "豊川稲荷（愛知県豊川市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-04T11:14:45+09:00",
+        "score_version": 10
+      }
+    },
     {
       "title": "東京国立博物館 創建800年記念特別展「泉涌寺の名宝－皇室の御寺－」（10月19日~12月12日）",
       "url": "https://www.tnm.jp/",
@@ -11256,316 +11628,6 @@
       "id": "281d6370e2ee",
       "fetched_at": "2026-12-03T12:05:12.063949+09:00",
       "image_url": "https://www.pref.kagoshima.jp/shared/site_re/images/sns/logo.png"
-    },
-    {
-      "id": "59f37ee8ddba",
-      "title": "被爆者らがＮＹで集会 - ヨコハマ経済新聞",
-      "url": "https://www.hamakei.com/gpnews/1779507/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:20.881930+09:00",
-      "published_at": "2026-12-01T11:47:54+09:00",
-      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
-      "description": "核兵器禁止条約の初の再検討会議が開かれている米ニューヨークで１１月３０日、訪米した被爆者や平和団体関係者らが核保有国に抗議する集会を開いた。 【時事通信社】",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 核兵器禁止条約の集会で仏教美術と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-03T11:14:30+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "903f1c634a7a",
-      "title": "国家人権博物館、白色テロの「女性」被害者に焦点当てた特別展 - Taiwan Today",
-      "url": "https://jp.taiwantoday.tw/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/%E6%96%87%E5%8C%96%E3%83%BB%E7%A4%BE%E4%BC%9A/287462/%E5%9B%BD%E5%AE%B6%E4%BA%BA%E6%A8%A9%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%80%81%E7%99%BD%E8%89%B2%E3%83%86%E3%83%AD%E3%81%AE%E3%80%8C%E5%A5%B3%E6%80%A7%E3%80%8D%E8%A2%AB%E5%AE%B3%E8%80%85%E3%81%AB%E7%84%A6%E7%82%B9%E5%BD%93%E3%81%A6%E3%81%9F%E7%89%B9%E5%88%A5%E5%B1%95",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:20.073014+09:00",
-      "published_at": "2026-12-01T12:42:34+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "台湾の人権博物館の展示で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-03T11:14:37+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "9a82d89cf365",
-      "title": "【義太夫節×落語】「敷居が高い」を覆す新感覚の伝統芸能体験！桂紋四郎の爆笑事前解説付き・素浄瑠璃公演が東京（日本橋） - ニコニコニュース",
-      "url": "https://news.nicovideo.jp/watch/nw20056852?news_ref=20_20",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:16.913038+09:00",
-      "published_at": "2026-12-01T14:51:28+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "\"二月堂\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 義太夫節と落語の公演で仏像・寺院の話題ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-03T11:14:30+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "34b7b3baf4eb",
-      "title": "「来年は御開帳、いい年に」善光寺で正月行事の始まり告げる「お注連張り」【長野】 (2026年12月1日掲載) - ライブドアニュース",
-      "url": "https://news.livedoor.com/topics/detail/32950227/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:15.856323+09:00",
-      "published_at": "2026-12-01T17:26:00+09:00",
-      "image_url": "https://image.news.livedoor.com/newsimage/stf/e/a/ea8b9_1822_355e1e29_fae5e91c.jpg",
-      "description": "長野市の善光寺では1日、正月行事の始まりを告げるお注連張りが行われました。一連の行事を取り仕切る「堂童子当役」を務める宿坊・常円坊の若麻績伸幸住職が、宿坊の門にしめ縄を張りました。",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 42,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "善光寺の正月行事。来年の御開帳に触れるが仏像は主題でない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-03T11:14:37+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "7cddb0e38315",
-      "title": "京いちにち ▽シャープペンシルに魅せられて ▽紅葉の見頃いつまで - NHK",
-      "url": "https://www.nhk.or.jp/kyoto/info/articles/310/080/43/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:15.150620+09:00",
-      "published_at": "2026-12-01T18:24:10+09:00",
-      "image_url": "https://www.nhk.or.jp/kyoto/info/articles/310/080/43/img/og.jpg",
-      "description": "【NHK】特集はシャープペンシルに魅了された大学生です。何千本も収集し、ついには博物館を開いた情熱を取材しました▽「めぐみの空」は今後の紅葉についてお伝えします。",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: シャープペンシル収集と紅葉の話で仏教関連なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-03T11:14:30+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "2b7ea57322a8",
-      "title": "ナジャさんが一日警察署長 - ヨコハマ経済新聞",
-      "url": "https://www.hamakei.com/gpnews/1779522/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:14.860876+09:00",
-      "published_at": "2026-12-01T18:47:56+09:00",
-      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
-      "description": "大阪府警守口署は、タレントのナジャ・グランディーバさんを一日署長に迎え、歳末警戒の部隊発足式を開催。ナジャさんの合図で会場に集まった市民や署員らが「守口を守るんじゃ」と雄たけびを上げた＝１日 【時事通信社】",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 警察署長の一日体験で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-03T11:14:30+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "11e5e4e31cec",
-      "title": "「書道」無形文化遺産に - ヨコハマ経済新聞",
-      "url": "https://www.hamakei.com/gpnews/1779523/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:14.037494+09:00",
-      "published_at": "2026-12-01T18:47:56+09:00",
-      "image_url": "https://images.keizai.biz/hamakei/globalphoto/",
-      "description": "国連教育科学文化機関（ユネスコ）は１日、中国・アモイで開催中の政府間委員会で、日本の「書道」を無形文化遺産に登録することを決定した。（日本書道ユネスコ登録推進協議会提供） 【時事通信社】",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "書道の無形文化遺産登録で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-03T11:14:37+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "b479ae3f97ca",
-      "title": "大豊町の国宝「豊楽寺薬師堂」が12月1日から切手に “限定”200シートが店頭・オンラインで【高知】 - FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1163140",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:13.235737+09:00",
-      "published_at": "2026-12-01T19:25:00+09:00",
-      "image_url": "https://fnn.ismcdn.jp/mwimgs/9/8/1200/img_989d313b93520eded9d173553eeb623429765.jpg",
-      "description": "大豊町の国宝、豊楽寺「薬師堂」が切手になりました。12月1日から販売が始まり、記念セレモニーが行われました。大豊町寺内にある豊楽寺薬師堂は平安時代につくられた木造の建物で、日本三薬師の一つと称される高知県内唯一の国宝建造物です。さわらの木を幾重にも重ねたこけらぶきの屋根が特徴で、堂内には平安初期につくられた釈迦如来など、国の重要文化財に指定されている7体の仏像が安置されています。豊楽寺の持つ歴史や文化的価値を全国へ発信しようと、日本郵便の提案でフレーム切手になりました。12月1日から販売が始ま…",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 45,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "豊楽寺薬師堂の切手発売。重文仏像7体に触れるが商品話題",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-03T11:14:37+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "dd77be0dd62d",
-      "title": "津田健次郎、『旅サラダ』出演 岩手・盛岡＆平泉巡る 国宝の美しさに圧倒 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2005689?kw=%E7%A6%8F%E7%A5%89",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:12.188091+09:00",
-      "published_at": "2026-12-02T01:53:26+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/0/e/4/c/0e4c9d2cbeae3f72d2ae4e887849cc2a_1.jpg",
-      "description": "声優の津田健次郎が17日放送のABCテレビ・テレビ朝日系『朝だ！生です旅サラダ』（毎週土曜 前8：00）に出演する。【番組カット】コー...",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 22,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "芸能人のテレビ出演。平泉の国宝に触れる程度",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-03T11:14:37+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "5e1afaa152b8",
-      "title": "大毎ニュース ４８４ 文化財を守る人々 - 放送ライブラリー公式ページ",
-      "url": "https://www.bpcj.or.jp/program/detail/N01088/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-03T11:12:10.516150+09:00",
-      "published_at": "2026-12-02T03:58:32+09:00",
-      "image_url": "https://www.bpcj.or.jp/wp-content/uploads/2024/06/logo_BL_ogp.png",
-      "description": "",
-      "search_query": "\"六波羅蜜寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "放送ライブラリーの番組案内で仏像の話が不明",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-03T11:14:37+09:00",
-        "score_version": 10
-      }
     },
     {
       "title": "碧南市藤井達吉現代美術館 「称名寺と時宗の宝物展」（1月23日~2月28日）",
@@ -31295,64 +31357,6 @@
       "image_url": "",
       "id": "16c5525ff80b",
       "fetched_at": "2026-10-24T03:36:54.666848+09:00"
-    },
-    {
-      "id": "727239f8f305",
-      "title": "東大寺｜森本公誠著 『新・善財童子 求道の旅』ー華厳経の最終章「入法界品」・華厳五十五所絵巻よりー",
-      "url": "https://www.todaiji.or.jp/news-261023-2/",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-10-24T00:03:36+09:00",
-      "published_at": "2026-10-24T00:03:36+09:00",
-      "image_url": "https://www.todaiji.or.jp/wp-content/uploads/2022/05/daibutsuden00.jpg",
-      "description": "本書は『華厳経』の最終章「入法界品」生きることに苦しむ人を救う手立ては何かと、善財童子が神・菩薩・苦行者はむろ",
-      "ai": {
-        "score": 20,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "東大寺の書籍紹介で仏像公開ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-10-24T18:30:47+09:00",
-        "score_version": 7
-      }
-    },
-    {
-      "id": "74153d0d420a",
-      "title": "奈良国立博物館｜2026年10月23日 トピックス NEW 【重要なお知らせ】ならはく教育普及室ウェブサイトの復旧に伴う「11月7日（土）公開講座」と「11月15日（日）サンデートーク」の受付再開について",
-      "url": "https://www.narahaku.go.jp/news/20261023_16149/",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-10-24T00:03:36+09:00",
-      "published_at": "2026-10-24T00:03:36+09:00",
-      "image_url": "",
-      "description": "10月23日（金）15：30頃、メンテナンスのため閲覧を休止していた、ならはく教育普及室ウェブサイトが復旧",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "講座受付再開の案内で仏像と関係薄い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-10-24T18:30:47+09:00",
-        "score_version": 7
-      }
     },
     {
       "id": "rem-3ee13c16cd64-start",
