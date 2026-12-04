@@ -8,6 +8,7 @@ news_hourly.yml から curate_news.py の後に毎時実行される。
    - 公開の前日: 【あすから公開】 / 当日（前日に出せなかった場合）: 【きょうから公開】
    - 終了の3日前〜前日（4日以上の公開のみ）: 【公開はあと◯日】
    リマインドは news.json に source "reminder" として追加され、⭐配信候補欄と通知に出る
+   - 出すのは元の記事が 80 点以上の出来事だけ。点数は初報 −10 点（上限 85 点）で、初報より上に来ない
 3. 展覧会（"remind": false の項目。exhibition_calendar.py と特別展の取得 scrape_exhibition.py 由来）は、
    カレンダーに入った直後にニュースと同じ基準（curate_news.SCORE_SYSTEM。開幕が先でも減点しない）で採点し、
    開幕前で 70 点以上なら配信候補にする（【仏像速報】）。ほかに開幕の前日【あすから開幕】を 1 回だけ出す。
@@ -39,7 +40,11 @@ REMIND_FROM_HOUR = 7       # この時刻（JST）以降の実行でリマイン
 ENDING_DAYS = 3            # 終了の何日前からリマインドするか
 MIN_DAYS_FOR_ENDING = 4    # 公開期間がこれより短い出来事には「あと◯日」を出さない
 KEEP_DAYS_AFTER_END = 30   # 終了後もこの日数はカレンダーに残す
-REMINDER_SCORE = 90        # リマインドは配信候補として扱う
+# リマインドは初報と同じ扱いにしない。元の記事（初報）が強い配信候補だった出来事だけに出し、
+# 点数は初報より下げる（初報 −10 点、上限 85 点。初報の下限点 90 点より必ず下）
+REMIND_MIN_SOURCE = 80     # 元の記事がこの点数以上の出来事だけリマインドを出す
+REMINDER_DISCOUNT = 10
+REMINDER_MAX = 85
 EXHIBIT_HEADERS = {"found": "【仏像速報】", "start": "【あすから開幕】"}
 # 開幕前の展覧会が追加情報を出したときの続報（exhibit_watch.py）。重要度は 出品作品 > ビジュアル > ページ公開
 WATCH_HEADERS = {"page": "【展覧会続報】", "visual": "【展覧会続報・ビジュアル公開】", "lineup": "【出品作品公開】"}
@@ -187,11 +192,13 @@ def due_reminders(cal: dict, today: date) -> list[tuple[dict, str, str]]:
             if not start or start <= today or e.get("exhibit_score", 0) < CANDIDATE_THRESHOLD:
                 continue
             if (start - today).days == 1:
-                if "start" not in done:
+                if "start" not in done and e.get("exhibit_score", 0) >= REMIND_MIN_SOURCE:
                     out.append((e, "start", EXHIBIT_HEADERS["start"]))
             elif not done and not e.get("news_candidate"):
                 out.append((e, "found", EXHIBIT_HEADERS["found"]))
             continue
+        if e.get("source_score", 0) < REMIND_MIN_SOURCE:
+            continue  # 元の記事の点数が低い出来事（紅葉のライトアップ・体験など）はリマインドしない
         if start and "start" not in done:
             if start == today + timedelta(days=1):
                 out.append((e, "start", "【あすから公開】"))
@@ -247,6 +254,14 @@ def score_exhibits(client, usage, events: list[dict], data: dict, today: date) -
         e["exhibit_score"] = ai["score"] if not ai["duplicate"] else min(ai["score"], CANDIDATE_THRESHOLD - 1)
         e["exhibit_reason"] = ai["reason"] + ("・重複" if ai["duplicate"] else "")
         print(f"🏛 展覧会の採点 {e['exhibit_score']}点 {e.get('event_name')}（{e.get('place')}）{ai['reason']}")
+
+
+def reminder_score(e: dict, kind: str) -> int:
+    """リマインドの点数。展覧会の取得時の紹介（found）は初報なので採点どおり、ほかは初報より下げる。"""
+    base = e.get("exhibit_score", 0) if e.get("remind") is False else e.get("source_score", 0)
+    if kind == "found":
+        return base
+    return min(base - REMINDER_DISCOUNT, REMINDER_MAX)
 
 
 def reminder_extra(e: dict, kind: str, today: date) -> str:
@@ -340,7 +355,7 @@ def main() -> int:
                 "image_url": next((it.get("image_url", "") for it in data["items"]
                                    if it.get("url") == e["source_url"]), ""),
                 "ai": {
-                    "score": e.get("exhibit_score", REMINDER_SCORE) if e.get("remind") is False else REMINDER_SCORE,
+                    "score": reminder_score(e, kind),
                     "category": e.get("category", ""),
                     "duplicate": False,
                     "reason": ("展覧会の情報" if kind == "found" else f"{header.strip('【】')}（御開帳カレンダー）")
