@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月6日 08:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月6日 08:16<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -11732,7 +11732,7 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・941件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・940件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://sendai.keizai.biz/photoflash/10906/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">定禅寺通緑道に設けられた展望デッキ 仙台で「光のページェント」開幕 - 仙台経済新聞</a><span class="block text-[11px] text-gray-400">12-06・冬のイルミネーションイベントで仏像・寺院の話題なし</span></li>
@@ -12675,7 +12675,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/asahi_region/nation/asahi_region-ASVCP3W6NVCPPOMB019M" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">ブルーインパルス、22日に古都・奈良の空で展示飛行を披露 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">11-22・ブルーインパルスの展示飛行で仏教関連の話題なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://okayama.keizai.biz/gpnews/1779232/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">愛子さま、マーライオン見学 - 岡山経済新聞</a><span class="block text-[11px] text-gray-400">11-22・マーライオン像は仏像ではなく、皇族の外遊記事で仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.isenp.co.jp/2026/11/22/156551/%E5%8D%8A%E6%B3%A5%E5%AD%90%E3%81%AE%E5%90%8D%E5%93%81%E3%80%81%E5%8F%8E%E8%94%B5%E5%93%81%E8%A7%A3%E8%AA%AC%E3%80%80%E6%B4%A5%E3%83%BB%E7%9F%B3%E6%B0%B4%E5%8D%9A%E7%89%A9%E9%A4%A8%E3%80%81%E3%82%AE/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">半泥子の名品、収蔵品解説 津・石水博物館、ギャラリートーク 三重 - 伊勢新聞</a><span class="block text-[11px] text-gray-400">11-22・陶芸家・川喜田半泥子の美術館企画展で、仏教美術や寺院の話題ではない</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://news.nicovideo.jp/watch/nw20019740?news_ref=watch_20_nw19993949" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">赤レンガ建築「奈良監獄ミュージアム」や近代水道遺産、老舗の醤油蔵も？ - ニコニコニュース</a><span class="block text-[11px] text-gray-400">11-22・奈良監獄ミュージアム等の近代建築・醤油蔵で仏像寺院と無関係</span></li>
       </ul>
     </details>
     </div>
@@ -31829,7 +31828,7 @@ DMtse 手彫り 天然木 仏像 宗教的 仏教徒 座る仏教徒 手のひ�
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-06T08:12:18.071882+09:00';
+    const PAGE_UPDATED = '2026-12-06T08:16:44.904546+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
