@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月5日 19:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月5日 20:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -73,7 +73,7 @@
     <div class="max-w-xl mx-auto bg-brand-900 p-1 rounded-xl flex gap-1">
       <button onclick="setTab('news')" id="tab-btn-news"
         class="tab-btn flex-1 py-1 text-[11px] font-bold rounded-lg transition-colors leading-tight">
-        📰 ニュース<span class="opacity-60 ml-0.5">328</span>
+        📰 ニュース<span class="opacity-60 ml-0.5">330</span>
       </button>
       <button onclick="setTab('replies')" id="tab-btn-replies"
         class="tab-btn flex-1 py-1 text-[11px] font-bold rounded-lg transition-colors leading-tight">
@@ -111,8 +111,37 @@
   <main class="px-4 py-4 max-w-xl mx-auto">
     <div id="tab-news" class="tab-pane space-y-3">
     <div id="candidates-box" class="rounded-2xl border-2 border-amber-300 bg-amber-50/60 p-3 space-y-3">
-      <p class="text-sm font-bold text-amber-800">⭐ 配信候補（AIが選定・2件）</p>
+      <p class="text-sm font-bold text-amber-800">⭐ 配信候補（AIが選定・3件）</p>
       <p class="text-[11px] text-amber-700 -mt-2">記事を読んで配信価値を採点し、投稿文も作成済み。「にポスト」で下書き入りのXが開きます</p>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="65e27f5b9316" data-fetched="2026-12-05T20:12:01.374331+09:00" data-url="https://go2senkyo.com/seijika/199619/posts/1598875">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月4日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月5日 20:12</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">住吉の東大寺、12/6・7に非公開の仏像を特別公開｜川ばたひろこ（大阪市都島区） - 選挙ドットコム</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border-amber-300">⭐ 78点</span>
+        <span class="text-[11px] text-gray-500">秘仏・御開帳・特別公開・あす12/6から非公開仏像の特別公開。直前の告知で速報性高い</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E4%BD%8F%E5%90%89%E3%81%AE%E6%9D%B1%E5%A4%A7%E5%AF%BA%E3%80%8112%2F6%E3%83%BB7%E3%81%AB%E9%9D%9E%E5%85%AC%E9%96%8B%E3%81%AE%E4%BB%8F%E5%83%8F%E3%82%92%E7%89%B9%E5%88%A5%E5%85%AC%E9%96%8B%EF%BD%9C%E5%B7%9D%E3%81%B0%E3%81%9F%E3%81%B2%E3%82%8D%E3%81%93%EF%BC%88%E5%A4%A7%E9%98%AA%E5%B8%82%E9%83%BD%E5%B3%B6%E5%8C%BA%EF%BC%89+-+%E9%81%B8%E6%8C%99%E3%83%89%E3%83%83%E3%83%88%E3%82%B3%E3%83%A0%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fgo2senkyo.com%2Fseijika%2F199619%2Fposts%2F1598875" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'65e27f5b9316')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://go2senkyo.com/seijika/199619/posts/1598875" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://go2senkyo.com/seijika/199619/posts/1598875"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('65e27f5b9316')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
     <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="rem-fb33c5b2c397-start" data-fetched="2026-12-05T07:14:48+09:00" data-url="https://go2senkyo.com/seijika/199619/posts/1598875" data-skipped="1">
       <div class="flex items-center justify-between mb-2 gap-2">
         <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">⏰ リマインド</span>
@@ -451,6 +480,75 @@
         </a>
       </div>
     </details>
+    <div class="separator flex items-center gap-3 my-2">
+      <div class="flex-1 h-px bg-brand-300"></div>
+      <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 px-3 py-0.5 rounded-full whitespace-nowrap shadow-sm border border-brand-200">📥 12月5日 20:12 取込</span>
+      <div class="flex-1 h-px bg-brand-300"></div>
+    </div>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="45a9ba467967" data-fetched="2026-12-05T20:12:07.594605+09:00" data-url="https://news.livedoor.com/topics/detail/32972963/">
+      <img src="https://image.news.livedoor.com/newsimage/stf/8/d/8dc4d_1762_c0caf425e4e086f2ae19a849377a2a94.jpg" alt="" loading="lazy"
+           class="w-full h-40 object-cover rounded-xl mb-3"
+           onerror="this.style.display='none'">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月3日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月5日 20:12</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">豊川稲荷で年末恒例の「大煤払い」 72年ぶりの御開帳では約240万人が参拝 新年を迎える準備を進める (2026年12月3日掲載) - ライブドアニュース</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 30点</span>
+        <span class="text-[11px] text-gray-500">寺院の行事・豊川稲荷の大煤払い。稲荷で仏像中心でなく、御開帳も終了済み</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E8%B1%8A%E5%B7%9D%E7%A8%B2%E8%8D%B7%E3%81%A7%E5%B9%B4%E6%9C%AB%E6%81%92%E4%BE%8B%E3%81%AE%E3%80%8C%E5%A4%A7%E7%85%A4%E6%89%95%E3%81%84%E3%80%8D+72%E5%B9%B4%E3%81%B6%E3%82%8A%E3%81%AE%E5%BE%A1%E9%96%8B%E5%B8%B3%E3%81%A7%E3%81%AF%E7%B4%84240%E4%B8%87%E4%BA%BA%E3%81%8C%E5%8F%82%E6%8B%9D+%E6%96%B0%E5%B9%B4%E3%82%92%E8%BF%8E%E3%81%88%E3%82%8B%E6%BA%96%E5%82%99%E3%82%92%E9%80%B2%E3%82%81%E3%82%8B+%282026%E5%B9%B412%E6%9C%883%E6%97%A5%E6%8E%B2%E8%BC%89%29+-+%E3%83%A9%E3%82%A4%E3%83%96%E3%83%89%E3%82%A2%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fnews.livedoor.com%2Ftopics%2Fdetail%2F32972963%2F" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'45a9ba467967')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://news.livedoor.com/topics/detail/32972963/" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://news.livedoor.com/topics/detail/32972963/"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('45a9ba467967')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="9d19d2a2ff97" data-fetched="2026-12-05T20:12:00.871919+09:00" data-url="https://bijutsutecho.com/magazine/news/exhibition/33416/pictures/10">
+      <img src="https://bt.imgix.net/magazine/33416/content/1796222969401_634c4991c41b51dde576672d4d0dfc58.jpg?v=0&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630" alt="" loading="lazy"
+           class="w-full h-40 object-cover rounded-xl mb-3"
+           onerror="this.style.display='none'">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月4日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月5日 20:12</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">今週末に見たい展覧会ベスト16。東博の大徳寺展から多田美波、菅井汲、代々木公園の目［mé］まで｜画像ギャラリー 10 / 17 - 美術手帖</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 35点</span>
+        <span class="text-[11px] text-gray-500">展覧会・大徳寺展は含むが展覧会まとめで、仏像主役か不明</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E4%BB%8A%E9%80%B1%E6%9C%AB%E3%81%AB%E8%A6%8B%E3%81%9F%E3%81%84%E5%B1%95%E8%A6%A7%E4%BC%9A%E3%83%99%E3%82%B9%E3%83%8816%E3%80%82%E6%9D%B1%E5%8D%9A%E3%81%AE%E5%A4%A7%E5%BE%B3%E5%AF%BA%E5%B1%95%E3%81%8B%E3%82%89%E5%A4%9A%E7%94%B0%E7%BE%8E%E6%B3%A2%E3%80%81%E8%8F%85%E4%BA%95%E6%B1%B2%E3%80%81%E4%BB%A3%E3%80%85%E6%9C%A8%E5%85%AC%E5%9C%92%E3%81%AE%E7%9B%AE%EF%BC%BBm%C3%A9%EF%BC%BD%E3%81%BE%E3%81%A7%EF%BD%9C%E7%94%BB%E5%83%8F%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC+10+%2F+17+-+%E7%BE%8E%E8%A1%93%E6%89%8B%E5%B8%96%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fbijutsutecho.com%2Fmagazine%2Fnews%2Fexhibition%2F33416%2Fpictures%2F10" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'9d19d2a2ff97')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://bijutsutecho.com/magazine/news/exhibition/33416/pictures/10" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://bijutsutecho.com/magazine/news/exhibition/33416/pictures/10"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('9d19d2a2ff97')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
     <div class="separator flex items-center gap-3 my-2">
       <div class="flex-1 h-px bg-brand-300"></div>
       <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 px-3 py-0.5 rounded-full whitespace-nowrap shadow-sm border border-brand-200">📥 12月5日 19:12 取込</span>
@@ -1700,43 +1798,6 @@
            data-external-url="https://www.saga-s.co.jp/articles/-/1843616"
            class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
         <button type="button" onclick="toggleSkip('dcff60e7a29c')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
-      </div>
-    </div>
-    <div class="separator flex items-center gap-3 my-2">
-      <div class="flex-1 h-px bg-brand-300"></div>
-      <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 px-3 py-0.5 rounded-full whitespace-nowrap shadow-sm border border-brand-200">📥 12月4日 20:12 取込</span>
-      <div class="flex-1 h-px bg-brand-300"></div>
-    </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="f52418db11b3" data-fetched="2026-12-04T20:12:15.368212+09:00" data-url="https://topics.smt.docomo.ne.jp/amp/article/hicbc/nation/hicbc-3135182">
-      <img src="https://img.topics.smt.news.goo.ne.jp/picture/hicbc/m_hicbc-3135182.jpg" alt="" loading="lazy"
-           class="w-full h-40 object-cover rounded-xl mb-3"
-           onerror="this.style.display='none'">
-      <div class="flex items-center justify-between mb-2 gap-2">
-        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
-        <div class="flex items-center gap-1.5 shrink-0">
-          <span class="text-xs text-gray-500 shrink-0">📅 12月4日</span>
-          <span class="text-gray-300">·</span>
-          <span class="text-xs text-gray-400">取込 12月4日 20:12</span>
-        </div>
-      </div>
-      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">愛知･豊川稲荷で年末恒例の｢大すす払い｣ 僧侶ら約100人が高さ3.8メートルの大提灯などのほこり払う 72年ぶりの御開帳で念入りに掃除 - ｄメニューニュース</p>
-      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
-        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 30点</span>
-        <span class="text-[11px] text-gray-500">寺院の行事・豊川稲荷の大すす払い。72年ぶり御開帳に触れるが主題は掃除</span>
-      </div>
-
-      <div class="flex items-center gap-3">
-        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E6%84%9B%E7%9F%A5%EF%BD%A5%E8%B1%8A%E5%B7%9D%E7%A8%B2%E8%8D%B7%E3%81%A7%E5%B9%B4%E6%9C%AB%E6%81%92%E4%BE%8B%E3%81%AE%EF%BD%A2%E5%A4%A7%E3%81%99%E3%81%99%E6%89%95%E3%81%84%EF%BD%A3+%E5%83%A7%E4%BE%B6%E3%82%89%E7%B4%84100%E4%BA%BA%E3%81%8C%E9%AB%98%E3%81%953.8%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%E3%81%AE%E5%A4%A7%E6%8F%90%E7%81%AF%E3%81%AA%E3%81%A9%E3%81%AE%E3%81%BB%E3%81%93%E3%82%8A%E6%89%95%E3%81%86+72%E5%B9%B4%E3%81%B6%E3%82%8A%E3%81%AE%E5%BE%A1%E9%96%8B%E5%B8%B3%E3%81%A7%E5%BF%B5%E5%85%A5%E3%82%8A%E3%81%AB%E6%8E%83%E9%99%A4+-+%EF%BD%84%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Ftopics.smt.docomo.ne.jp%2Famp%2Farticle%2Fhicbc%2Fnation%2Fhicbc-3135182" target="_blank" rel="noopener noreferrer"
-           onclick="handlePostClick(event,'f52418db11b3')"
-           data-description=""
-           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          にポスト
-        </a>
-        <a href="https://topics.smt.docomo.ne.jp/amp/article/hicbc/nation/hicbc-3135182" target="_blank" rel="noopener noreferrer"
-           data-external-url="https://topics.smt.docomo.ne.jp/amp/article/hicbc/nation/hicbc-3135182"
-           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
-        <button type="button" onclick="toggleSkip('f52418db11b3')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
     <div class="separator flex items-center gap-3 my-2">
@@ -11368,9 +11429,11 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・934件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・935件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://kitakan-navi.jp/archives/255946" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">群馬県の今週末のイベント《12月5日～12月6日》イルミネーション／床もみじ／スキーパーク - きたかんナビ</a><span class="block text-[11px] text-gray-400">12-05・群馬のイベント案内で仏像・寺院の話題は見当たらない</span></li>
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.sanyonews.jp/photo/detail?article_id=1995823&amp;pid=6107889" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">外交に尽くした儒学者顕彰 滋賀・長浜の雨森芳洲庵 - 山陽新聞</a><span class="block text-[11px] text-gray-400">12-05・儒学者顕彰の記事で仏像・寺院・仏教美術と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/article/fushinsha_joho/region/fushinsha_joho-1501503289847841280" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">（奈良）奈良市西大寺国見町１丁目で声かけ　１１月２７日 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">12-05・西大寺地名の声かけ事件で仏像・寺院の話題なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.asahi.com/articles/ASVD12QLMVD1PXLB00LM.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">路線バスの廃止に運転手不足… 地域交通維持へ様々な取り組み始まる [和歌山県] - 朝日新聞</a><span class="block text-[11px] text-gray-400">12-05・路線バス廃止と運転手不足の話で仏教関連なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/article/ans/sports/ans-760916" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">「何が怖いって…」南米王者撃破、U-17日本に衝撃の事実「どうなってたんだろ」　選外だった2人 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">12-05・U-17サッカーの記事で仏教と無関係</span></li>
@@ -11482,7 +11545,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/obs/region/obs-3135892" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">「障害者にとって道しるべ」点字ブロック上の立ち止まりや駐輪やめて　盲学校関係者が啓発活動 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">12-04・点字ブロックの啓発活動で仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/obs/region/obs-3135962" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">初日の出の名所・豊後二見ヶ浦　中学生が「しめ縄飾り」制作、13日に販売へ　大分・佐伯市 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">12-04・しめ縄飾り制作で仏像・寺院との関係なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.saga-s.co.jp/articles/gallery/1824895" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【写真・画像】塩貝、三井寺らを選出 サッカーＵ―２１日本代表 | | 全国のニュース - 佐賀新聞</a><span class="block text-[11px] text-gray-400">12-04・三井寺は選手の人名であり寺院とは無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://kitakan-navi.jp/archives/255946" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">群馬県の今週末のイベント《12月5日～12月6日》イルミネーション／床もみじ／スキーパーク - きたかんナビ</a><span class="block text-[11px] text-gray-400">12-04・一般的なイベント情報で仏像・寺院の話題なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://news.nicovideo.jp/watch/nw20078909?news_ref=watch_70_nw9223480" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">「らんま1/2」第3期に霜降り明星せいやが芸人役でゲスト出演、36話に登場 - ニコニコニュース</a><span class="block text-[11px] text-gray-400">12-04・アニメ出演の芸能記事で仏教とは無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/article/obs/region/obs-3135925" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">築115年の木造駅舎「JR西大分駅」今年度中に撤去へ　大分市の2度の存続要望実らず…住民ら惜しむ声 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">12-04・駅舎の撤去記事で仏教や寺院とは無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.sanyonews.jp/photo/detail?article_id=2004849&amp;pid=6133588&amp;rct=m_syakai" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【写真特集】優雅な船旅 自然美満喫 三井オーシャンサクラ「秋の日向、下関クルーズ」 - 山陽新聞</a><span class="block text-[11px] text-gray-400">12-04・船旅・クルーズの観光宣伝で仏像や寺院の話題なし</span></li>
@@ -31458,7 +31520,7 @@ DMtse 手彫り 天然木 仏像 宗教的 仏教徒 座る仏教徒 手のひ�
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-05T19:12:25.669471+09:00';
+    const PAGE_UPDATED = '2026-12-05T20:12:08.308638+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
