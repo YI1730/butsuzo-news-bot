@@ -176,7 +176,8 @@ def build_card_html(item: dict) -> str:
     url = item.get("url", "")
     source = item.get("source", "")
     header = item.get("header", "【仏像速報】")
-    hashtags = item.get("hashtags", "#仏像")
+    # 書籍・グッズタブ（Amazon）の投稿はハッシュタグを付けない（news_store.book_hashtags と同じ）
+    hashtags = "" if source in GOODS_TAB_SOURCES else item.get("hashtags", "#仏像")
     fetched_at = format_fetched_at(item.get("fetched_at", ""))
     published_at = format_published_at(item.get("published_at", ""))
     source_label = SOURCE_LABELS.get(source, f"📌 {source}")

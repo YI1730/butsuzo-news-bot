@@ -94,7 +94,7 @@ BOOK_HEADER_MAGAZINE = "【仏像特集】"
 BOOK_HEADER_J_BOOK = "【仏像の本】"           # 2つめのアカウント（美しい日本の仏像）側の見出し
 BOOK_HEADER_J_MAGAZINE = "【仏像特集号】"
 BOOK_HEADER_J_GOODS = "【仏像のグッズ】"
-BOOK_J_HASHTAGS = "#仏像"   # 2つめのアカウントは感情の入ったタグ（#仏像好きと繋がりたい など）を使わない
+BOOK_J_HASHTAGS = ""   # 書籍・グッズの投稿はタグなし（book_hashtags）。2026-12-07 まで "#仏像"
 BOOK_MAIN_TAG = "butsuzo03-22"
 BOOK_J_TAG = "j_butsuzo-22"
 BOOK_J_DELAY_DAYS = 0                           # 2つめのアカウントも取り込み直後から投稿できる（2026-11-13 代表の判断で日をずらすのをやめた）
@@ -139,8 +139,9 @@ def book_link(item: dict, account: str = "main") -> str:
 
 
 def book_hashtags(item: dict, account: str = "main") -> str:
-    base = BOOK_J_HASHTAGS if account == "j" else item.get("hashtags", "#仏像")
-    return with_pr(base, book_link(item, account))
+    """書籍・雑誌・グッズの投稿にはハッシュタグを付けない（2026-12-07 代表の判断）。
+    タグがあると読み手がタグを押して離れ、Amazon のリンクが踏まれにくくなるため。両方のアカウントとも。"""
+    return ""
 
 
 def book_post_tail(item: dict, account: str = "main") -> str:
