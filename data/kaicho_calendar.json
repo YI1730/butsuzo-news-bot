@@ -2997,6 +2997,20 @@
    "news_candidate": true
   },
   {
+   "id": "e8e0f2458b35",
+   "event_name": "龍蔵寺・夜の特別拝観",
+   "place": "龍蔵寺（山口市）",
+   "place_key": "龍蔵寺",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "category": "寺院の行事",
+   "source_url": "https://yama.minato-yamaguchi.co.jp/e-yama/articles/114053",
+   "source_title": "【山口県】今日のイベント 2026年12月5日（土）/周南「絆」映画祭（周南市）、龍蔵寺・夜の特別拝観（山口市）など - 山口新聞 電子版",
+   "source_score": 30,
+   "first_seen": "2026-12-05T13:16:25+09:00",
+   "reminded": []
+  },
+  {
    "id": "24654c0dadfe",
    "event_name": "企画展 彫る漆 同時開催展 仏教美術の魅力 ―日本の小金銅仏と仏具―",
    "place": "根津美術館（東京都港区）",
@@ -3013,20 +3027,6 @@
    "remind": false,
    "exhibit_score": 62,
    "exhibit_reason": "小金銅仏と仏具の同時開催展。25日先で第一報だが、漆展の同時開催で主役性は弱め"
-  },
-  {
-   "id": "e8e0f2458b35",
-   "event_name": "龍蔵寺・夜の特別拝観",
-   "place": "龍蔵寺（山口市）",
-   "place_key": "龍蔵寺",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "category": "寺院の行事",
-   "source_url": "https://yama.minato-yamaguchi.co.jp/e-yama/articles/114053",
-   "source_title": "【山口県】今日のイベント 2026年12月5日（土）/周南「絆」映画祭（周南市）、龍蔵寺・夜の特別拝観（山口市）など - 山口新聞 電子版",
-   "source_score": 30,
-   "first_seen": "2026-12-05T13:16:25+09:00",
-   "reminded": []
   },
   {
    "id": "0945de052cd6",
@@ -3517,6 +3517,22 @@
    "reminded": []
   },
   {
+   "id": "d1bb80ca38d6",
+   "event_name": "名品ギャラリー 1F-1 彫刻 仏像入門（平成知新館）",
+   "place": "京都国立博物館（京都府京都市）",
+   "place_key": "京都国立博物館",
+   "start": "2027-01-01",
+   "end": "",
+   "category": "展覧会",
+   "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02",
+   "source_title": "京都国立博物館（京都府京都市） 名品ギャラリー 1F-1 彫刻 仏像入門（平成知新館）",
+   "source_score": 0,
+   "first_seen": "2026-12-07T11:43:09+09:00",
+   "reminded": [],
+   "origin": "museum",
+   "remind": false
+  },
+  {
    "id": "3b5522847f48",
    "event_name": "伊豆の仏像展",
    "place": "MOA美術館（静岡県熱海市）",
@@ -3857,26 +3873,6 @@
    "news_candidate": true
   },
   {
-   "id": "ec11db7c03ec",
-   "event_name": "国宝 三井寺のすべて",
-   "place": "東京国立博物館（東京都）",
-   "place_key": "東京国立博物館",
-   "start": "2027-04-20",
-   "end": "2027-06-13",
-   "category": "展覧会",
-   "source_url": "https://www.museum.or.jp/event/127356",
-   "source_title": "特別展「国宝 三井寺のすべて」 東京国立博物館 | 東京都（2027年4月20日〜6月13日）",
-   "source_score": 50,
-   "first_seen": "2026-12-04T06:14:47+09:00",
-   "reminded": [
-    "found"
-   ],
-   "origin": "exhibition",
-   "remind": false,
-   "exhibit_score": 88,
-   "exhibit_reason": "東博の大型特別展で三井寺（優先寺院）。先の予定でも減点せず、告知として高評価"
-  },
-  {
    "id": "acfc82911400",
    "event_name": "春季特別展 「湯の街のほとけとかみ ―温泉と薬師信仰の美術―（仮称）」",
    "place": "龍谷ミュージアム（京都府京都市）",
@@ -3926,5 +3922,5 @@
    "news_candidate": true
   }
  ],
- "last_updated": "2026-12-07T11:14:41+09:00"
+ "last_updated": "2026-12-07T11:44:02+09:00"
 }
