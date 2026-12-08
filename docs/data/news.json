@@ -1,6 +1,256 @@
 {
-  "last_updated": "2026-12-08T18:12:18.015308+09:00",
+  "last_updated": "2026-12-08T19:12:08.898288+09:00",
   "items": [
+    {
+      "id": "882fb0688f5e",
+      "title": "滋賀県立琵琶湖文化館｜【続きはコチラ】",
+      "url": "https://biwakobunkakan.jp/db/db_04/db_04_049.html",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-08T19:12:09+09:00",
+      "published_at": "2026-12-08T19:12:09+09:00",
+      "image_url": "",
+      "description": "文化館について、講座・イベント情報、収蔵品紹介など.",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "内容不明の公式サイト新着で仏像との関係が読み取れない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-08T19:14:34+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "c8d8b9c15e0e",
+      "title": "【東京・南青山 根津美術館】2027年度展覧会スケジュールのお知らせ | 根津美術館のプレスリリース - PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000021.000155529.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-08T19:12:07.168486+09:00",
+      "published_at": "2026-12-08T11:00:02+09:00",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/155529/21/155529-21-1ccef9276875ff1b07c3f2e509d4324d-2400x1600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "根津美術館のプレスリリース（2026年12月8日 11時00分）【東京・南青山 根津美術館】2027年度展覧会スケジュールのお知らせ",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 35,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "年間スケジュール告知で仏像が主役か不明。先の予定",
+        "event": {
+          "event_name": "",
+          "place": "根津美術館（東京都港区）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-08T19:14:34+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "072cb1f16cd4",
+      "title": "キーウで約16メートルのクリスマスツリー点灯、「人生に灯る光」と住民 - Reuters",
+      "url": "https://www.reuters.com/jp/video/watch/idOWjpvC5K5H94079582BIZS1XXKU3AC/?chan=top-news&location=channel-item",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-08T19:12:05.286732+09:00",
+      "published_at": "2026-12-08T14:40:13+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: キーウのクリスマスツリー点灯で仏像・寺院・仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-08T19:14:27+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "62fdd7a2979d",
+      "title": "【国立アイヌ民族博物館】アイヌの民具や現代作品の国際企画展が1月26日からパリで開催 仏国立ケ・ブランリ博物館にて「AÏNOUS. Une voix du Japon」 - Excite エキサイト",
+      "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-08-122187-136/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-08T19:12:04.117549+09:00",
+      "published_at": "2026-12-08T16:45:00+09:00",
+      "image_url": "https://s.eximg.jp/exnews/feed/Prtimes/ba/Prtimes_2026-12-08-122187-136/Prtimes_2026-12-08-122187-136_1.jpg",
+      "description": "国立アイヌ民族博物館がフランスの国立博物館の企画展へ初協力展示概要ケ・ブランリ＝ジャック・シラク博物館（通称ケ・ブランリ博物館）は、国立アイヌ民族博物館を学術監修として迎え、ケ・ブランリ博物館が所蔵す...",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "アイヌ民具の展覧会で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-08T19:14:34+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "592d5f8bfa7c",
+      "title": "写真で観る竜王戦 藤井聡太竜王 幻の第６局…第３９期竜王戦祝賀会（随時更新） - 読売新聞",
+      "url": "https://www.yomiuri.co.jp/slides/s/39ryuousenibusuki/?IsIframeRead=1",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-08T19:12:02.526488+09:00",
+      "published_at": "2026-12-08T17:06:15+09:00",
+      "image_url": "https://www.yomiuri.co.jp/images/slides/39ryuousenibusuki/ogpimage__d36c89962a5d876e300b75551a7dd1c6.jpg?type=slideshow_ogp",
+      "description": "竜王戦第６局が行われる予定だった鹿児島県指宿市で８日、七番勝負を制した藤井竜王の祝賀会が開かれる。藤井竜王の表情と関連イベントの様子を写真でお届けする。（2026年12月8日公開）",
+      "search_query": "\"仁和寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "将棋の話題で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-08T19:14:34+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "15a1d069b079",
+      "title": "阿閦如来：摩訶般若波羅蜜多心経 (@G8FhzVxHcY9708) on X - Howl.Link",
+      "url": "https://t.co/IychCGbuCC",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-08T19:12:01.305504+09:00",
+      "published_at": "2026-12-08T17:33:22+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 10,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "SNS投稿で内容不明、情報価値が低い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-08T19:14:34+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "adda0beaf45a",
+      "title": "木更津・金のすず特別展は12/13まで｜金鈴塚古墳の大刀の柄頭3振を公開、観覧無料 - ジモはる",
+      "url": "https://jimoharu.net/kisarazu-kinnosuzu-tokubetsuten-1213-2026/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-08T19:11:59.612661+09:00",
+      "published_at": "2026-12-08T18:30:00+09:00",
+      "image_url": "https://jimoharu.net/wp-content/uploads/2026/11/kinnosuzu-tokubetsuten-1213-eyecatch.jpg",
+      "description": "木更津市郷土博物館金のすずの特別展「きさらづコレクション～指定文化財展～」は、12/13(日)で終わります。金鈴塚古墳の「獅噛環頭大刀の柄頭」3振などが公開されていて、観覧は無料です(木更津市の公式、2026年12月8日確認)。 12/15",
+      "search_query": "文化財 特別公開 仏像 市",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "古墳の大刀の展示で仏像と無関係",
+        "event": {
+          "event_name": "きさらづコレクション～指定文化財展～",
+          "place": "木更津市郷土博物館金のすず（千葉県木更津市）",
+          "start_date": "",
+          "end_date": "2026-12-13"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-08T19:14:34+09:00",
+        "score_version": 10
+      }
+    },
+    {
+      "id": "29a9fd436c1e",
+      "title": "法隆寺で「お身拭い」始まる 国宝「釈迦三尊像」などに積もったほこり落とし新年の準備 世界遺産登録の翌年から続く - TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3143248",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-08T19:11:57.406079+09:00",
+      "published_at": "2026-12-08T18:37:20+09:00",
+      "image_url": "https://newsdig.ismcdn.jp/mwimgs/6/3/1200w/img_636cd87d7271b2cf10cf0c763b472553446687.jpg",
+      "description": "法隆寺の金堂では仏像の魂を抜く法要が営まれたあと、仏像に積もった1年間のほこりをはらう「お身拭い」が始まりました。法隆寺が世界遺産に登録された翌年の1994年から行われていて、長さ3メートルほどある竹に和…",
+      "search_query": "\"法隆寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 50,
+        "category": "寺院の行事",
+        "duplicate": true,
+        "reason": "法隆寺お身拭い。配信済みの同件と重複のため減点",
+        "event": {
+          "event_name": "法隆寺 お身拭い",
+          "place": "法隆寺金堂（奈良県斑鳩町）",
+          "start_date": "2026-12-08",
+          "end_date": "2026-12-08"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-08T19:14:34+09:00",
+        "score_version": 10,
+        "page_checked": true,
+        "page_date": "2026-12-08"
+      }
+    },
     {
       "id": "e4b45bfdfc37",
       "title": "『新テニスの王子様』るかっぷに「仁王雅治」と「丸井ブン太」がセットで登場 - マイナビニュース",
@@ -13007,37 +13257,6 @@
       }
     },
     {
-      "id": "7e5865452ed0",
-      "title": "西郷隆盛の木像が復活へ 鹿児島大空襲で焼失、南洲墓地に再び…没後150年の節目、2027年9月の完成を目指す - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/80427b44711a7574b383ae7dde827db63f4874e6",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-07T12:12:01.799078+09:00",
-      "published_at": "2026-12-07T11:55:33+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261207-01266306-fnnprimev-000-1-view.jpg?exp=10800",
-      "description": "鹿児島大空襲で焼失した西郷隆盛の木像を復元するプロジェクトが立ち上がり、メンバーが記者会見を行った。西郷さんが愛した桜島の向かい側にある、鹿児島市の南洲墓地に木像が復元される。【写真で見る】目標1億",
-      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": true,
-        "reason": "西郷木像の重複記事で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-07T12:15:24+09:00",
-        "score_version": 10
-      }
-    },
-    {
       "title": "京都国立博物館（2月23日~3月22日）",
       "url": "https://www.kyohaku.go.jp/jp/",
       "source": "kanbutsu",
@@ -13236,194 +13455,6 @@
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-07T11:14:40+09:00",
         "score_version": 10
-      }
-    },
-    {
-      "id": "6216d139bc0e",
-      "title": "京都の夜紅葉を車で巡る！永観堂・青蓮院・高台寺のライトアップ3ヶ所へ - TORSO JACK",
-      "url": "https://torso-jack.com/chiakoma-kyoto-illuminatedautumnleaves/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-07T11:12:06.872961+09:00",
-      "published_at": "2026-12-05T18:11:15+09:00",
-      "image_url": "https://torso-jack.com/wp-content/uploads/2026/12/phonto.png",
-      "description": "TORSOJACK(トルソージャック)",
-      "search_query": "\"永観堂\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "夜紅葉ライトアップのドライブ記事で仏像に触れず",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-07T11:14:40+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "29f18e787c6e",
-      "title": "妙高市の矢崎さん 人形、種類多彩 鑑賞し和んで 収集品の一部を展示 - 上越タイムス社",
-      "url": "https://j-times.jp/?p=159002",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-07T11:11:57.138380+09:00",
-      "published_at": "2026-12-07T04:47:02+09:00",
-      "image_url": "https://j-times.jp/pb5001h/wp-content/uploads/2026/12/20261206_152853_78402.jpg",
-      "description": "妙高市広島在住の矢崎千代子さん（９１）による人形展が２３日まで、同市柳井田町２の新井信用金庫北支店ロビーで開",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 人形展で仏像・仏教美術との関係が見えない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-07T11:14:35+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "bc26d2cd416c",
-      "title": "90年代を駆け抜けた森万里子は、なぜ今問われるのか？「Oneness（一体性）」の概念で世界をつなぐ活動を総覧 - JBpress",
-      "url": "https://jbpress.ismedia.jp/articles/gallery/98356?photo=4",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-07T11:11:54.301882+09:00",
-      "published_at": "2026-12-07T06:12:03+09:00",
-      "image_url": "https://jbpress.ismcdn.jp/mwimgs/d/8/1200mw/img_d832c7fef1bbe641198940f0ce3b5c12165470.jpg",
-      "description": "森万里子の名前を聞いて、90年代が懐かしく思い出されるという人も多いのではないか。90年代はバブル崩壊を受けて漠然とした不安が蔓延しつつあるなか、新しい若者文化とサブカルチャーが大",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "現代美術家の展覧会記事で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-07T11:14:40+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "dceff59f9ac5",
-      "title": "『新テニスの王子様』るかっぷに「仁王雅治」と「丸井ブン太」がセットで登場 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/mycom/trend/mycom_3253552",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-07T11:11:50.999217+09:00",
-      "published_at": "2026-12-07T08:06:56+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mycom/m_mycom_3253552.jpg",
-      "description": "メガハウスは、『新テニスの王子様』より「るかっぷ 新テニスの王子様 仁王雅治＆丸井ブン太 セット【限定座…",
-      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: テニスアニメのキャラクターグッズで仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-07T11:14:35+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "4dfe883c5b06",
-      "title": "産業団地「ＤＰＩ広島観音新町」を開発します - 下野新聞社",
-      "url": "https://www.shimotsuke.co.jp/articles/-/1473044",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-07T11:11:48.904025+09:00",
-      "published_at": "2026-12-07T10:34:00+09:00",
-      "image_url": "https://soon.ismcdn.jp/mwimgs/e/d/1200wm/img_eda3666b8755e9d5dc8b1d89be95bfd455036.jpg",
-      "description": "■広島市西区観音新町での再開発事業 第三弾2026年12月7日大和ハウス工業株式会社代表取締役社長 大友浩嗣大阪市北区梅田3-3-5 大和ハウス工業株式会社（本社：大阪市、社長：大友浩嗣）は、2026年12月7日、広島市西区において産業団地「DPI広島観音新町」の販売を開始します。",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "産業団地の開発記事。地名の観音のみで無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-07T11:14:40+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "2e4905ccc830",
-      "title": "興福寺「維摩会」東大寺で再現、僧侶ら「問答」披露　ブッダ・シンポ - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/asahi_region/nation/asahi_region-ASVD63SMRVD6POMB00VM",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-07T11:11:46.454303+09:00",
-      "published_at": "2026-12-07T10:45:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/asahi_region/m_asahi_region-ASVD63SMRVD6POMB00VM.jpg",
-      "description": "奈良時代に盛んだった「南都六宗」に、平安時代に成立した2宗を加えた8宗派の教義を学べるとして「八宗兼…",
-      "search_query": "\"興福寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 50,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "興福寺の維摩会を東大寺で再現。仏像は主役でなく、事後報告の可能性",
-        "event": {
-          "event_name": "ブッダ・シンポ 維摩会再現",
-          "place": "東大寺（奈良市）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-07T11:14:40+09:00",
-        "score_version": 10,
-        "page_checked": true,
-        "page_date": "2026-12-07"
       }
     },
     {
@@ -30913,35 +30944,6 @@
         "buddha_designation": false,
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-10-31T21:23:57+09:00",
-        "score_version": 7
-      }
-    },
-    {
-      "id": "b6be6b58154c",
-      "title": "南禅寺｜独秀流御詠歌の動画をアップロードしました「新曲 面影を偲ぶ御和讃」",
-      "url": "https://www.nanzenji.or.jp/information/goeika_preparation",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-10-31T14:34:16+09:00",
-      "published_at": "2026-10-31T14:34:16+09:00",
-      "image_url": "",
-      "description": "臨済宗大本山 南禅寺 公式サイト",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "御詠歌の動画。仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-10-31T14:39:08+09:00",
         "score_version": 7
       }
     },
