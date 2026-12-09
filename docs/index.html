@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月9日 16:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月9日 17:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -12227,9 +12227,10 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・1008件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・1009件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://natalie.mu/music/news/701832" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">舞台「パレード」ビジュアル - ナタリー</a><span class="block text-[11px] text-gray-400">12-09・舞台「パレード」の宣伝で仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.asahi.com/and/entertainment/17112444" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">元巨人の守護神・角盈男、松井秀喜新監督に「責務は4番バッターを発掘すること」 ファンにお願いも - 朝日新聞</a><span class="block text-[11px] text-gray-400">12-09・野球選手・監督の話題で仏像・寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://asakusa.keizai.biz/gpnews/1779700/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">消費税「本会議議決」図る - 浅草経済新聞</a><span class="block text-[11px] text-gray-400">12-09・消費税法案の政治ニュースで仏教関連なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://prtimes.jp/main/html/rd/p/000002739.000033064.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【奈良監獄ミュージアム】雑誌MonoMax『2026年ヒットモノ大賞』で施設部門を受賞 - PR TIMES</a><span class="block text-[11px] text-gray-400">12-09・監獄をテーマとした施設の受賞で仏像寺院と無関係</span></li>
@@ -31383,7 +31384,7 @@ Colaxi 樹脂製 仏像 手仕上げ 座禅ポーズの 仏像 細密彫刻 自�
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-09T16:12:19.153784+09:00';
+    const PAGE_UPDATED = '2026-12-09T17:12:00.581985+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
