@@ -2590,7 +2590,7 @@
    "source_url": "https://chichibu.keizai.biz/headline/1178/",
    "source_title": "秩父札所の総開帳が閉幕 13.5万人が巡礼、つながりを次の巡礼へ - 秩父経済新聞",
    "source_score": 50,
-   "first_seen": "2026-12-10T11:14:56+09:00",
+   "first_seen": "2026-12-10T12:16:52+09:00",
    "reminded": []
   },
   {
@@ -3222,7 +3222,7 @@
    "source_url": "https://www.yomiuri.co.jp/stream/article/28399/",
    "source_title": "【動画】運慶作とされる二体の大日如来像を展示…半蔵門ミュージアム - 読売新聞",
    "source_score": 92,
-   "first_seen": "2026-12-10T11:14:56+09:00",
+   "first_seen": "2026-12-10T12:16:52+09:00",
    "reminded": [],
    "news_candidate": true
   },
@@ -3347,21 +3347,6 @@
    "reminded": []
   },
   {
-   "id": "df673dd0f2e3",
-   "event_name": "第61回「京の冬の旅」",
-   "place": "京都市内の寺社",
-   "place_key": "京都市内の寺社",
-   "start": "2027-01-08",
-   "end": "2027-03-18",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://tms-media.jp/posts/101150/",
-   "source_title": "「京の冬の旅」、非公開文化財15件を公開 - ツーリズムメディアサービス",
-   "source_score": 80,
-   "first_seen": "2026-11-22T07:14:18+09:00",
-   "reminded": [],
-   "news_candidate": true
-  },
-  {
    "id": "9b768e025f9d",
    "event_name": "博物館に初もうで",
    "place": "東京国立博物館（東京都台東区）",
@@ -3448,6 +3433,21 @@
    "source_title": "今年は『46寺社・店舗』が参加！ 奈良市内中心部で行う冬の観光キャンペーン - 47NEWS",
    "source_score": 35,
    "first_seen": "2026-12-03T21:14:42+09:00",
+   "reminded": [],
+   "news_candidate": true
+  },
+  {
+   "id": "df673dd0f2e3",
+   "event_name": "第61回「京の冬の旅」",
+   "place": "京都市内の寺社",
+   "place_key": "京都市内の寺社",
+   "start": "2027-01-08",
+   "end": "2027-03-18",
+   "category": "秘仏・御開帳・特別公開",
+   "source_url": "https://tms-media.jp/posts/101150/",
+   "source_title": "「京の冬の旅」、非公開文化財15件を公開 - ツーリズムメディアサービス",
+   "source_score": 80,
+   "first_seen": "2026-11-22T07:14:18+09:00",
    "reminded": [],
    "news_candidate": true
   },
@@ -3817,5 +3817,5 @@
    "news_candidate": true
   }
  ],
- "last_updated": "2026-12-10T11:14:56+09:00"
+ "last_updated": "2026-12-10T12:16:52+09:00"
 }
