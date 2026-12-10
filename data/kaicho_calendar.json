@@ -711,6 +711,22 @@
    ]
   },
   {
+   "id": "51d970840e99",
+   "event_name": "コレクション展「木村定三コレクション　仏教美術の名品」",
+   "place": "愛知県美術館",
+   "place_key": "愛知県美術館",
+   "start": "2026-10-30",
+   "end": "2026-12-13",
+   "category": "展覧会",
+   "source_url": "https://apmoa.museum/",
+   "source_title": "愛知県美術館 コレクション展「木村定三コレクション　仏教美術の名品」",
+   "source_score": 0,
+   "first_seen": "2026-12-10T18:49:26+09:00",
+   "reminded": [],
+   "origin": "kanbutsu",
+   "remind": false
+  },
+  {
    "id": "5f8d21f0af48",
    "event_name": "第9回 諏訪紅葉 三山一社めぐり",
    "place": "仏法紹隆寺ほか（長野県諏訪市・茅野市）",
@@ -2580,20 +2596,6 @@
    "reminded": []
   },
   {
-   "id": "d44f5b58e8fc",
-   "event_name": "秩父札所午歳総開帳",
-   "place": "秩父札所（埼玉県秩父市）",
-   "place_key": "秩父札所",
-   "start": "",
-   "end": "2026-11-30",
-   "category": "寺院の行事",
-   "source_url": "https://chichibu.keizai.biz/headline/1178/",
-   "source_title": "秩父札所の総開帳が閉幕 13.5万人が巡礼、つながりを次の巡礼へ - 秩父経済新聞",
-   "source_score": 50,
-   "first_seen": "2026-12-10T18:34:27+09:00",
-   "reminded": []
-  },
-  {
    "id": "4254e01fb740",
    "event_name": "仁和寺 体験プラン",
    "place": "仁和寺（京都府京都市）",
@@ -3212,21 +3214,6 @@
    "reminded": []
   },
   {
-   "id": "83ba2f51bcd4",
-   "event_name": "特別展「足利樺崎寺と運慶」",
-   "place": "半蔵門ミュージアム（東京都千代田区）",
-   "place_key": "半蔵門ミュージア",
-   "start": "",
-   "end": "2026-12-20",
-   "category": "展覧会",
-   "source_url": "https://www.yomiuri.co.jp/stream/article/28399/",
-   "source_title": "【動画】運慶作とされる二体の大日如来像を展示…半蔵門ミュージアム - 読売新聞",
-   "source_score": 84,
-   "first_seen": "2026-12-10T18:34:27+09:00",
-   "reminded": [],
-   "news_candidate": true
-  },
-  {
    "id": "09fbbeadfec8",
    "event_name": "特集展示 新たに修理された文化財（繡仏の修理 刺繍阿弥陀三尊来迎図）",
    "place": "奈良国立博物館（奈良県奈良市）",
@@ -3377,20 +3364,6 @@
    "remind": false,
    "exhibit_score": 62,
    "exhibit_reason": "常設の仏像入門展示。開幕は先で仏像が主役だが小規模のため中程度"
-  },
-  {
-   "id": "b2dd96767476",
-   "event_name": "宋時代へのあこがれ―中国と日本をつなぐ美の古典―",
-   "place": "東京国立博物館 東洋館（東京都台東区）",
-   "place_key": "東京国立博物館東",
-   "start": "2027-01-01",
-   "end": "2027-03-22",
-   "category": "展覧会",
-   "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2778",
-   "source_title": "東京国立博物館｜予告 宋時代へのあこがれ―中国と日本をつなぐ美の古典― 2027年1月1日（金）～2027年3月22…",
-   "source_score": 35,
-   "first_seen": "2026-12-07T17:01:23+09:00",
-   "reminded": []
   },
   {
    "id": "3b5522847f48",
@@ -3748,26 +3721,6 @@
    "news_candidate": true
   },
   {
-   "id": "ec11db7c03ec",
-   "event_name": "国宝 三井寺のすべて",
-   "place": "東京国立博物館（東京都）",
-   "place_key": "東京国立博物館",
-   "start": "2027-04-20",
-   "end": "2027-06-13",
-   "category": "展覧会",
-   "source_url": "https://www.museum.or.jp/event/127356",
-   "source_title": "特別展「国宝 三井寺のすべて」 東京国立博物館 | 東京都（2027年4月20日〜6月13日）",
-   "source_score": 50,
-   "first_seen": "2026-12-07T12:15:33+09:00",
-   "reminded": [
-    "found"
-   ],
-   "origin": "exhibition",
-   "remind": false,
-   "exhibit_score": 88,
-   "exhibit_reason": "優先寺院の園城寺の大型特別展。先の予定でも減点せず高評価"
-  },
-  {
    "id": "acfc82911400",
    "event_name": "春季特別展 「湯の街のほとけとかみ ―温泉と薬師信仰の美術―（仮称）」",
    "place": "龍谷ミュージアム（京都府京都市）",
@@ -3817,5 +3770,5 @@
    "news_candidate": true
   }
  ],
- "last_updated": "2026-12-10T18:34:27+09:00"
+ "last_updated": "2026-12-10T18:50:44+09:00"
 }
