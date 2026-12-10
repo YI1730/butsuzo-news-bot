@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月10日 20:26<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月10日 21:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -426,6 +426,40 @@
         </a>
       </div>
     </details>
+    <div class="separator flex items-center gap-3 my-2">
+      <div class="flex-1 h-px bg-brand-300"></div>
+      <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 px-3 py-0.5 rounded-full whitespace-nowrap shadow-sm border border-brand-200">📥 12月10日 21:12 取込</span>
+      <div class="flex-1 h-px bg-brand-300"></div>
+    </div>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="ddcd380c9c82" data-fetched="2026-12-10T21:12:16.025755+09:00" data-url="https://news.web.nhk/newsweb/na/nd-20261209de88881">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月9日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月10日 21:12</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">“もしや運慶仏” 2体続いた「発見」 その背景とは - NHKニュース</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 55点・重複</span>
+        <span class="text-[11px] text-gray-500">発見・研究・新指定・運慶仏発見は配信済みの展示と同件の可能性。背景解説で重複減点</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E2%80%9C%E3%82%82%E3%81%97%E3%82%84%E9%81%8B%E6%85%B6%E4%BB%8F%E2%80%9D+2%E4%BD%93%E7%B6%9A%E3%81%84%E3%81%9F%E3%80%8C%E7%99%BA%E8%A6%8B%E3%80%8D+%E3%81%9D%E3%81%AE%E8%83%8C%E6%99%AF%E3%81%A8%E3%81%AF+-+NHK%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fnews.web.nhk%2Fnewsweb%2Fna%2Fnd-20261209de88881" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'ddcd380c9c82')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://news.web.nhk/newsweb/na/nd-20261209de88881" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://news.web.nhk/newsweb/na/nd-20261209de88881"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('ddcd380c9c82')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
     <div class="separator flex items-center gap-3 my-2">
       <div class="flex-1 h-px bg-brand-300"></div>
       <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 px-3 py-0.5 rounded-full whitespace-nowrap shadow-sm border border-brand-200">📥 12月10日 20:12 取込</span>
@@ -2546,40 +2580,6 @@
            data-external-url="https://www.hokkoku.co.jp/articles/-/2314829"
            class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
         <button type="button" onclick="toggleSkip('6b88ab56ce6d')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
-      </div>
-    </div>
-    <div class="separator flex items-center gap-3 my-2">
-      <div class="flex-1 h-px bg-brand-300"></div>
-      <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 px-3 py-0.5 rounded-full whitespace-nowrap shadow-sm border border-brand-200">📥 12月9日 18:12 取込</span>
-      <div class="flex-1 h-px bg-brand-300"></div>
-    </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="3778134a0735" data-fetched="2026-12-09T18:12:02.891486+09:00" data-url="https://jp.taiwantoday.tw/AMP/151/287625">
-      <div class="flex items-center justify-between mb-2 gap-2">
-        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
-        <div class="flex items-center gap-1.5 shrink-0">
-          <span class="text-xs text-gray-500 shrink-0">📅 12月9日</span>
-          <span class="text-gray-300">·</span>
-          <span class="text-xs text-gray-400">取込 12月9日 18:12</span>
-        </div>
-      </div>
-      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">台湾全土23か所の廟宇、24体の神像が参加、日本で「神々の交流」 - Taiwan Today</p>
-      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
-        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 40点</span>
-        <span class="text-[11px] text-gray-500">その他の仏像関連・台湾の神像が日本で交流。仏像中心ではなく情報も少ない</span>
-      </div>
-
-      <div class="flex items-center gap-3">
-        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E5%8F%B0%E6%B9%BE%E5%85%A8%E5%9C%9F23%E3%81%8B%E6%89%80%E3%81%AE%E5%BB%9F%E5%AE%87%E3%80%8124%E4%BD%93%E3%81%AE%E7%A5%9E%E5%83%8F%E3%81%8C%E5%8F%82%E5%8A%A0%E3%80%81%E6%97%A5%E6%9C%AC%E3%81%A7%E3%80%8C%E7%A5%9E%E3%80%85%E3%81%AE%E4%BA%A4%E6%B5%81%E3%80%8D+-+Taiwan+Today%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fjp.taiwantoday.tw%2FAMP%2F151%2F287625" target="_blank" rel="noopener noreferrer"
-           onclick="handlePostClick(event,'3778134a0735')"
-           data-description=""
-           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          にポスト
-        </a>
-        <a href="https://jp.taiwantoday.tw/AMP/151/287625" target="_blank" rel="noopener noreferrer"
-           data-external-url="https://jp.taiwantoday.tw/AMP/151/287625"
-           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
-        <button type="button" onclick="toggleSkip('3778134a0735')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
     <div class="separator flex items-center gap-3 my-2">
@@ -12374,9 +12374,14 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・986件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・981件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://asakusa.keizai.biz/gpnews/1779734/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">森保一氏、報道写真展を訪問 サッカー - 浅草経済新聞</a><span class="block text-[11px] text-gray-400">12-10・サッカー監督の報道写真展で仏教美術と無関係</span></li>
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.nikkei.com/photo/news/article/?ng=DGXZQOFH041WG0U6A201C2000000" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">報道写真展、都内で始まる サッカー・森保氏がテープカット:写真 - 日本経済新聞</a><span class="block text-[11px] text-gray-400">12-10・報道写真展の記事で仏教美術と無関係</span></li>
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://asakusa.keizai.biz/gpnews/1779736/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">フランク・ミラーさん死去、６９歳 - 浅草経済新聞</a><span class="block text-[11px] text-gray-400">12-10・米コミック作家の訃報で仏教・仏像と無関係</span></li>
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.asahi.co.jp/webnews/pages/abc_64081.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【速報】京都市山科区で約４２２０軒が停電 - 朝日放送</a><span class="block text-[11px] text-gray-400">12-10・京都市山科区の停電情報で仏教と無関係</span></li>
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/kry/region/kry-2026121007597523" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">若藤芽空選手と木下瑛二投手！ドラフトで育成指名を受けた高川学園高校の選手2人が入団報告 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">12-10・高校野球選手の入団報告で仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.sanyonews.jp/article/2015075?kw=.pjbz" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">サンド伊達みきお、『帰れマンデー見っけ隊!!』復帰へ ロケ動画に反響「はやっ！」「おかえりなさい」 - 山陽新聞</a><span class="block text-[11px] text-gray-400">12-10・芸人の活動復帰記事で仏教・仏像と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://chichibu.keizai.biz/gpnews/1779767/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">ＪＡＭ、ベア要求１万７０００円以上 - 秩父経済新聞</a><span class="block text-[11px] text-gray-400">12-10・春闘の労働組合要求で仏教美術と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://chichibu.keizai.biz/gpnews/1779766/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">水星探査機「みお」分離 - 秩父経済新聞</a><span class="block text-[11px] text-gray-400">12-10・水星探査機の分離ニュースで仏教と無関係</span></li>
@@ -12493,11 +12498,8 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://asakusa.keizai.biz/gpnews/1779700/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">消費税「本会議議決」図る - 浅草経済新聞</a><span class="block text-[11px] text-gray-400">12-09・消費税法案の政治ニュースで仏教関連なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://prtimes.jp/main/html/rd/p/000002739.000033064.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【奈良監獄ミュージアム】雑誌MonoMax『2026年ヒットモノ大賞』で施設部門を受賞 - PR TIMES</a><span class="block text-[11px] text-gray-400">12-09・監獄をテーマとした施設の受賞で仏像寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://asakusa.keizai.biz/gpnews/1779737/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">歯科医院で発砲、２人死亡 - 浅草経済新聞</a><span class="block text-[11px] text-gray-400">12-09・歯科医院での発砲事件で仏教関連なし</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://asakusa.keizai.biz/gpnews/1779734/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">森保一氏、報道写真展を訪問 サッカー - 浅草経済新聞</a><span class="block text-[11px] text-gray-400">12-09・サッカー監督の報道写真展訪問で仏教関連なし</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.nikkei.com/photo/news/article/?ng=DGXZQOFH041WG0U6A201C2000000" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">報道写真展、都内で始まる サッカー・森保氏がテープカット:写真 - 日本経済新聞</a><span class="block text-[11px] text-gray-400">12-09・報道写真展とサッカー監督の話題で仏教関連なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.townnews.co.jp/0110/2026/12/08/865368.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">｢トゥンクトゥンク｣の特大ぬいぐるみ ７万７千円、12月9日から受注販売受付 - タウンニュース</a><span class="block text-[11px] text-gray-400">12-09・マスコットのぬいぐるみ販売で仏像・寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.townnews.co.jp/0110/2026/12/08/865330.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">「ＳＮＳ時代における子どもの人権を守るために」 来年１月に金沢公会堂で人権啓発講演会 - タウンニュース</a><span class="block text-[11px] text-gray-400">12-09・人権啓発講演会で仏教美術や寺院の話題はない</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://asakusa.keizai.biz/gpnews/1779736/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">フランク・ミラーさん死去、６９歳 - 浅草経済新聞</a><span class="block text-[11px] text-gray-400">12-09・米コミック作家の訃報で仏教関連ではない</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://asakusa.keizai.biz/gpnews/1779738/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">連合と同友会トップが会談 ２７年春闘 - 浅草経済新聞</a><span class="block text-[11px] text-gray-400">12-09・労使団体の春闘会談で仏像・寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://hakodate.keizai.biz/gpnews/1779686/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">高市首相、文科相罷免を否定 - 函館経済新聞</a><span class="block text-[11px] text-gray-400">12-09・文科相の政治資金問題で仏教・仏像と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="http://www.excite.co.jp/news/article/SportsHochi_20261208_OHT1T51321/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">ＡＫＢ４８伊藤百花、セーラー服で２１周年を報告「今のＡＫＢにいてくれて本当にありがとう！」とファン - Excite エキサイト</a><span class="block text-[11px] text-gray-400">12-09・アイドルの周年報告で仏教・寺院と無関係</span></li>
@@ -13356,13 +13358,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/kumanichi/region/kumanichi-dr2061722" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【速報】水俣市など震度1 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">11-26・地震情報で仏教関連なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://hakodate.keizai.biz/gpnews/1779325/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">栗山巧、球団特別補佐に就任 プロ野球 - 函館経済新聞</a><span class="block text-[11px] text-gray-400">11-26・プロ野球選手の球団人事で仏教関連なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.goobike.com/motocle/detail/2192676" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">FZ250 PHAZERの投稿一覧 - GooBike</a><span class="block text-[11px] text-gray-400">11-26・バイク製品の投稿一覧で無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.agara.co.jp/article/717478?top=oricon" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">市川團十郎、8キロ減量「見た目もアップデートしないと」 理由＆方法明かす - AGARA 紀伊民報</a><span class="block text-[11px] text-gray-400">11-26・歌舞伎俳優の減量に関する記事で仏教美術と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3110860" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">流域全体で治水対策 梯川が北陸初の「特定都市河川」指定へ 2022年に豪雨の浸水被害受け関係機関が合意 - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">11-26・河川の治水対策に関する記事で仏像・寺院と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.artagenda.jp/feature/news/20261125" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">現代美術と美術史が出会う、ロンドンの熱い秋、フリーズ・ロンドン / フリーズ・マスターズ2026 - アートアジェンダ</a><span class="block text-[11px] text-gray-400">11-26・現代美術アートフェアの記事で仏教美術の話題はない</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://okayama.keizai.biz/gpnews/1779363/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">文科相「説明尽くす」 - 岡山経済新聞</a><span class="block text-[11px] text-gray-400">11-26・文部科学相の問責決議に関する政治記事で無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://hakodate.keizai.biz/gpnews/1779367/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">水の精霊に感謝 - 函館経済新聞</a><span class="block text-[11px] text-gray-400">11-26・タイの灯籠祭りの記事で仏像・寺院の話題は見当たらない</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://kurukura.jp/gallery/123655-20261125-120/image10" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">小倉～久留米の新ルート！「福岡南北道路」構想とは。 九州道に代わる高規格道路はどうなった？ 国道200号、322号も進化中【いま気になる道路計画】 - KURU KURA</a><span class="block text-[11px] text-gray-400">11-26・道路計画に関する記事で仏教関連の話題はない</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://okayama.keizai.biz/gpnews/1779377/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">高市首相「日本人としてうれしい」 - 岡山経済新聞</a><span class="block text-[11px] text-gray-400">11-26・ノーベル化学賞受賞者との面会を扱う政治記事で無関係</span></li>
       </ul>
     </details>
     </div>
@@ -31508,7 +31503,7 @@ Colaxi 樹脂製 仏像 手仕上げ 座禅ポーズの 仏像 細密彫刻 自�
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-10T20:26:24.692814+09:00';
+    const PAGE_UPDATED = '2026-12-10T21:12:21.285019+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
