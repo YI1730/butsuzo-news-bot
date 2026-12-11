@@ -1,6 +1,68 @@
 {
-  "last_updated": "2026-12-12T05:11:58.355472+09:00",
+  "last_updated": "2026-12-12T05:48:25.107759+09:00",
   "items": [
+    {
+      "id": "604a609db5ea",
+      "title": "中川翔子、体重30キロ減量を告白 「去年78キロ」→「なんと47キロ」 - 朝日新聞",
+      "url": "https://www.asahi.com/and/entertainment/17123249",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-12T05:48:23.612651+09:00",
+      "published_at": "2026-12-10T21:07:46+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 芸能人の減量告白で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-12T05:50:52+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "19b500f5bfab",
+      "title": "「気張れ、ニッポン ! 」西郷隆盛木像 復元プロジェクト - クラウドファンディング READYFOR - クラウドファンディング - READYFOR",
+      "url": "https://readyfor.jp/projects/saigo-fukko/comments",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-12T05:48:09.389001+09:00",
+      "published_at": "2026-12-11T21:33:40+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
+      "ai": {
+        "score": 30,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "西郷隆盛の木像復元のクラファン。仏像・神像ではなく人物像で、宣伝が主目的。速報性なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-12T05:50:54+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "cb37875ab7c6",
       "title": "神戸のポートライナー １日速く始発から通常ダイヤで運行再開 - ABCテレビ",
@@ -12144,68 +12206,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "テロ対策訓練で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T09:15:17+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "c0fd94cf5307",
-      "title": "夢を叶えた白バイ隊員 交通課 加藤悠太さん（36） - タウンニュース",
-      "url": "https://www.townnews.co.jp/0602/2026/12/11/865983.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T01:12:05.113831+09:00",
-      "published_at": "2026-12-11T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0602/images/a001496932_01.jpg",
-      "description": "高校２年生のとき、神奈川県警の女性白バイ隊「ホワイトエンジェルス」によるバイクの安全教室を受けた。間近で見た颯爽とした姿に心を打たれ、「白バイ隊員になろう」と決意した。...",
-      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "白バイ隊員の紹介で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T09:15:17+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "483ca0102791",
-      "title": "【鎌倉警察署】当直で私服勤務導入 観光地ならではの配慮も - タウンニュース",
-      "url": "https://www.townnews.co.jp/0602/2026/12/11/865978.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T01:12:03.033638+09:00",
-      "published_at": "2026-12-11T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0602/images/a001497485_01.jpg",
-      "description": "今春から平日、休日を問わず当直勤務（午後４時15分〜翌朝午前８時30分）の私服体制を導入している鎌倉署。事件発生時の初動対応力強化と、観光地ならではの配慮を両立させる狙...",
-      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "警察の勤務体制で無関係",
         "event": {
           "event_name": "",
           "place": "",
