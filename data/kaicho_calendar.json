@@ -545,22 +545,6 @@
    "remind": false
   },
   {
-   "id": "9f5ea3f380b2",
-   "event_name": "創建800年記念特別展「泉涌寺の名宝－皇室の御寺－」",
-   "place": "東京国立博物館",
-   "place_key": "東京国立博物館",
-   "start": "2027-10-19",
-   "end": "2027-12-12",
-   "category": "展覧会",
-   "source_url": "https://sennyu-ji2027.exhibit.jp/",
-   "source_title": "東京国立博物館 創建800年記念特別展「泉涌寺の名宝－皇室の御寺－」",
-   "source_score": 0,
-   "first_seen": "2026-10-25T10:39:02+09:00",
-   "reminded": [],
-   "origin": "kanbutsu",
-   "remind": false
-  },
-  {
    "id": "a0926d0b9788",
    "event_name": "高台寺 秋の夜間特別拝観",
    "place": "高台寺（京都府京都市）",
@@ -1008,22 +992,6 @@
    "reminded": [],
    "origin": "kanbutsu",
    "remind": false
-  },
-  {
-   "id": "64648a60eb15",
-   "event_name": "比叡山延暦寺 根本中堂大改修現場見学と特別拝観",
-   "place": "比叡山延暦寺（滋賀県大津市）",
-   "place_key": "比叡山延暦寺",
-   "start": "2026-11-11",
-   "end": "2026-11-11",
-   "category": "寺院の行事",
-   "source_url": "https://news.infoseek.co.jp/article/prtimes_000000075_000127368/",
-   "source_title": "11月11日(水)開催！【比叡山延暦寺 特別体験】根本中堂大改修現場見学と文化財建築等の特別拝観｜Infoseekニュース - Infoseek",
-   "source_score": 55,
-   "first_seen": "2026-10-26T22:03:19+09:00",
-   "reminded": [
-    "start"
-   ]
   },
   {
    "id": "7f61d8a1d36e",
@@ -3861,7 +3829,25 @@
    "first_seen": "2026-11-17T16:14:18+09:00",
    "reminded": [],
    "news_candidate": true
+  },
+  {
+   "id": "9f5ea3f380b2",
+   "event_name": "創建800年記念特別展「泉涌寺の名宝－皇室の御寺－」",
+   "place": "東京国立博物館",
+   "place_key": "東京国立博物館",
+   "start": "2027-10-19",
+   "end": "2027-12-12",
+   "category": "展覧会",
+   "source_url": "https://sennyu-ji2027.exhibit.jp/",
+   "source_title": "東京国立博物館 創建800年記念特別展「泉涌寺の名宝－皇室の御寺－」",
+   "source_score": 0,
+   "first_seen": "2026-10-25T10:39:02+09:00",
+   "reminded": [],
+   "origin": "kanbutsu",
+   "remind": false,
+   "exhibit_score": 82,
+   "exhibit_reason": "泉涌寺の名宝を集めた東博の大型特別展。先の開幕でも減点せず、楊貴妃観音など仏像が期待される"
   }
  ],
- "last_updated": "2026-12-11T23:14:13+09:00"
+ "last_updated": "2026-12-12T00:14:18+09:00"
 }
