@@ -109,6 +109,19 @@ def parse_kanbutsu(title: str, today: date) -> dict | None:
     return {"venue": m["venue"], "name": m["name"].strip(), "start": start.isoformat(), "end": end.isoformat()}
 
 
+LATE_FIRST_SEEN_DAYS = 7    # 観仏三昧に初めて載った日が、読み取った開始日よりこれ以上あとなら、年を疑う
+
+
+def year_doubtful(c: dict, first_seen: str) -> bool:
+    """観仏三昧の題名には年が無い。初めて見た時点で開始から1週間以上過ぎていたら、
+    来年以降の展覧会を今年と読み違えている可能性が高いので、新しくは加えない
+    （2026-12-11 泉涌寺展：実際は2027年10/19〜12/12を2026年と読み、Xの週末投稿に「〜12/12」と出た）。"""
+    try:
+        return (date.fromisoformat(first_seen) - date.fromisoformat(c["start"])).days >= LATE_FIRST_SEEN_DAYS
+    except ValueError:
+        return False
+
+
 def place_core(place: str) -> str:
     """会場名の比較用（括弧内と空白を除く）。"""
     return re.sub(r"\s|[（(].*?[）)]", "", place or "")
@@ -325,7 +338,13 @@ def main() -> int:
     if todo and client:
         state["judged"].update(judge(client, usage, todo))
     a_added = a_merged = 0
+    seen = state.setdefault("kanbutsu_first_seen", {})
     for c in cands:
+        seen.setdefault(c["id"], today.isoformat())
+        known = find_match(cal, kc.place_key(c["venue"]), c["start"], c["end"], c["venue"])
+        if not known and year_doubtful(c, seen[c["id"]]):
+            print(f"  年が不確かなので加えない: {c['venue']} {c['name']}（{c['start']}〜{c['end']}）")
+            continue
         if state["judged"].get(c["id"]):
             r = add_event(cal, c["venue"], c["name"], c["start"], c["end"], c["url"], "kanbutsu")
             a_added += r == "added"
@@ -352,6 +371,7 @@ def main() -> int:
     # 判定済みの記録は、終わった展覧会ぶんが溜まらないよう、今回の候補にあるものだけ残す
     live = {c["id"] for c in cands}
     state["judged"] = {k: v for k, v in state["judged"].items() if k in live}
+    state["kanbutsu_first_seen"] = {k: v for k, v in seen.items() if k in live}
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     cost = usage.cost() if usage else 0.0
     print(f"::notice::展覧会カレンダー 観仏三昧 候補{len(cands)}件（追加{a_added}・補完{a_merged}）/ "
