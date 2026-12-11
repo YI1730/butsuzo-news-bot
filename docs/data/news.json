@@ -1,6 +1,99 @@
 {
-  "last_updated": "2026-12-12T04:12:32.749092+09:00",
+  "last_updated": "2026-12-12T05:11:58.355472+09:00",
   "items": [
+    {
+      "id": "cb37875ab7c6",
+      "title": "神戸のポートライナー １日速く始発から通常ダイヤで運行再開 - ABCテレビ",
+      "url": "https://www.asahi.co.jp/webnews/pages/abc_64071.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-12T05:11:56.975039+09:00",
+      "published_at": "2026-12-10T09:16:00+09:00",
+      "image_url": "https://www.asahi.co.jp/webnews/pages/img/data_file/20261210/64071/0/01a25d4e-d5d5-75d6-85f6-46b7921de488.jpg",
+      "description": "線路の分岐器が損傷した影響で一部区間の運休が続いていた神戸のポートライナーが、きょうの始発から全線で、通常のダイヤで運行を再開しました。 復旧作業が順調に進み…",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 神戸ポートライナーの運行再開で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-12T05:14:27+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "70efb810c0f3",
+      "title": "スペースデータ、若戸大橋でSAR衛星による吊橋監視の実証を開始 - Infoseek",
+      "url": "https://news.infoseek.co.jp/amp/article/zaikei_881640/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-12T05:11:56.539504+09:00",
+      "published_at": "2026-12-10T17:58:30+09:00",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/zaikei/zaikei_881640_0-enlarge.jpg",
+      "description": "スペースデータは10日、IHI、IHIインフラスクエアと共同で、福岡県北九州市にある国の重要文化財「若戸大橋」の吊",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "橋の監視実証で寺院・仏像と無関係。ノイズ",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-12T05:14:30+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "0dcbc1204a65",
+      "title": "台湾の神像24体、航空機で日本へ出発 劉内相「台日への加護」祈る - フォーカス台湾",
+      "url": "https://japan.focustaiwan.tw/culture/202612100008",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-12T05:11:55.775782+09:00",
+      "published_at": "2026-12-10T18:49:00+09:00",
+      "image_url": "https://imgcdn.cna.com.tw/Jpn/WebJpnPhotos/1024/2026/20261210/1200x900_329839593352.jpg",
+      "description": "台湾各地の廟（びょう）に祭られている神像が日本を訪問するイベントが10日、始まった。劉世芳（りゅうせいほう）内政部長（内相）は同日早朝、航空機で出発する神像らを見送りに桃園国際空港（北部・桃園市）を訪れ、「台湾と日本にご加護がありますよう」と期待を寄せた。",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 45,
+        "category": "その他の仏像関連",
+        "duplicate": true,
+        "reason": "配信済みの台湾神像来日記事と同じ出来事。重複で大幅減点",
+        "event": {
+          "event_name": "台湾の神像 日本訪問",
+          "place": "",
+          "start_date": "2026-12-10",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-12T05:14:30+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "67eb68f8e21a",
       "title": "クリスマスケーキ“主役“不在の危機 暖冬でイチゴ出荷ピークが前倒し 「不足するのは目に見えている」 ミカンも心配 - ｄメニューニュース",
@@ -12128,68 +12221,6 @@
       }
     },
     {
-      "id": "ae1a978b41dc",
-      "title": "広町緑地で清掃活動 鎌倉駿台会が参加 - タウンニュース",
-      "url": "https://www.townnews.co.jp/0602/2026/12/11/865992.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T01:12:00.990010+09:00",
-      "published_at": "2026-12-11T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0602/images/a001498503_01.jpg",
-      "description": "認定ＮＰＯ法人鎌倉広町の森市民の会が主催した「広町緑地トンボ池の保全活動」に、明治大学校友会 鎌倉地域支部（鎌倉駿台会）が参加した。 明治大学のキャラクター「めいじろう...",
-      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "緑地清掃で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T09:15:17+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "30e84ec0023f",
-      "title": "ご近所とつながる一日 12月19日に由比ガ浜公会堂フェス 飲食やワークショップ、スタンプラリーなど - タウンニュース",
-      "url": "https://www.townnews.co.jp/0602/2026/12/11/865991.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T01:11:58.994568+09:00",
-      "published_at": "2026-12-11T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0602/images/a001498652_01.jpg",
-      "description": "建設から約90年が経過し、老朽化に伴う改修が急がれている由比ガ浜公会堂（鎌倉市由比ガ浜２の７の21）で12月19日（土）、「由比ガ浜公会堂フェスティバル２０２６」が開催...",
-      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "公会堂のイベントで無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T09:15:17+09:00",
-        "score_version": 11
-      }
-    },
-    {
       "title": "デザイン・ストーリーズ 選 美しき刺繍(しゅう)の世界二字（12月18日 金曜 22:30 NHKEテレ1東京）",
       "url": "https://bangumi.org/tv_events/AmcQQIAuIAM",
       "source": "bangumi_tv",
@@ -12551,37 +12582,6 @@
         "event": {
           "event_name": "",
           "place": "豊川閣妙厳寺（愛知県豊川市）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T09:15:17+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "5f08577257e5",
-      "title": "(画像2/12) “顔面重要文化財”AKB48センター伊藤百花、ノースリきりん着ぐるみ姿公開「透明感と可愛さが爆発してる」「破壊力がすごい」と反響 - モデルプレス",
-      "url": "https://mdpr.jp/photo/detail/20760213",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T00:12:19.613084+09:00",
-      "published_at": "2026-12-09T06:00:15+09:00",
-      "image_url": "https://img-mdpr.freetls.fastly.net/article/_Mpz/wm/_Mpzt4Bbtpi7aaG7MbsIblbt5G7ToTVAuDQjpvZbMnE.jpg",
-      "description": "AKB48の伊藤百花が11月26日、自身のX（旧Twitter）を更新。きりんの着ぐるみ姿を公開した。(画像2/12)",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 1,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "顔面重要文化財は比喩で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
           "start_date": "",
           "end_date": ""
         },
