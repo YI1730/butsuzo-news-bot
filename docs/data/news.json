@@ -1,6 +1,322 @@
 {
-  "last_updated": "2026-12-11T14:12:17.872825+09:00",
+  "last_updated": "2026-12-11T15:12:22.382319+09:00",
   "items": [
+    {
+      "id": "bf2c9312ad9e",
+      "title": "東大寺｜(1/7)修正会 厳修",
+      "url": "https://www.todaiji.or.jp/news-261211/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-11T15:12:22+09:00",
+      "published_at": "2026-12-11T15:12:22+09:00",
+      "image_url": "https://www.todaiji.or.jp/wp-content/uploads/2022/05/daibutsuden00.jpg",
+      "description": "1月7日(木)13時より（約１時間40分）、大仏殿にて修正会（しゅしょうえ）を厳修します。 「修正会」は、正月",
+      "ai": {
+        "score": 74,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "東大寺大仏殿の修正会。優先寺院の行事だが開催は来月で日もち情報",
+        "event": {
+          "event_name": "東大寺 修正会",
+          "place": "東大寺大仏殿（奈良市）",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-07"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-11T15:16:20+09:00",
+        "score_version": 11,
+        "post_text": "年明け1月7日13時から、東大寺の大仏殿で修正会が営まれるそう。正月に罪を悔いて天下泰安や五穀成熟を祈る悔過の法会で、約1時間40分。祈願の申込みは1月5日まで、大仏殿内の授与所で受付中みたい。",
+        "post_attempts": 1,
+        "post_format": 7,
+        "notified": true
+      }
+    },
+    {
+      "id": "ed261b84a786",
+      "title": "【画像】スペースデータ、IHI・IHIインフラスクエアと、重要文化財「若戸大橋」でSAR衛星を活用した吊橋モニタリングの技術実証を開始 - ライブドアニュース - ライブドアニュース",
+      "url": "https://news.livedoor.com/pr_article/detail/33026977/image/58170378/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-11T15:12:19.474332+09:00",
+      "published_at": "2026-12-10T10:00:00+09:00",
+      "image_url": "https://image.news.livedoor.com/newsimage/stf/f/f/ff56a_1863_c711adad_1696ca58.png",
+      "description": "【画像】スペースデータ、IHI・IHIインフラスクエアと、重要文化財「若戸大橋」でSAR衛星を活用した吊橋モニタリングの技術実証を開始",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "橋の重文でのSAR技術実証。寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-11T15:16:20+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "a6e36326c271",
+      "title": "スペースデータ、IHI・IHIインフラスクエアと、重要文化財「若戸大橋」でSAR衛星を活用した吊橋モニタリングの技術実証を開始 - ライブドアニュース",
+      "url": "https://news.livedoor.com/pr_topics/detail/33026977/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-11T15:12:17.494190+09:00",
+      "published_at": "2026-12-10T10:00:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 2,
+        "category": "無関係",
+        "duplicate": true,
+        "reason": "若戸大橋の記事の重複。仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-11T15:16:20+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "ba0dd3922b2a",
+      "title": "国宝・彦根城で年末恒例「すす払い」 長さ２メートルの特製ほうきで１年の汚れを落とす - 朝日放送",
+      "url": "https://www.asahi.co.jp/webnews/pages/abc_64073.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-11T15:12:08.323169+09:00",
+      "published_at": "2026-12-10T12:37:34+09:00",
+      "image_url": "https://www.asahi.co.jp/webnews/pages/img/data_file/20261210/64073/0/01a25df0-451e-7119-ad85-c1f48b16c6db.jpg",
+      "description": "滋賀県彦根市の国宝・彦根城では年末恒例の「すす払い」があり、ことし１年の汚れを取り払いました。 「すす払い」は午前９時から始まり、彦根城運営管理センターの作業…",
+      "search_query": "\"法隆寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "彦根城のすす払い。城で寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-11T15:16:20+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "2b678f9def25",
+      "title": "梅沢和木 「画像クロニクル：絵画」 （Ishikawa, Ishikawa（イシカワ・イシカワ）） - Tokyo Art Beat",
+      "url": "https://www.tokyoartbeat.com/events/-/Kazuki-Umezawa-Image-Chronicle-Character-Painting/Ishikawa-Ishikawa/2026-12-11",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-11T15:12:07.334266+09:00",
+      "published_at": "2026-12-10T13:40:00+09:00",
+      "image_url": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/d50caef4/537df2ff-369b-4b0e-91d3-432664e4d77e.jpg?w=1200",
+      "description": "Ishikawa, Ishikawa（イシカワ・イシカワ）で開催。 [関連イベント] トークイベント「梅沢和木×菊谷達史 少し離れた場所から見たキャラクター絵画の動向」 日時: 2026年12月12日17:00〜18:00 登壇者: 梅沢和木、菊谷達史（現代美術家）",
+      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 現代美術のキャラクター絵画展で仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-11T15:16:13+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "326bedfb9914",
+      "title": "Uberで向かった人気観光地、1位は「清水寺」! 東京から大阪までの乗車や、年1,420回の利用者も‐ユニークな忘れ物は? - Infoseek",
+      "url": "https://news.infoseek.co.jp/article/mynavi_3254875/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-11T15:12:06.973475+09:00",
+      "published_at": "2026-12-10T14:45:56+09:00",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3254875_0-enlarge.jpg",
+      "description": "UberJapanは、2025年11月から2026年10月までのUberの利用データを分析した「Uber国内移動・",
+      "search_query": "\"清水寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: Uber利用データの話題で、清水寺は観光地名にすぎない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-11T15:16:13+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "e1c53e37b488",
+      "title": "特別展「円山応挙」が江戸東京博物館で、“黄金に煌めく”クジャクの障壁画など空間表現を辿る - ファッションプレス",
+      "url": "https://www.fashion-press.net/news/151812",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-11T15:12:06.566729+09:00",
+      "published_at": "2026-12-10T18:56:50+09:00",
+      "image_url": "https://www.fashion-press.net/img/news/151812/top.jpg?1791363740",
+      "description": "東京都江戸東京博物館で、江戸東京博物館リニューアル記念特別展「円山応挙 リアルの先へ 空間革命」が、2026年11月28日(土)から2027年1月24日(日)まで開催される。円山応挙(1733～179...",
+      "search_query": "\"三十三間堂\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 12,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "円山応挙の障壁画展。仏教美術ではなく絵画展",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-11T15:16:20+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "db4cc9a45178",
+      "title": "阿部寛さん、西日本新聞創刊150周年記念特別展の音声ガイドナビゲーターに - Dellows News",
+      "url": "https://news.dellows.jp/1627367/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-11T15:12:04.777393+09:00",
+      "published_at": "2026-12-11T09:53:32+09:00",
+      "image_url": "https://news.dellows.jp/wp-content/uploads/2026/12/1627367_1.jpg",
+      "description": "2027年4月24日（土）から6月20日（日）まで九州国立博物館で開催される西日本新聞創刊150周年記念 特別展「弘法大師空海―高野山の至宝と信仰のひろがり―」の音声ガイドナビゲーターに、俳優の阿部寛",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 50,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "空海展の音声ガイド告知。展覧会関連で40点上限ほど、開催は先",
+        "event": {
+          "event_name": "特別展「弘法大師空海―高野山の至宝と信仰のひろがり―」",
+          "place": "九州国立博物館（福岡県太宰府市）",
+          "start_date": "2027-04-24",
+          "end_date": "2027-06-20"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-11T15:16:20+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-11"
+      }
+    },
+    {
+      "id": "4093d92d7587",
+      "title": "江戸時代のゆるキャラ？　「現代大津絵展」　大津市歴史博物館 - Infoseek",
+      "url": "https://news.infoseek.co.jp/amp/article/mainichi_20261211k0000m310037000c/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-11T15:12:02.506889+09:00",
+      "published_at": "2026-12-11T13:12:57+09:00",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/mainichi/mainichi_20261211k0000m310037000c_0-enlarge.jpg",
+      "description": "ユーモラスな鬼や仏、男女の姿などを素朴なタッチで描いた「現代大津絵展」が大津市御陵町の市歴史博物館で開かれている。",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 30,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "大津絵の展覧会。仏は題材の一部で仏像ではない",
+        "event": {
+          "event_name": "現代大津絵展",
+          "place": "大津市歴史博物館（滋賀県大津市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-11T15:16:20+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "7accc904907f",
+      "title": "『温泉タオル集め旅』相武紗季の湯船で“万歳”動画公開｜Infoseekニュース - Infoseek",
+      "url": "https://news.infoseek.co.jp/article/oricon_2498983/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-11T15:12:01.076588+09:00",
+      "published_at": "2026-12-11T14:10:00+09:00",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/oricon/oricon_2498983_0-enlarge.jpg",
+      "description": "テレビ東京で放送されている『温泉タオル集め旅』の公式Xが11日までに更新され、ゲスト・相武紗季の湯けむり動画を公開",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 1,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "温泉番組の話題で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-11T15:16:20+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "19ab3689600a",
       "title": "モダンで色彩豊かな明治時代の図案集「京華図案」が美しすぎる！全55デザインを一挙公開:2ページ目 - Japaaan",
@@ -11980,193 +12296,6 @@
       }
     },
     {
-      "id": "8424f3d9c66d",
-      "title": "千利休が豊臣秀吉に切腹させられた理由 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/radichubu/trend/radichubu-66098?page=2",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-10T16:12:03.979647+09:00",
-      "published_at": "2026-12-10T05:58:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/radichubu/m_radichubu-66098.jpeg",
-      "description": "ＣＢＣラジオ『伝令！武将が現世でラジオを始めたようです！』は、400年の時を経て現代に…",
-      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "千利休の歴史話題で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T11:15:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "955a0ce53e69",
-      "title": "芝山カウントダウン花火2027、1,029発を打ち上げへ - Dellows News",
-      "url": "https://news.dellows.jp/1615946/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-10T16:12:02.021204+09:00",
-      "published_at": "2026-12-10T13:00:01+09:00",
-      "image_url": "https://news.dellows.jp/wp-content/uploads/2026/12/1615946_1.jpg",
-      "description": "芝山カウントダウン花火実行委員会は、2027年1月1日（金）に「芝山カウントダウン花火2027」を開催する。会場は芝山仁王尊・仁王門下で、午前０時から約20分間、1,029発を打ち上げる。 1,029",
-      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
-      "ai": {
-        "score": 15,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "花火イベントで仏像に触れず",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T11:15:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "289aa71bb8e8",
-      "title": "みやびラーショ光秀 (@MitsuhideMiyabi) on X - Howl.Link",
-      "url": "https://t.co/avp0Lsoixn",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-10T16:11:59.765408+09:00",
-      "published_at": "2026-12-10T13:25:16+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "内容不明のSNS投稿",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T11:15:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "76fcf196ca08",
-      "title": "歩き出すブッダ〜愛知・大仏師の挑戦〜 - NHK ONE",
-      "url": "https://www.web.nhk/tv/pl/series-tep-M6EG8P741H/ep/X84SQR2CHF",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-10T16:11:58.373106+09:00",
-      "published_at": "2026-12-10T13:27:17+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(寺宝 OR 仏師)",
-      "ai": {
-        "page_checked": true,
-        "score": 55,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "大仏師の番組紹介、詳細不明で放送日も不明",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T11:15:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "aff8b948ca1d",
-      "title": "前川秀樹 「黒甜郷裡に犬と旅する」 （Kaikai Kiki Gallery） - Tokyo Art Beat",
-      "url": "https://www.tokyoartbeat.com/events/-/Hideki-Maekawa-Traveling-with-Dogs-through-Kokutenkyori-the-Realm-of-Dreams/90-D56-F39/2026-12-12",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-10T16:11:56.747487+09:00",
-      "published_at": "2026-12-10T13:40:00+09:00",
-      "image_url": "https://tab-prod-public.s3.ap-northeast-1.amazonaws.com/asset_files/uploaded/2026-12/3cfa2b06/771a5f19-bbf2-463c-b359-5239598353ce.png?w=1200",
-      "description": "Kaikai Kiki Galleryで開催。カイカイキキギャラリーでは、2026年12月12日(土)から12月26日(土)まで、前川秀樹の絵画を中心とした新作個展「黒甜郷裡に犬と旅する」を開催いたします。前川は、里山で伐採され、廃棄される雑木か",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "現代絵画の個展で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T11:15:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "c81b1dce6323",
-      "title": "「唐物」。日本の茶の湯を育んだ大陸の美意識。#「唐物誕生―茶の湯デザインの源流をさぐる―」展 - Risvel",
-      "url": "https://www.risvel.com/column/1544",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-10T16:11:55.103634+09:00",
-      "published_at": "2026-12-10T15:13:57+09:00",
-      "image_url": "http://www.risvel.com/pict/column/colmn1_015442026124015354.jpg",
-      "description": "",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 20,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "茶の湯の唐物展で仏像中心でない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T11:15:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
       "title": "龍谷ミュージアム 企画展「トルファン文書の世界－出口常順コレクションと大谷探検隊－」（9月18日~11月21日）",
       "url": "https://museum.ryukoku.ac.jp/",
       "source": "kanbutsu",
@@ -12435,99 +12564,6 @@
       "id": "acf33648dca7",
       "fetched_at": "2026-12-10T15:30:25.978654+09:00",
       "image_url": "https://www.shikokumura.or.jp/wp-content/themes/shikokumura/assets/images/common/ogimage.jpg"
-    },
-    {
-      "id": "d7216bea9e11",
-      "title": "総開帳を締めくくる法要で読経する柴原さん - 秩父経済新聞",
-      "url": "https://chichibu.keizai.biz/photoflash/6772/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-10T15:12:39.137587+09:00",
-      "published_at": "2026-12-07T20:27:25+09:00",
-      "image_url": "https://images.keizai.biz/chichibu_keizai/photonews/1796642480_b.jpg",
-      "description": "12年に1度の「秩父札所午歳（うまどし）総開帳」が11月30日に最終日を迎え、秩父札所11番「常楽寺」（秩父市熊木町）で、観音像を納めた厨子（ずし）の扉を閉じる法要が営まれた。",
-      "search_query": "観音堂 開帳",
-      "ai": {
-        "score": 20,
-        "category": "秘仏・御開帳・特別公開",
-        "duplicate": false,
-        "reason": "総開帳は11/30に終了済みの事後報告",
-        "event": {
-          "event_name": "秩父札所午歳総開帳",
-          "place": "常楽寺（埼玉県秩父市）",
-          "start_date": "",
-          "end_date": "2026-11-30"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T11:15:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "3607187723cc",
-      "title": "総開帳最終日の札所11番「常楽寺」観音堂 - 秩父経済新聞",
-      "url": "https://chichibu.keizai.biz/photoflash/6776/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-10T15:12:38.379057+09:00",
-      "published_at": "2026-12-07T20:27:25+09:00",
-      "image_url": "https://images.keizai.biz/chichibu_keizai/photonews/1796642599_b.jpg",
-      "description": "12年に1度の「秩父札所午歳（うまどし）総開帳」が11月30日に最終日を迎え、秩父札所11番「常楽寺」（秩父市熊木町）で、観音像を納めた厨子（ずし）の扉を閉じる法要が営まれた。",
-      "search_query": "観音堂 開帳",
-      "ai": {
-        "score": 8,
-        "category": "秘仏・御開帳・特別公開",
-        "duplicate": true,
-        "reason": "終了済みで同じ出来事の重複",
-        "event": {
-          "event_name": "秩父札所午歳総開帳",
-          "place": "常楽寺（埼玉県秩父市）",
-          "start_date": "",
-          "end_date": "2026-11-30"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T11:15:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "94c3f2b1a4d4",
-      "title": "観音様の手に御手綱がつながっている - 秩父経済新聞",
-      "url": "https://chichibu.keizai.biz/photoflash/6774/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-10T15:12:37.646375+09:00",
-      "published_at": "2026-12-07T20:42:26+09:00",
-      "image_url": "https://images.keizai.biz/chichibu_keizai/photonews/1796642536_b.jpg",
-      "description": "12年に1度の「秩父札所午歳（うまどし）総開帳」が11月30日に最終日を迎え、秩父札所11番「常楽寺」（秩父市熊木町）で、観音像を納めた厨子（ずし）の扉を閉じる法要が営まれた。",
-      "search_query": "観音 御開帳 町",
-      "ai": {
-        "score": 8,
-        "category": "秘仏・御開帳・特別公開",
-        "duplicate": true,
-        "reason": "終了済みで同じ出来事の重複",
-        "event": {
-          "event_name": "秩父札所午歳総開帳",
-          "place": "常楽寺（埼玉県秩父市）",
-          "start_date": "",
-          "end_date": "2026-11-30"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T11:15:11+09:00",
-        "score_version": 11
-      }
     },
     {
       "id": "2b348d29f6a5",
@@ -30594,35 +30630,6 @@
         "buddha_designation": false,
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-11-06T17:14:19+09:00",
-        "score_version": 7
-      }
-    },
-    {
-      "id": "ae9ff032c97a",
-      "title": "奈良国立博物館｜2026年11月6日 調達等情報 NEW 一般競争入札「奈良国立博物館監視カメラ及び外構照明LED 化改修工事」",
-      "url": "https://www.narahaku.go.jp/news/20261106_16215/",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-06T14:11:39+09:00",
-      "published_at": "2026-11-06T14:11:39+09:00",
-      "image_url": "",
-      "description": "入札公告ダウンロード",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "入札公告で仏像と無関係。公式新着だが対象外",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-06T14:14:11+09:00",
         "score_version": 7
       }
     },
