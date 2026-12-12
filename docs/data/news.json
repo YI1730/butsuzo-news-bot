@@ -1,6 +1,37 @@
 {
-  "last_updated": "2026-12-13T04:11:56.412777+09:00",
+  "last_updated": "2026-12-13T05:12:01.661002+09:00",
   "items": [
+    {
+      "id": "7e38ca969d69",
+      "title": "尾道の西国寺で国重文を特別公開 金堂や釈迦如来立像を間近に見学 - 47NEWS",
+      "url": "https://www.47news.jp/15369987.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-13T05:11:53.733494+09:00",
+      "published_at": "2026-12-12T17:53:01+09:00",
+      "image_url": "https://img.cf.47news.jp/public/photo/71358d6a6d77b813761e43538eee0bfb/photo.jpg",
+      "description": "広島県尾道市西久保町の西国寺で12日、国重要文化財の金堂や木造釈迦如来立像（もくぞうしゃかにょらいりゅうぞう）などを巡る特別公開があった。市民たち約60人が参加。普段は見ることのできない文化財を間近 ...",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 45,
+        "category": "秘仏・御開帳・特別公開",
+        "duplicate": false,
+        "reason": "12日に実施済みの特別公開の事後報告のため60点以下。仏像は含むが終了済み",
+        "event": {
+          "event_name": "西国寺 国重文特別公開",
+          "place": "西国寺（広島県尾道市）",
+          "start_date": "2026-12-12",
+          "end_date": "2026-12-12"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-13T05:14:29+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "5658f026fd92",
       "title": "MIHO MUSEUM｜令和8年熊本地震災害義援金へのご協力に対するご報告とお礼",
@@ -12704,37 +12735,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-11T13:15:07+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "a4deccd92ffa",
-      "title": "【海外マダム】水色のベレー帽×ゴールドのロングコート！ミントグリーンのバッグとかごバッグで楽しむ、ヴィンテージな11月の朝コーデ 「スタイリッシュな自信の世界」とつづる、水色とゴールドのやさしい秋のコーデ | 概要 | LIMO | くらしとお金の経済メディア - LIMO | くらしとお金の経済メディア",
-      "url": "https://limo.media/articles/-/150124",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T13:11:54.535557+09:00",
-      "published_at": "2026-12-11T13:07:00+09:00",
-      "image_url": "https://img.limo.media/mw/133116030aff9d7b63f718a154cfe5c0206314.jpg?v=3&variant=ogp",
-      "description": "海外の@gracemom52さんが披露する、水色のベレー帽とゴールドのロングコートで作る秋のコーデを紹介！クリーム色のニットとワイドパンツに、ミントグリーンのバッグとかごバッグを合わせた、やさしい色づかいの着こなし術を解説します。毎日の装いに取り入れやすいヒントもまとめています。さらに知っておきたい年金受給額の割合についても解説。シニア世代の素敵な装いや老後資金に関心がある方必読の記事です。",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: ファッションと年金の記事で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-11T13:15:01+09:00",
         "score_version": 11
       }
     },
