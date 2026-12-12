@@ -1,6 +1,68 @@
 {
-  "last_updated": "2026-12-13T07:36:32.603909+09:00",
+  "last_updated": "2026-12-13T08:12:01.663471+09:00",
   "items": [
+    {
+      "id": "b81a0c322266",
+      "title": "おはようございます。 - 選挙ドットコム",
+      "url": "https://go2senkyo.com/seijika/157235/posts/1606991",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-13T08:11:59.578153+09:00",
+      "published_at": "2026-12-11T08:40:44+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 選挙情報サイトの挨拶文で仏教・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-13T08:14:44+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "e2f0911bf011",
+      "title": "円山応挙 奇跡の寺 165面の襖絵 - クラウドファンディング - READYFOR",
+      "url": "https://readyfor.jp/projects/ohkyo/announcements/457292",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-13T08:11:53.242331+09:00",
+      "published_at": "2026-12-12T07:55:47+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "特別公開 (寺 OR 仏)",
+      "ai": {
+        "score": 35,
+        "category": "修理・保存",
+        "duplicate": false,
+        "reason": "応挙の襖絵のクラファンで仏像の話ではない。絵画中心で上限内。24時間経過は別途",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-13T08:14:46+09:00",
+        "score_version": 11
+      }
+    },
     {
       "title": "神奈川県立金沢文庫（1月22日~3月22日）",
       "url": "https://www.pen-kanagawa.ed.jp/kanazawabunko/",
@@ -12684,68 +12746,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "一次判定（Haiku）で対象外: 自費出版相談会の広告で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-11T13:15:01+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "9eea56545109",
-      "title": "津波想定し実戦的訓練本格化 多言語ツールも導入 - タウンニュース",
-      "url": "https://www.townnews.co.jp/0602/2026/12/11/865976.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T13:12:17.529863+09:00",
-      "published_at": "2026-12-11T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0602/images/a001497950_01.jpg",
-      "description": "鎌倉警察署は、今年に入り津波避難訓練を本格化させている。同署は、海抜９メートル、海から約７００メートルの距離に位置し、大津波の際には庁舎の水没も懸念されることから、初動...",
-      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 津波避難訓練の警察記事で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-11T13:15:01+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "0333d22cf453",
-      "title": "笑い声響く、職場見学 園児がパトカー体験など - タウンニュース",
-      "url": "https://www.townnews.co.jp/0602/2026/12/11/865973.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T13:12:15.762059+09:00",
-      "published_at": "2026-12-11T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0602/images/a001497172_01.jpg",
-      "description": "大船警察署は10月から11月にかけて、市内の幼稚園や小学校の職場見学を積極的に受け入れている。年間で約10校が訪れており、地域と警察をつなぐ恒例の取り組みとなっている。...",
-      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 警察署の職場見学記事で無関係",
         "event": {
           "event_name": "",
           "place": "",
