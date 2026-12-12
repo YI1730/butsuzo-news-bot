@@ -1,6 +1,101 @@
 {
-  "last_updated": "2026-12-13T05:12:01.661002+09:00",
+  "last_updated": "2026-12-13T06:12:13.766055+09:00",
   "items": [
+    {
+      "id": "a4deccd92ffa",
+      "title": "【海外マダム】水色のベレー帽×ゴールドのロングコート！ミントグリーンのバッグとかごバッグで楽しむ、ヴィンテージな11月の朝コーデ 「スタイリッシュな自信の世界」とつづる、水色とゴールドのやさしい秋のコーデ | 概要 | LIMO | くらしとお金の経済メディア - LIMO | くらしとお金の経済メディア",
+      "url": "https://limo.media/articles/-/150124",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-13T06:12:10.179749+09:00",
+      "published_at": "2026-12-11T13:07:00+09:00",
+      "image_url": "https://img.limo.media/mw/133116030aff9d7b63f718a154cfe5c0206314.jpg?v=3&variant=ogp",
+      "description": "海外の@gracemom52さんが披露する、水色のベレー帽とゴールドのロングコートで作る秋のコーデを紹介！クリーム色のニットとワイドパンツに、ミントグリーンのバッグとかごバッグを合わせた、やさしい色づかいの着こなし術を解説します。毎日の装いに取り入れやすいヒントもまとめています。さらに知っておきたい年金受給額の割合についても解説。シニア世代の素敵な装いや老後資金に関心がある方必読の記事です。",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ファッション記事で仏像・寺院・仏教美術との関係なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-13T06:15:57+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "5e1761089dc1",
+      "title": "職人の技を結集 「古谿荘」（国重文） 後世に 富士で講演会 保存修理の実情紹介 - 静岡新聞DIGITAL",
+      "url": "https://news.at-s.com/article/2119093",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-13T06:11:56.983307+09:00",
+      "published_at": "2026-12-13T06:00:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "古谿荘は寺院と無関係な近代建築の保存修理講演会。仏像要素なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-13T06:16:01+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "c9dfce68fa76",
+      "title": "企画展「重源と栄西―東大寺復興に挑んだ岡山ゆかりの人―」 - OHK岡山放送",
+      "url": "https://www.ohk.co.jp/event/44888/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-13T06:11:55.712195+09:00",
+      "published_at": "2026-12-13T06:03:54+09:00",
+      "image_url": "https://ohkweb-2026.g.kuroco-img.app/files/topics/44888_ext_1_0.jpg",
+      "description": "岡山から東大寺再建へ",
+      "search_query": "\"東大寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 62,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "重源・栄西の企画展。東大寺復興ゆかりで仏教美術だが仏像主役か不明、会期も不明",
+        "event": {
+          "event_name": "企画展「重源と栄西―東大寺復興に挑んだ岡山ゆかりの人―」",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-13T06:16:01+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-12"
+      }
+    },
     {
       "id": "7e38ca969d69",
       "title": "尾道の西国寺で国重文を特別公開 金堂や釈迦如来立像を間近に見学 - 47NEWS",
@@ -12642,99 +12737,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-12-11T13:15:01+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "5e2164a5f30e",
-      "title": "山口県は「半導体マテリアル」分野でエコシステムを形成する！！ - 産業タイムズ社",
-      "url": "https://www.sangyo-times.jp/article.aspx?ID=15281",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T13:12:08.145419+09:00",
-      "published_at": "2026-12-11T10:45:20+09:00",
-      "image_url": "https://www.sangyo-times.jp/images/article/sns_15281.jpg",
-      "description": "山口県は半導体デバイスという点では、ほとんど存在感がないのである。しかして半導体材料となるマテリアル分野では、ケミカル産業の大手が多くあり、国内外の注目を集めつつある。",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 半導体材料の産業記事で仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-11T13:15:01+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "9d7db4f6f321",
-      "title": "60代夫婦が国宝・瑠璃光寺五重塔のある公園で、石畳の上で手を叩くと……「美しいお寺」「桜の時期もよかったですよ」（LIMO） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/799203b8425eb646455a396d498693ddc4f3325d",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T13:12:06.164480+09:00",
-      "published_at": "2026-12-11T11:56:00+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-00015075-toushin-000-1-view.jpg?exp=10800",
-      "description": "60代夫婦の車中泊旅の様子を発信する@douminfufuさんが投稿した「山口県の瑠璃光寺五重塔」の写真がInstagramで注目を集めています。◆【写真】夫婦で国宝めぐりをしたい！「60代夫婦が訪",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 30,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "五重塔の旅行話で仏像なし。建物のみで低め",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T13:15:07+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "d8bcc2d2f3ad",
-      "title": "『アベンジャーズ／ドゥームズデイ』公開1週間半ほど前にようやく完成⁉ ルッソ兄弟「もうおかしくなりそう」 - 朝日新聞",
-      "url": "https://www.asahi.com/and/entertainment/17124707",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-11T13:12:03.969926+09:00",
-      "published_at": "2026-12-11T12:00:03+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "映画の話題で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-11T13:15:07+09:00",
         "score_version": 11
       }
     },
