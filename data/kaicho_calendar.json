@@ -3171,7 +3171,23 @@
    "source_title": "世界遺産の輪王寺本堂「三仏堂」ですす払い 栃木 日光 - NHKニュース",
    "source_score": 55,
    "first_seen": "2026-12-14T17:15:34+09:00",
-   "reminded": []
+   "reminded": [],
+   "news_candidate": true
+  },
+  {
+   "id": "5c41eb382a4c",
+   "event_name": "日光山輪王寺 すす払い供養",
+   "place": "日光山輪王寺（栃木県日光市）",
+   "place_key": "日光山輪王寺",
+   "start": "2026-12-14",
+   "end": "2026-12-14",
+   "category": "寺院の行事",
+   "source_url": "https://www.shimotsuke.co.jp/articles/-/1477453",
+   "source_title": "日光山輪王寺ですす払い 平和な世の中へ願い込め、境内を大掃除 - 下野新聞社",
+   "source_score": 72,
+   "first_seen": "2026-12-14T19:15:24+09:00",
+   "reminded": [],
+   "news_candidate": true
   },
   {
    "id": "db155a2f7aa1",
@@ -3248,9 +3264,13 @@
    "source_title": "和歌山県立博物館 企画展「海南の古刹 願成寺」",
    "source_score": 0,
    "first_seen": "2026-12-14T18:34:22+09:00",
-   "reminded": [],
+   "reminded": [
+    "found"
+   ],
    "origin": "kanbutsu",
-   "remind": false
+   "remind": false,
+   "exhibit_score": 78,
+   "exhibit_reason": "開幕5日前の地域の古刹展。願成寺の仏像が見込まれる。展覧会情報は経過時間で減点なし"
   },
   {
    "id": "9212fe39a7fc",
@@ -3459,6 +3479,20 @@
    "remind": false,
    "exhibit_score": 62,
    "exhibit_reason": "常設の仏像入門展示。開幕は先で仏像が主役だが小規模のため中程度"
+  },
+  {
+   "id": "b2dd96767476",
+   "event_name": "宋時代へのあこがれ―中国と日本をつなぐ美の古典―",
+   "place": "東京国立博物館 東洋館（東京都台東区）",
+   "place_key": "東京国立博物館東",
+   "start": "2027-01-01",
+   "end": "2027-03-22",
+   "category": "展覧会",
+   "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2778",
+   "source_title": "東京国立博物館｜予告 宋時代へのあこがれ―中国と日本をつなぐ美の古典― 2027年1月1日（金）～2027年3月22…",
+   "source_score": 35,
+   "first_seen": "2026-12-14T19:15:24+09:00",
+   "reminded": []
   },
   {
    "id": "3b5522847f48",
@@ -3859,6 +3893,26 @@
    "news_candidate": true
   },
   {
+   "id": "ec11db7c03ec",
+   "event_name": "国宝 三井寺のすべて",
+   "place": "東京国立博物館（東京都）",
+   "place_key": "東京国立博物館",
+   "start": "2027-04-20",
+   "end": "2027-06-13",
+   "category": "展覧会",
+   "source_url": "https://www.museum.or.jp/event/127356",
+   "source_title": "特別展「国宝 三井寺のすべて」 東京国立博物館 | 東京都（2027年4月20日〜6月13日）",
+   "source_score": 50,
+   "first_seen": "2026-12-14T19:15:24+09:00",
+   "reminded": [
+    "found"
+   ],
+   "origin": "exhibition",
+   "remind": false,
+   "exhibit_score": 88,
+   "exhibit_reason": "国立博物館の大型特別展。園城寺（三井寺）は優先寺院で仏像も多い。先の予定でも抑えない"
+  },
+  {
    "id": "92d744c1e316",
    "event_name": "特別展「弘法大師空海―高野山の至宝と信仰のひろがり―」",
    "place": "九州国立博物館（福岡県太宰府市）",
@@ -3942,5 +3996,5 @@
    "exhibit_reason": "泉涌寺の名宝を集めた東博の大型特別展。先の開幕でも減点せず、楊貴妃観音など仏像が期待される"
   }
  ],
- "last_updated": "2026-12-14T18:35:36+09:00"
+ "last_updated": "2026-12-14T19:15:24+09:00"
 }
