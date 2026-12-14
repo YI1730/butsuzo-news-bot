@@ -1,6 +1,224 @@
 {
-  "last_updated": "2026-12-14T13:12:17.225088+09:00",
+  "last_updated": "2026-12-14T14:11:58.706108+09:00",
   "items": [
+    {
+      "id": "690d134f39fd",
+      "title": "文化庁 報道発表｜文化審議会文化財分科会（第288回）を開催します",
+      "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94478001.html",
+      "source": "official_site",
+      "site_kind": "gov",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-14T14:11:58+09:00",
+      "published_at": "2026-12-14T14:11:58+09:00",
+      "image_url": "https://www.bunka.go.jp/img/bunka_ogp.png",
+      "description": "文化審議会文化財分科会（第288回）を開催します",
+      "ai": {
+        "score": 55,
+        "category": "発見・研究・新指定",
+        "duplicate": false,
+        "reason": "文化審議会開催の予告。指定内容は未発表で、答申が出れば速報になる",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-14T14:14:21+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "24864c71a7f5",
+      "title": "BE-MAN (@baskeman017) on X - Howl.Link",
+      "url": "https://t.co/1NrIUhWTus",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-14T14:11:56.565718+09:00",
+      "published_at": "2026-12-13T16:02:16+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 5,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "内容不明のSNS投稿で、仏像との関係が確認できない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-14T14:14:21+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "0ba1a7f5b2de",
+      "title": "半世紀ぶりの大大大狩野派展！特別展２本分！狩野派の国宝・重文「祭」ワッショイ！ ｜ POSTS【ユーザー投稿】 - アートアジェンダ",
+      "url": "https://www.artagenda.jp/IrsKobe3631/artblogs/1004",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-14T14:11:54.092827+09:00",
+      "published_at": "2026-12-14T12:05:23+09:00",
+      "image_url": "https://www.artagenda.jp//img/artblog/1004/main_4506b1f48ec3f5c4.jpg",
+      "description": "半世紀ぶりの大大大狩野派展！特別展２本分！狩野派の国宝・重文「祭」ワッショイ！",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 25,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "狩野派の絵画展で仏像が主役ではない。ユーザー投稿で仏教美術とも言いにくい",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-14T14:14:21+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "575132041920",
+      "title": "夫が警察に連行された!? 詐欺グループの一味と誤解されて警察へ連れていかれた夫を信じる妻…家庭崩壊の危機 - ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20122837?news_ref=50_50",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-14T14:11:50.990990+09:00",
+      "published_at": "2026-12-14T12:06:26+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "\"薬師寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 詐欺誤解の家庭問題で仏教・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-14T14:14:16+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "e26cf614194a",
+      "title": "2026 12月 - 公明党",
+      "url": "https://www.komei.or.jp/km/tonobe/2026/12/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-14T14:11:49.633060+09:00",
+      "published_at": "2026-12-14T12:41:13+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 公明党の月別ページで仏像・寺院の話題なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-14T14:14:16+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "216e334371e5",
+      "title": "世界遺産の輪王寺本堂「三仏堂」ですす払い 栃木 日光 - NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261214de91203",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-14T14:11:47.713798+09:00",
+      "published_at": "2026-12-14T12:49:33+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "\"輪王寺\" 日光 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 50,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "輪王寺三仏堂のすす払い。優先寺院で三仏像が関わるが、行事で仏像の公開ではない",
+        "event": {
+          "event_name": "輪王寺 三仏堂すす払い",
+          "place": "輪王寺（栃木県日光市）",
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-14"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-14T14:14:21+09:00",
+        "score_version": 11,
+        "page_checked": true
+      }
+    },
+    {
+      "id": "a54c1c7209ae",
+      "title": "今年の漢字は「嵐」 32回目の開催、最も応募が多かった字を清水寺で発表（スポニチアネックス） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/8e99620189b0c6bd481d888f54b45e32b6015d6d",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-14T14:11:45.627837+09:00",
+      "published_at": "2026-12-14T14:05:41+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000190-spnannex-000-2-view.jpg?exp=10800",
+      "description": "2026年の世相を1字で表す「今年の漢字」が「嵐」に決まった。14日、「清水の舞台」で知られる京都市東山区の清水寺で和紙に特大の筆で揮毫（きごう）が行われた。 今年の漢字は32回目。日本漢字能力検定",
+      "search_query": "\"清水寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "今年の漢字の発表。清水寺が会場だが仏像には触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-14T14:14:21+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "da30d1e9a1e6",
       "title": "成田山新勝寺で年末のすす払い 僧侶ら４０人、１年の汚れ落とす｜全国のニュース - 北國新聞",
@@ -13545,37 +13763,6 @@
       }
     },
     {
-      "id": "b96120659d60",
-      "title": "【きょうから】重要文化財で「光の絶景」、名物ショーがコブクロ熱唱で開幕！今年はUSJコラボも（Lmaga.jp） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/6ac869d892940b9e39b404da15ccae9511180fe7",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-12T02:11:51.203757+09:00",
-      "published_at": "2026-12-11T21:05:00+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01129136-lmaga-000-5-view.jpg?exp=10800",
-      "description": "大阪の冬の風物詩「大阪市中央公会堂」のプロジェクションマッピングが12月11日に開幕した。点灯式にはメジャーデビュー25周年のコブクロが登場し、多くの観客とともに華やかにスタートを切った。【写真】「",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "公会堂のプロジェクションマッピングで寺院・仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-12T02:14:32+09:00",
-        "score_version": 11
-      }
-    },
-    {
       "id": "4e9ea22828a5",
       "title": "円覚寺｜12/11 本日の円覚寺の様子です。 #円覚寺#北鎌倉#鎌倉#紅葉#もみじ",
       "url": "https://www.instagram.com/p/DgzGp-zD4es/",
@@ -13592,161 +13779,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "円覚寺の紅葉の様子のみで仏像に触れず。上限内で低評価",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-12T01:15:16+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "e4afb3d07947",
-      "title": "あなたの疲れた脳 “整えて”みませんか?「首都圏情報 ネタドリ!」 - NHK",
-      "url": "https://www.nhk.or.jp/shutoken/info/articles/310/082/51/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-12T01:12:36.582539+09:00",
-      "published_at": "2026-12-10T17:03:28+09:00",
-      "image_url": "https://www.nhk.or.jp/shutoken/info/articles/310/082/51/img/og.jpg",
-      "description": "【NHK】最近“脳”が疲れたと感じることありませんか?脳の状態を分析し、健康に役立てようという動きが広がっています。鎌倉・建長寺では音楽を聴き座禅を組む“脳波座禅”でリラックス体験ができるイベントを実施。また、表情から“脳年齢”を推測し、萎縮しかけた脳を改善させる研究も進んでいます。気持ちを紙に書き出す“ジャーナリング”を通し活力につなげる動きまで。脳を“整える”最新ノウハウも紹介します!新年をスッキリ迎えてみませんか?",
-      "search_query": "\"建長寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 15,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "脳波座禅の健康特集で仏像と無関係。配信から32時間",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-12T01:15:16+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "974f11eaa4b7",
-      "title": "TVアニメ「らんま1/2」第3期 第35話「愛のさば折り」のあらすじ、先行場面カット、スタッフ、予告映像を公開！ - 朝日新聞",
-      "url": "https://www.asahi.com/and/pressrelease/17122770",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-12T01:12:36.329994+09:00",
-      "published_at": "2026-12-10T18:00:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "\"三千院\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "アニメの記事で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-12T01:15:16+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "fd77420cfdac",
-      "title": "『らんま1/2』第35話あらすじ＆場面カット - アニメイトタイムズ",
-      "url": "https://www.animatetimes.com/news/details.php?id=1796880326",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-12T01:12:28.284689+09:00",
-      "published_at": "2026-12-10T18:00:00+09:00",
-      "image_url": "https://img2.animatetimes.com/2026/12/cc303453f2205ef814a13675f48cd50a6b1a39a0cd6110_96741579_850372288ad4641cbb5be0642f6f48522d51d9cc.jpg",
-      "description": "【アニメイトタイムズ】2026年10月3日より、日本テレビにて毎週土曜日24:55〜放送中のTVアニメ『らんま1/2』第3期。第35話（第3期 第11話）「愛のさば折り」より、先行場面カット＆あらすじが公開されました。 関連記事 ...",
-      "search_query": "\"三千院\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 1,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "アニメのあらすじ紹介で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-12T02:14:32+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "e2f5ca5121fd",
-      "title": "世界遺産・仁和寺で書道を披露 香寳さん「新しい表現生み出したい」 動画 - 朝日新聞",
-      "url": "https://www.asahi.com/video/articles/ASVD92PT0VD9PTIL009M.html?iref=video_ranking_rank5",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-12T01:12:27.999735+09:00",
-      "published_at": "2026-12-11T06:00:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "\"仁和寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": true,
-        "reason": "アニメの記事で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-12T01:15:16+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "6b0f4d2ce398",
-      "title": "関西の2027年展覧会情報、大阪・京都・奈良・神戸の美術館＆博物館で楽しむアートイベントスケジュール [ページ2 / 全2ページ] - ファッションプレス",
-      "url": "https://www.fashion-press.net/news/152103/2",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-12T01:12:18.818796+09:00",
-      "published_at": "2026-12-11T09:40:07+09:00",
-      "image_url": "https://www.fashion-press.net/img/news/152103/top.jpg?1793966446",
-      "description": "2027年に関西エリアの美術館・博物館で開催される展覧会を特集。京都・大阪・奈良・神戸をはじめとする近畿地方の美術館や博物館では2027年、古典文学や歴史、日本画、漫画、シルクロードの文化財、現代ジュ... [ページ2 / 全2ページ]",
-      "search_query": "\"唐招提寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 30,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "仁和寺での書道披露で仏像に触れず。上限内で低評価",
         "event": {
           "event_name": "",
           "place": "",
@@ -30560,36 +30592,6 @@
         "post_header": "【出品作品公開】",
         "post_format": 6,
         "notified": true
-      }
-    },
-    {
-      "id": "6b1b0f5444c2",
-      "title": "宇治市 お知らせ｜令和8年12月-令和9年3月期｜うじらぼ展示コーナー出展事業者募集！",
-      "url": "https://www.city.uji.kyoto.jp/site/ujinext/107231.html",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-09T23:12:00+09:00",
-      "published_at": "2026-11-09T23:12:00+09:00",
-      "image_url": "",
-      "description": "うじらぼ,展示,出展,情報発信,PR,広報,マッチング,掲載,企業,新商品,ブランディング,展示ケース,新製品",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "展示コーナーの出展事業者募集で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-10T08:14:11+09:00",
-        "score_version": 8
       }
     },
     {
