@@ -3000,25 +3000,6 @@
    "news_candidate": true
   },
   {
-   "id": "0f69caddf699",
-   "event_name": "特別陳列 春日若宮おん祭の信仰と美術",
-   "place": "奈良国立博物館（奈良県奈良市）",
-   "place_key": "奈良国立博物館",
-   "start": "2026-12-12",
-   "end": "2027-01-17",
-   "category": "展覧会",
-   "source_url": "https://www.narahaku.go.jp/exhibition/usual/bukkyo/",
-   "source_title": "奈良国立博物館｜開催予定 名品展 西新館 珠玉の仏教美術 特集展示「新指定品」 令和8年（2026）12月12日（土）～令和9年（2027）1月17日（日）",
-   "source_score": 66,
-   "first_seen": "2026-10-25T10:39:24+09:00",
-   "reminded": [],
-   "origin": "museum",
-   "remind": false,
-   "exhibit_score": 66,
-   "exhibit_reason": "おん祭の信仰と美術。仏像が主役か不明、奈良博だが先の予定",
-   "news_candidate": true
-  },
-  {
    "id": "1f09c414fdea",
    "event_name": "妙心寺 開山忌",
    "place": "妙心寺（京都市右京区）",
@@ -3045,6 +3026,25 @@
    "source_score": 45,
    "first_seen": "2026-12-13T05:14:30+09:00",
    "reminded": [],
+   "news_candidate": true
+  },
+  {
+   "id": "0f69caddf699",
+   "event_name": "特別陳列 春日若宮おん祭の信仰と美術",
+   "place": "奈良国立博物館（奈良県奈良市）",
+   "place_key": "奈良国立博物館",
+   "start": "2026-12-12",
+   "end": "2027-01-17",
+   "category": "展覧会",
+   "source_url": "https://www.narahaku.go.jp/exhibition/usual/bukkyo/",
+   "source_title": "奈良国立博物館｜開催予定 名品展 西新館 珠玉の仏教美術 特集展示「新指定品」 令和8年（2026）12月12日（土）～令和9年（2027）1月17日（日）",
+   "source_score": 66,
+   "first_seen": "2026-10-25T10:39:24+09:00",
+   "reminded": [],
+   "origin": "museum",
+   "remind": false,
+   "exhibit_score": 66,
+   "exhibit_reason": "おん祭の信仰と美術。仏像が主役か不明、奈良博だが先の予定",
    "news_candidate": true
   },
   {
@@ -3237,6 +3237,22 @@
    "exhibit_reason": "像内納入文書で仏像が主役の開館記念展。地域の仏像で関心高い"
   },
   {
+   "id": "94b878064cc6",
+   "event_name": "企画展「海南の古刹 願成寺」",
+   "place": "和歌山県立博物館",
+   "place_key": "和歌山県立博物館",
+   "start": "2026-12-19",
+   "end": "2027-02-14",
+   "category": "展覧会",
+   "source_url": "https://hakubutu.wakayama.jp/",
+   "source_title": "和歌山県立博物館 企画展「海南の古刹 願成寺」",
+   "source_score": 0,
+   "first_seen": "2026-12-14T18:34:22+09:00",
+   "reminded": [],
+   "origin": "kanbutsu",
+   "remind": false
+  },
+  {
    "id": "9212fe39a7fc",
    "event_name": "永観堂 夜の特別拝観",
    "place": "永観堂禅林寺（京都市左京区）",
@@ -3413,6 +3429,20 @@
    "reminded": []
   },
   {
+   "id": "dd358e3189c0",
+   "event_name": "東京湾観音 元日拝観",
+   "place": "東京湾観音（千葉県富津市）",
+   "place_key": "東京湾観音",
+   "start": "2027-01-01",
+   "end": "2027-01-01",
+   "category": "寺院の行事",
+   "source_url": "https://jimoharu.net/tokyo-wan-kannon-hatsuhinode-2027-sanukimachi-first-train/",
+   "source_title": "東京湾観音の元日は朝6時受付｜拝観終了前の最後の正月、電車は佐貫町5:27着 - ジモはる",
+   "source_score": 55,
+   "first_seen": "2026-12-13T13:14:26+09:00",
+   "reminded": []
+  },
+  {
    "id": "d1bb80ca38d6",
    "event_name": "名品ギャラリー 1F-1 彫刻 仏像入門（平成知新館）",
    "place": "京都国立博物館（京都府京都市）",
@@ -3429,34 +3459,6 @@
    "remind": false,
    "exhibit_score": 62,
    "exhibit_reason": "常設の仏像入門展示。開幕は先で仏像が主役だが小規模のため中程度"
-  },
-  {
-   "id": "b2dd96767476",
-   "event_name": "宋時代へのあこがれ―中国と日本をつなぐ美の古典―",
-   "place": "東京国立博物館 東洋館（東京都台東区）",
-   "place_key": "東京国立博物館東",
-   "start": "2027-01-01",
-   "end": "2027-03-22",
-   "category": "展覧会",
-   "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2778",
-   "source_title": "東京国立博物館｜予告 宋時代へのあこがれ―中国と日本をつなぐ美の古典― 2027年1月1日（金）～2027年3月22…",
-   "source_score": 35,
-   "first_seen": "2026-12-10T19:14:41+09:00",
-   "reminded": []
-  },
-  {
-   "id": "dd358e3189c0",
-   "event_name": "東京湾観音 元日拝観",
-   "place": "東京湾観音（千葉県富津市）",
-   "place_key": "東京湾観音",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "category": "寺院の行事",
-   "source_url": "https://jimoharu.net/tokyo-wan-kannon-hatsuhinode-2027-sanukimachi-first-train/",
-   "source_title": "東京湾観音の元日は朝6時受付｜拝観終了前の最後の正月、電車は佐貫町5:27着 - ジモはる",
-   "source_score": 55,
-   "first_seen": "2026-12-13T13:14:26+09:00",
-   "reminded": []
   },
   {
    "id": "3b5522847f48",
@@ -3857,24 +3859,18 @@
    "news_candidate": true
   },
   {
-   "id": "ec11db7c03ec",
-   "event_name": "国宝 三井寺のすべて",
-   "place": "東京国立博物館（東京都）",
-   "place_key": "東京国立博物館",
-   "start": "2027-04-20",
-   "end": "2027-06-13",
+   "id": "92d744c1e316",
+   "event_name": "特別展「弘法大師空海―高野山の至宝と信仰のひろがり―」",
+   "place": "九州国立博物館（福岡県太宰府市）",
+   "place_key": "九州国立博物館",
+   "start": "2027-04-24",
+   "end": "2027-06-20",
    "category": "展覧会",
-   "source_url": "https://www.museum.or.jp/event/127356",
-   "source_title": "特別展「国宝 三井寺のすべて」 東京国立博物館 | 東京都（2027年4月20日〜6月13日）",
+   "source_url": "https://news.dellows.jp/1627367/",
+   "source_title": "阿部寛さん、西日本新聞創刊150周年記念特別展の音声ガイドナビゲーターに - Dellows News",
    "source_score": 50,
-   "first_seen": "2026-12-10T19:14:41+09:00",
-   "reminded": [
-    "found"
-   ],
-   "origin": "exhibition",
-   "remind": false,
-   "exhibit_score": 88,
-   "exhibit_reason": "園城寺（三井寺）は優先寺院。東博の大型特別展の告知で先の予定でも減点なし"
+   "first_seen": "2026-12-11T15:16:27+09:00",
+   "reminded": []
   },
   {
    "id": "acfc82911400",
@@ -3895,20 +3891,6 @@
    "remind": false,
    "exhibit_score": 72,
    "exhibit_reason": "薬師信仰の仏像・美術展。仮称で詳細は少なく、開幕は先だが先の予定として減点せず"
-  },
-  {
-   "id": "92d744c1e316",
-   "event_name": "特別展「弘法大師空海―高野山の至宝と信仰のひろがり―」",
-   "place": "九州国立博物館（福岡県太宰府市）",
-   "place_key": "九州国立博物館",
-   "start": "2027-04-24",
-   "end": "2027-06-20",
-   "category": "展覧会",
-   "source_url": "https://news.dellows.jp/1627367/",
-   "source_title": "阿部寛さん、西日本新聞創刊150周年記念特別展の音声ガイドナビゲーターに - Dellows News",
-   "source_score": 50,
-   "first_seen": "2026-12-11T15:16:27+09:00",
-   "reminded": []
   },
   {
    "id": "25d11f5d131e",
@@ -3960,5 +3942,5 @@
    "exhibit_reason": "泉涌寺の名宝を集めた東博の大型特別展。先の開幕でも減点せず、楊貴妃観音など仏像が期待される"
   }
  ],
- "last_updated": "2026-12-14T18:14:58+09:00"
+ "last_updated": "2026-12-14T18:35:36+09:00"
 }
