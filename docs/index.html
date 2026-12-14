@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月14日 21:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月14日 21:35<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -12992,7 +12992,7 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・995件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・993件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://omiya.keizai.biz/gpnews/1779878/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">コベントリー戦の鈴木彩艶 サッカー - 大宮経済新聞</a><span class="block text-[11px] text-gray-400">12-14・サッカーの試合結果で仏教や仏像と無関係</span></li>
@@ -13988,8 +13988,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://iseshima.keizai.biz/gpnews/1779497/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">広島残留を表明した床田 プロ野球 - 伊勢志摩経済新聞</a><span class="block text-[11px] text-gray-400">11-30・プロ野球選手の残留表明で仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://iseshima.keizai.biz/gpnews/1779492/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">ＩＣＣ締約国会議が開幕 - 伊勢志摩経済新聞</a><span class="block text-[11px] text-gray-400">11-30・国際刑事裁判所の会議で仏像・寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://iseshima.keizai.biz/gpnews/1779494/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">日韓・韓日議連が合同総会 - 伊勢志摩経済新聞</a><span class="block text-[11px] text-gray-400">11-30・日韓議連の総会で仏教・寺院の話題なし</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://yama.minato-yamaguchi.co.jp/e-yama/articles/113762" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">鉄道車両の艤装で高い技能 日立製作所笠戸事業所 宮島誠司さん/「現代の名工」山口県内から選出の２人が語る - 山口新聞 電子版</a><span class="block text-[11px] text-gray-400">11-30・鉄道車両組立と木彫刻の技能者紹介で仏像関係の話題なし</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://t.co/c5li8uO8OZ" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">「何周しても飽きない！」韓ドラオタクが選ぶ中毒性抜群のNetflixラブコメBEST3｜ラブリーkayoppiブログ - Howl.Link</a><span class="block text-[11px] text-gray-400">11-30・韓国ドラマとNetflixのラブコメ紹介で仏教と無関係</span></li>
       </ul>
     </details>
     </div>
@@ -32226,7 +32224,7 @@ Domary 笑う仏像、8cm樹脂弥勒フィギュア</p>
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-14T21:12:20.893082+09:00';
+    const PAGE_UPDATED = '2026-12-14T21:35:56.413001+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
