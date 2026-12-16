@@ -1,6 +1,194 @@
 {
-  "last_updated": "2026-12-17T06:12:21.020816+09:00",
+  "last_updated": "2026-12-17T06:42:46.160906+09:00",
   "items": [
+    {
+      "id": "7621ab2c4c8d",
+      "title": "菅原りこ✴︎RICO (@rico_sugahara) on X - Howl.Link",
+      "url": "https://t.co/ZoZhfm6lhY",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-17T06:42:46.159609+09:00",
+      "published_at": "2026-12-15T10:08:28+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 人名・アカウント紹介のみで仏教の話題が不明",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-17T06:45:04+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "5f6d5a2cefa9",
+      "title": "運慶の木造大日如来坐像２体が並ぶ特別展「足利樺崎寺と運慶」…東京・半蔵門ミュージアム - Infoseek",
+      "url": "https://news.infoseek.co.jp/article/yomiuri_20261215_gyt1t00088/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-17T06:42:46.047639+09:00",
+      "published_at": "2026-12-15T10:10:00+09:00",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261215_gyt1t00088_0-enlarge.jpg",
+      "description": "運慶（？～１２２３年）作と推定される重要文化財の木造大日如来坐像（ざぞう）２体が並ぶ特別展「足利樺崎（かばさき）寺",
+      "search_query": "特別公開 (寺 OR 仏)",
+      "ai": {
+        "score": 45,
+        "category": "展覧会",
+        "duplicate": true,
+        "reason": "配信済みの運慶・樺崎寺展と同じ話題。重複で大きく減点",
+        "event": {
+          "event_name": "特別展「足利樺崎寺と運慶」",
+          "place": "半蔵門ミュージアム（東京都千代田区）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": true,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-17T06:45:09+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "b17bf4290b51",
+      "title": "未来へ受け継ぐアートの形。代官山Tギャラリーにて「大・長沢明展」開催 - ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20128370",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-17T06:42:45.332524+09:00",
+      "published_at": "2026-12-15T14:30:29+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "\"神護寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 長沢明は現代アート作家で仏教美術の話題ではない可能性が高い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-17T06:45:04+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "6a0a73dae09d",
+      "title": "ニュース・スポーツ - ＫＴＳ鹿児島テレビ",
+      "url": "https://www.kts-tv.co.jp/news/29620",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-17T06:42:33.094794+09:00",
+      "published_at": "2026-12-17T04:18:46+09:00",
+      "image_url": "https://www.kts-tv.co.jp/news/data/29620/image.jpg",
+      "description": "鹿児島大空襲で焼失した西郷隆盛の木像 80年の時を超え復元へ 制作資金1億円を募集",
+      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
+      "ai": {
+        "score": 25,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "西郷隆盛の木像復元で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-17T06:45:09+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "62248f8667e0",
+      "title": "奈良の東大寺が「お水取り」の練行衆11人を発表 - 奈良新聞",
+      "url": "https://www.nara-np.co.jp/news/20261217211305.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-17T06:42:31.073252+09:00",
+      "published_at": "2026-12-17T06:00:00+09:00",
+      "image_url": "https://www.nara-np.co.jp/dbimage/article/c5/c5c590e0f141240d4735675847207e5b.jpg",
+      "description": "和上に上司永照・持宝院住職",
+      "search_query": "\"東大寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 66,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "東大寺二月堂お水取りの練行衆発表。仏像は直接出ず先の行事",
+        "event": {
+          "event_name": "東大寺 修二会（お水取り）練行衆発表",
+          "place": "東大寺二月堂（奈良市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-17T06:45:09+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "06ca40a38bc4",
+      "title": "古着は人手に渡ってどこへ？京都で問うファッション服を通して考える社会課題｜THE KYOTO - 京都新聞デジタル",
+      "url": "https://www.kyoto-np.co.jp/articles/thekyoto/1844788",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-17T06:42:28.345375+09:00",
+      "published_at": "2026-12-17T06:00:00+09:00",
+      "image_url": "https://kyoto-np.ismcdn.jp/mwimgs/d/4/1200wm/img_d430cb15b183122112e0c860128bf1e4657379.png",
+      "description": "古着が人の手に渡っていく過程やシニア男性の装いの観察などを通して、ファッションとは何かを考える。そんな企画展が京都で開かれている。服を通して社会を考える試みの狙いは？",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 2,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "古着・ファッションの企画展で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-17T06:45:09+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "3bb90d1babe4",
       "title": "運慶の木造大日如来坐像２体が並ぶ特別展「足利樺崎寺と運慶」…東京・半蔵門ミュージアム（読売新聞オンライン） - Yahoo!ニュース",
@@ -12291,192 +12479,6 @@
         "score_version": 11,
         "page_checked": true,
         "page_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "79372244f7b8",
-      "title": "着物で美術館巡り！リピ決定の理由とは？来年は国宝『曜変天目茶碗』を見るぞー！ - TRILL",
-      "url": "https://trilltrill.jp/articles/5264584",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-16T09:12:08.766111+09:00",
-      "published_at": "2026-12-15T12:05:00+09:00",
-      "image_url": "https://media.trilltrill.jp/articles/5264584/featured-image.baf7621b2f92ae8fa0c2f96f909de0e6?w=1200",
-      "description": "大阪にある藤田美術館へ、着物でお出かけしてきました！何度でも訪れたくなる魅力がいっぱいの美術館。今回はその魅力をご紹介します。",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "藤田美術館の着物お出かけ記事。仏像の話題が薄い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-16T09:14:56+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "1d798f79438f",
-      "title": "オトア森のオトアちゃん（Little Otoa from Otoa Forest） (@diamondmasamune) on X - Howl.Link",
-      "url": "https://t.co/ZAyTevuL3s",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-16T09:12:03.687187+09:00",
-      "published_at": "2026-12-16T06:05:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: キャラクター関連のアカウントで仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-16T09:14:47+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "cb92891dff1e",
-      "title": "応挙一門のふすま絵複製へ　兵庫の寺、劣化進みCF - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/kyodo_nor/entertainment/kyodo_nor-2026121601000202",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-16T09:12:02.458153+09:00",
-      "published_at": "2026-12-16T06:25:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/kyodo_nor/m_kyodo_nor-2026121601000202.jpg",
-      "description": "江戸時代を代表する絵師円山応挙や弟子一門のふすま絵を多数所蔵し、「応挙寺」とも呼ばれる兵庫県香美町…",
-      "search_query": "特別公開 (寺 OR 仏)",
-      "ai": {
-        "score": 35,
-        "category": "修理・保存",
-        "duplicate": false,
-        "reason": "応挙寺のふすま絵複製CF。絵画中心で仏像なし、第一報",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-16T09:14:56+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "73d69d3a4fdb",
-      "title": "応挙一門のふすま絵複製へ 兵庫の寺、劣化進みＣＦ｜全国のニュース - 北國新聞",
-      "url": "https://www.hokkoku.co.jp/articles/-/2322576",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-16T09:11:59.948628+09:00",
-      "published_at": "2026-12-16T06:25:28+09:00",
-      "image_url": "https://hokkoku.ismcdn.jp/mwimgs/9/c/1200wm/img_9c58cc61903b0ef0edd83646249f698d22460.jpg",
-      "description": "江戸時代を代表する絵師円山応挙や弟子一門のふすま絵を多数所蔵…",
-      "search_query": "特別公開 (寺 OR 仏)",
-      "ai": {
-        "score": 15,
-        "category": "修理・保存",
-        "duplicate": true,
-        "reason": "同じふすま絵複製CFの記事で重複、絵画中心",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-16T09:14:56+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "e8e70050ebff",
-      "title": "大阪城で重要文化財の櫓3棟を特別公開 春・夏・秋に内部を見学（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/5092dacae9536d6da49aec685402bf66fc81df3c",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-16T09:11:57.508433+09:00",
-      "published_at": "2026-12-16T08:02:39+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261216-00000009-minkei-000-1-view.jpg?exp=10800",
-      "description": "大阪城の国の重要文化財、多聞櫓（たもんやぐら）、千貫櫓（せんがんやぐら）、乾櫓（いぬいやぐら）の内部が2027年の春・夏・秋に特別公開される。大阪城公園の管理・運営を担う大阪城パークマネジメント共同",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "大阪城の櫓の特別公開。寺院と無関係な城郭",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-16T09:14:56+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "f52686460c0b",
-      "title": "【海外マダム】茶色のもこもこの縁取りがついた黒いロングコート×赤いチェックのストール 赤紫のパンツと厚底のブーツで魅せる冬コーデ - LIMO | くらしとお金の経済メディア",
-      "url": "https://limo.media/articles/-/152606",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-16T09:11:54.825667+09:00",
-      "published_at": "2026-12-16T08:11:00+09:00",
-      "image_url": "https://img.limo.media/mw/95024d65880c58eb182219e3ca290889438074.jpg?v=3&variant=ogp",
-      "description": "海外の@cathiraeさんが披露する、黒いロングコートの冬コーデを紹介！茶色のもこもこの縁取りに、赤いチェックのストールと赤紫のパンツを合わせ、厚底のブーツで仕上げた、色づかいが楽しい着こなし術を解説します。身近なアイテムの組み合わせ方や、色づかいのポイントも見どころです。さらに知っておきたい年金受給額の割合についても解説。シニア世代の素敵な装いや老後資金に関心がある方必読の記事です。",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 冬コーデと年金の記事で仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-16T09:14:47+09:00",
-        "score_version": 11
       }
     },
     {
