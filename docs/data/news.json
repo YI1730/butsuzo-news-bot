@@ -1,6 +1,37 @@
 {
-  "last_updated": "2026-12-18T06:11:54.995317+09:00",
+  "last_updated": "2026-12-18T06:15:59.270967+09:00",
   "items": [
+    {
+      "id": "ae43cb60942b",
+      "title": "FORTUNE ELECTRIC CO.,LTD 2026-12-16 決算説明会 - BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/quote/1519.TW/earnings-call/TW_1519.TW_2026-12-16",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T06:15:58.621054+09:00",
+      "published_at": "2026-12-16T22:12:13+09:00",
+      "image_url": "https://img.biggo.com/Sh9TO9gAZB9-UmbKvOWCiK5G1k1kklEY39EGmnCFBAQ/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2Vhcm5pbmdzX2NhcmQvMjAyNi0xMi9UV18xNTE5LlRXXzIwMjYtMTItMTZfMTc5NzQyMTc0MS53ZWJw.jpg",
+      "description": "華城（FORTUNE ELECTRIC CO.,LTD、1519）は2026年12月16日に決算説明会を開催し、許逸德総経理は冒頭、「ビジネスは良くなる一方で、悪くなることはない」と強調し、年初の",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 電機メーカーの決算説明会で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-18T06:18:21+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "07ecea26a4d5",
       "title": "応挙一門のふすま絵複製へ 兵庫の寺、劣化進みＣＦ - 秋田魁新報電子版",
@@ -12722,37 +12753,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "能面・鬼面の展覧会で仏教美術が主役ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T01:14:53+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "8ccf1062cc04",
-      "title": "再興目指す「輪島朝市」 岡山に出張 １１月１日 西大寺観音院・ビアフェスタ - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2012679?rct=area_content",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T01:12:08.725797+09:00",
-      "published_at": "2026-12-15T15:24:32+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/1/3/0/a/130af4f84685cc157be2fe82dc87106d_1.jpg",
-      "description": "能登半島地震による大規模火災で焼失した石川県輪島市の輪島朝市。１２００年以上の歴史を絶やすまいと全国各地で「出張朝市」を続ける同朝市組...",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "朝市出張の話題で仏像に触れず、日付も過去",
         "event": {
           "event_name": "",
           "place": "",
