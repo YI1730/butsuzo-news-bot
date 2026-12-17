@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月18日 06:15<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月18日 06:53<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -250,7 +250,7 @@
         <button type="button" onclick="toggleSkip('9574e3eaea0d')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="3ccbd268ae4c" data-fetched="2026-12-17T20:12:12.004186+09:00" data-url="https://topics.smt.docomo.ne.jp/article/yomiuri/entertainment/yomiuri-20261216-GYT1T00268">
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="3ccbd268ae4c" data-fetched="2026-12-17T20:12:12.004186+09:00" data-url="https://topics.smt.docomo.ne.jp/article/yomiuri/entertainment/yomiuri-20261216-GYT1T00268" data-skipped="1">
       <img src="https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_service-brand-logo_200x200.png" alt="" loading="lazy"
            class="w-full h-40 object-cover rounded-xl mb-3"
            onerror="this.style.display='none'">
@@ -285,7 +285,7 @@
         <button type="button" onclick="toggleSkip('3ccbd268ae4c')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="b82976c9974c" data-fetched="2026-12-17T12:11:55.658283+09:00" data-url="https://news.nicovideo.jp/watch/nw20138840?news_ref=60_60">
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="b82976c9974c" data-fetched="2026-12-17T12:11:55.658283+09:00" data-url="https://news.nicovideo.jp/watch/nw20138840?news_ref=60_60" data-skipped="1">
       <div class="flex items-center justify-between mb-2 gap-2">
         <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
         <div class="flex items-center gap-1.5 shrink-0">
@@ -317,7 +317,7 @@
         <button type="button" onclick="toggleSkip('b82976c9974c')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="c2281daaec61" data-fetched="2026-12-17T11:12:00.271256+09:00" data-url="https://news.livedoor.com/article/detail/33079183/">
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="c2281daaec61" data-fetched="2026-12-17T11:12:00.271256+09:00" data-url="https://news.livedoor.com/article/detail/33079183/" data-skipped="1">
       <img src="https://image.news.livedoor.com/newsimage/stf/0/3/03cac_1797_4eb7c045ec18484780983884cec96219.jpg" alt="" loading="lazy"
            class="w-full h-40 object-cover rounded-xl mb-3"
            onerror="this.style.display='none'">
@@ -33715,7 +33715,7 @@ Domary 笑う仏像、8cm樹脂弥勒フィギュア</p>
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-18T06:15:59.270967+09:00';
+    const PAGE_UPDATED = '2026-12-18T06:53:48.199455+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
