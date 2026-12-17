@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月17日 22:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月17日 22:39<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -183,7 +183,7 @@
         <button type="button" onclick="toggleSkip('rem-222522f2b86d-ending')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="9574e3eaea0d" data-fetched="2026-12-17T20:11:48.476398+09:00" data-url="https://kahoku.news/articles/JY77GJ9NBGKHN.html">
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="9574e3eaea0d" data-fetched="2026-12-17T20:11:48.476398+09:00" data-url="https://kahoku.news/articles/JY77GJ9NBGKHN.html" data-skipped="1">
       <img src="https://kahoku.news/images/2026/12/17/JY77GJ9NBGKHN/003_size7.jpg?timestamp=20261217194847" alt="" loading="lazy"
            class="w-full h-40 object-cover rounded-xl mb-3"
            onerror="this.style.display='none'">
@@ -33662,7 +33662,7 @@ Domary 笑う仏像、8cm樹脂弥勒フィギュア</p>
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-17T22:12:14.740036+09:00';
+    const PAGE_UPDATED = '2026-12-17T22:39:15.682183+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
