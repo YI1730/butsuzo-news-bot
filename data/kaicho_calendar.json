@@ -1,6 +1,20 @@
 {
  "events": [
   {
+   "id": "ea789ee4e75c",
+   "event_name": "秩父札所 午歳総開帳",
+   "place": "秩父三十四カ所札所（埼玉県秩父地方）",
+   "place_key": "秩父三十四カ所札",
+   "start": "2026-03-18",
+   "end": "2026-11-30",
+   "category": "秘仏・御開帳・特別公開",
+   "source_url": "https://news.yahoo.co.jp/articles/28c2eb3c8a5cae8e96cbbe59bd9e2c0b35fe5047",
+   "source_title": "12年ぶり総開帳、巡礼者は1万人増 秩父札所巡りは「観光」なのか (朝日新聞) - Yahoo!ニュース",
+   "source_score": 45,
+   "first_seen": "2026-12-16T01:14:34+09:00",
+   "reminded": []
+  },
+  {
    "id": "e24a03412796",
    "event_name": "「午年総開帳」",
    "place": "秩父札所",
@@ -14,20 +28,6 @@
    "first_seen": "2026-10-25T10:39:02+09:00",
    "reminded": [],
    "origin": "kanbutsu"
-  },
-  {
-   "id": "ea789ee4e75c",
-   "event_name": "秩父札所 午歳総開帳",
-   "place": "秩父三十四カ所札所（埼玉県秩父地方）",
-   "place_key": "秩父三十四カ所札",
-   "start": "2026-03-18",
-   "end": "2026-11-30",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://news.yahoo.co.jp/articles/28c2eb3c8a5cae8e96cbbe59bd9e2c0b35fe5047",
-   "source_title": "12年ぶり総開帳、巡礼者は1万人増 秩父札所巡りは「観光」なのか (朝日新聞) - Yahoo!ニュース",
-   "source_score": 45,
-   "first_seen": "2026-12-16T01:14:34+09:00",
-   "reminded": []
   },
   {
    "id": "e4ddb6cbda98",
@@ -2766,25 +2766,6 @@
    "news_candidate": true
   },
   {
-   "id": "0f69caddf699",
-   "event_name": "特別陳列 春日若宮おん祭の信仰と美術",
-   "place": "奈良国立博物館（奈良県奈良市）",
-   "place_key": "奈良国立博物館",
-   "start": "2026-12-12",
-   "end": "2027-01-17",
-   "category": "展覧会",
-   "source_url": "https://www.narahaku.go.jp/exhibition/usual/bukkyo/",
-   "source_title": "奈良国立博物館｜開催予定 名品展 西新館 珠玉の仏教美術 特集展示「新指定品」 令和8年（2026）12月12日（土）～令和9年（2027）1月17日（日）",
-   "source_score": 66,
-   "first_seen": "2026-10-25T10:39:24+09:00",
-   "reminded": [],
-   "origin": "museum",
-   "remind": false,
-   "exhibit_score": 66,
-   "exhibit_reason": "おん祭の信仰と美術。仏像が主役か不明、奈良博だが先の予定",
-   "news_candidate": true
-  },
-  {
    "id": "34b44b6dce86",
    "event_name": "今出西国三十三観音霊場 年末清掃",
    "place": "今出西国三十三観音霊場（愛媛県松山市）",
@@ -2811,6 +2792,25 @@
    "source_score": 40,
    "first_seen": "2026-12-17T04:14:44+09:00",
    "reminded": [],
+   "news_candidate": true
+  },
+  {
+   "id": "0f69caddf699",
+   "event_name": "特別陳列 春日若宮おん祭の信仰と美術",
+   "place": "奈良国立博物館（奈良県奈良市）",
+   "place_key": "奈良国立博物館",
+   "start": "2026-12-12",
+   "end": "2027-01-17",
+   "category": "展覧会",
+   "source_url": "https://www.narahaku.go.jp/exhibition/usual/bukkyo/",
+   "source_title": "奈良国立博物館｜開催予定 名品展 西新館 珠玉の仏教美術 特集展示「新指定品」 令和8年（2026）12月12日（土）～令和9年（2027）1月17日（日）",
+   "source_score": 66,
+   "first_seen": "2026-10-25T10:39:24+09:00",
+   "reminded": [],
+   "origin": "museum",
+   "remind": false,
+   "exhibit_score": 66,
+   "exhibit_reason": "おん祭の信仰と美術。仏像が主役か不明、奈良博だが先の予定",
    "news_candidate": true
   },
   {
@@ -3375,6 +3375,21 @@
    "reminded": []
   },
   {
+   "id": "4fbe6853fba4",
+   "event_name": "四天王 多聞天・広目天 特別公開",
+   "place": "大興善寺（佐賀県基山町）",
+   "place_key": "大興善寺",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
+   "category": "秘仏・御開帳・特別公開",
+   "source_url": "https://editors-saga.jp/event/20261231_2961.html",
+   "source_title": "大興善寺 除夜の鐘 令和9年新春開運厄除け初詣 - EDITORS SAGA",
+   "source_score": 72,
+   "first_seen": "2026-12-15T15:14:45+09:00",
+   "reminded": [],
+   "news_candidate": true
+  },
+  {
    "id": "d1bb80ca38d6",
    "event_name": "名品ギャラリー 1F-1 彫刻 仏像入門（平成知新館）",
    "place": "京都国立博物館（京都府京都市）",
@@ -3391,35 +3406,6 @@
    "remind": false,
    "exhibit_score": 62,
    "exhibit_reason": "常設の仏像入門展示。開幕は先で仏像が主役だが小規模のため中程度"
-  },
-  {
-   "id": "b2dd96767476",
-   "event_name": "宋時代へのあこがれ―中国と日本をつなぐ美の古典―",
-   "place": "東京国立博物館 東洋館（東京都台東区）",
-   "place_key": "東京国立博物館東",
-   "start": "2027-01-01",
-   "end": "2027-03-22",
-   "category": "展覧会",
-   "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2778",
-   "source_title": "東京国立博物館｜予告 宋時代へのあこがれ―中国と日本をつなぐ美の古典― 2027年1月1日（金）～2027年3月22…",
-   "source_score": 35,
-   "first_seen": "2026-12-14T19:15:24+09:00",
-   "reminded": []
-  },
-  {
-   "id": "4fbe6853fba4",
-   "event_name": "四天王 多聞天・広目天 特別公開",
-   "place": "大興善寺（佐賀県基山町）",
-   "place_key": "大興善寺",
-   "start": "2027-01-01",
-   "end": "2027-01-03",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://editors-saga.jp/event/20261231_2961.html",
-   "source_title": "大興善寺 除夜の鐘 令和9年新春開運厄除け初詣 - EDITORS SAGA",
-   "source_score": 72,
-   "first_seen": "2026-12-15T15:14:45+09:00",
-   "reminded": [],
-   "news_candidate": true
   },
   {
    "id": "3b5522847f48",
@@ -3890,26 +3876,6 @@
    "news_candidate": true
   },
   {
-   "id": "ec11db7c03ec",
-   "event_name": "国宝 三井寺のすべて",
-   "place": "東京国立博物館（東京都）",
-   "place_key": "東京国立博物館",
-   "start": "2027-04-20",
-   "end": "2027-06-13",
-   "category": "展覧会",
-   "source_url": "https://www.museum.or.jp/event/127356",
-   "source_title": "特別展「国宝 三井寺のすべて」 東京国立博物館 | 東京都（2027年4月20日〜6月13日）",
-   "source_score": 50,
-   "first_seen": "2026-12-14T19:15:24+09:00",
-   "reminded": [
-    "found"
-   ],
-   "origin": "exhibition",
-   "remind": false,
-   "exhibit_score": 88,
-   "exhibit_reason": "国立博物館の大型特別展。園城寺（三井寺）は優先寺院で仏像も多い。先の予定でも抑えない"
-  },
-  {
    "id": "92d744c1e316",
    "event_name": "特別展「弘法大師空海―高野山の至宝と信仰のひろがり―」",
    "place": "九州国立博物館（福岡県太宰府市）",
@@ -3993,5 +3959,5 @@
    "exhibit_reason": "泉涌寺の名宝を集めた東博の大型特別展。先の開幕でも減点せず、楊貴妃観音など仏像が期待される"
   }
  ],
- "last_updated": "2026-12-17T10:16:40+09:00"
+ "last_updated": "2026-12-17T10:53:06+09:00"
 }
