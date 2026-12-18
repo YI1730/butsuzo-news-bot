@@ -1,6 +1,68 @@
 {
-  "last_updated": "2026-12-18T16:12:19.184962+09:00",
+  "last_updated": "2026-12-18T17:09:09.476010+09:00",
   "items": [
+    {
+      "id": "ad15e94c56f6",
+      "title": "清水寺｜2026.12/18 1/7修正会結願 新年に無病息災を祈る御札を授与いたします",
+      "url": "https://www.kiyomizudera.or.jp/news/shushou-e.php",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-18T17:09:09+09:00",
+      "published_at": "2026-12-18T17:09:09+09:00",
+      "image_url": "https://www.kiyomizudera.or.jp/assets/img/ogp/news.jpg",
+      "description": "京都府京都市。「清水の舞台」で知られる寺院。北法相宗の本山（一寺一宗）。縁起、年中行事、境内案内。",
+      "ai": {
+        "score": 45,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "清水寺の修正会結願と御札授与の案内。仏像は主題でなく公式の第一報",
+        "event": {
+          "event_name": "修正会結願 御札授与",
+          "place": "清水寺（京都府京都市）",
+          "start_date": "2027-01-07",
+          "end_date": "2027-01-07"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T17:11:28+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "459cf110d4f7",
+      "title": "［ニュース］醍醐寺、行政と連携協定 地域活性化、寺の資産生かす - 中外日報社",
+      "url": "https://www.chugainippoh.co.jp/article/news/20261216-005.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T17:09:09.106613+09:00",
+      "published_at": "2026-12-17T09:07:14+09:00",
+      "image_url": "https://www.chugainippoh.co.jp/article/news/img/20261216-005f.JPG",
+      "description": "真言宗醍醐派総本山醍醐寺（京都市伏見区）は1日、京都市伏見区役所醍醐支所と地域活性化を目的とする包括連携協定を締結した。文化財など寺の資産を町づくりに生かして地域全体の魅力を高め、若者の定住促進や観光振興につなげる狙い。…",
+      "search_query": "\"醍醐寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 30,
+        "category": "その他の仏像関連",
+        "duplicate": false,
+        "reason": "醍醐寺の連携協定。仏像に触れず、32時間経過の後追いで優先度低",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T17:11:28+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "c886506b6e5e",
       "title": "大船警察署 一日署長にＥＸＩＬＥ ＭＡＫＩＤＡＩさんが就任 大船駅、大船仲通商店街で年末年始の安全を呼び掛ける - タウンニュース",
@@ -13354,37 +13416,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "神戸土産のまとめ記事で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T11:23:42+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "db0a31e13a18",
-      "title": "萩本欽一、自身の“弔辞”を読む人物を公開指名「今のところはね」葬儀についての構想も明かす - 朝日新聞",
-      "url": "https://www.asahi.com/and/entertainment/17137137",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T11:21:04.700813+09:00",
-      "published_at": "2026-12-16T13:10:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 1,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "芸能人の話題で仏像と無関係",
         "event": {
           "event_name": "",
           "place": "",
@@ -29458,36 +29489,6 @@
       "j_post_format": 2,
       "j_post_text": "連載で延暦寺横川中堂の聖観音や、仏像残欠の収集、秋篠寺の乾漆仏残欠を取り上げる号。主特集は内田鋼一×骨董。",
       "mag_amazon_tries": 2
-    },
-    {
-      "id": "363feeb74144",
-      "title": "浅草寺｜入札情報「名勝伝法院庭園 居住部周辺・庭園西側等整備工事」",
-      "url": "https://www.senso-ji.jp/news/20261116_8151.html",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-16T00:11:49+09:00",
-      "published_at": "2026-11-16T00:11:49+09:00",
-      "image_url": "",
-      "description": "詳しくはこちら",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "庭園整備工事の入札情報で仏像と無関係。速報性も関係なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-16T00:14:08+09:00",
-        "score_version": 8
-      }
     },
     {
       "id": "rem-6c18cf56a43c-start",
