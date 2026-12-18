@@ -1,6 +1,382 @@
 {
-  "last_updated": "2026-12-18T22:12:26.567850+09:00",
+  "last_updated": "2026-12-18T23:12:21.541368+09:00",
   "items": [
+    {
+      "id": "566884cf1af7",
+      "title": "湯川村 お知らせ｜「勝常寺旧境内」の 国史跡指定が答申されました",
+      "url": "https://www.vill.yugawa.fukushima.jp/soshiki/kyouiku/syoujouji-kyuukeidai.html",
+      "source": "official_site",
+      "site_kind": "gov",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-18T23:12:21+09:00",
+      "published_at": "2026-12-18T23:12:21+09:00",
+      "image_url": "",
+      "description": "",
+      "ai": {
+        "score": 55,
+        "category": "発見・研究・新指定",
+        "duplicate": true,
+        "reason": "勝常寺旧境内の史跡答申は配信済みと同じ出来事。史跡で仏像ではないため低め",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "3d151049527f",
+      "title": "「豊川お土産グランプリ2026」グランプリは「白狐のしっぽ」に決定！29商品から予選を通過した6商品が競う - 朝日新聞",
+      "url": "https://www.asahi.com/and/pressrelease/17016291",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:21.540020+09:00",
+      "published_at": "2026-12-17T06:51:05+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 豊川のお土産商品コンテストで仏像・寺宝の話題なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-18T23:15:49+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "0d44eb32bb82",
+      "title": "国の重要文化財である岩手銀行赤レンガ館で行われるクリスマスマーケット その内容を紹介 盛岡市 - TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/gallery/3130787?ex_position=photo&ex_id=3130787&image=2",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:12.301421+09:00",
+      "published_at": "2026-12-17T15:41:00+09:00",
+      "image_url": "https://newsdig.ismcdn.jp/mwimgs/d/2/1200w/img_d23ba192d8247155c97b0cd9e7756c11243709.jpg",
+      "description": "国の重要文化財である岩手銀行赤レンガ館で行われるクリスマスマーケット その内容を紹介 盛岡市 | TBS NEWS DIGのフォトギャラリーです。",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "銀行建築のクリスマスマーケットで寺院・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "79ee272ac3a9",
+      "title": "総本山善通寺で本尊の「お身ぬぐい」 恒例の迎春準備 薬師如来像にたまった埃をはたきやはけでていねいに【香川】 - Infoseek",
+      "url": "https://news.infoseek.co.jp/photo/rsk_3163977/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:10.595369+09:00",
+      "published_at": "2026-12-17T16:30:00+09:00",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/rsk/rsk_3163977_0-enlarge.jpg",
+      "description": "薬師如来像の「お身ぬぐい」香川県善通寺市の総本山善通寺で恒例の迎春準備です。本尊の「お身ぬぐい」が行われました。今【拡大写真】",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 62,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "善通寺の本尊薬師如来のお身ぬぐい。優先寺院ではなく終了済みの行事報告",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "51227482aaaa",
+      "title": "小田原で飯泉観音だるま市、関東最速 年末の風物詩、威勢良く「よよよい」 - カナロコ",
+      "url": "https://www.kanaloco.jp/news/life/article-1329716.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:10.159487+09:00",
+      "published_at": "2026-12-17T17:10:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 25,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "飯泉観音のだるま市で仏像に触れておらず、30時間経過の行事",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "5eca932d3b16",
+      "title": "“顔面重要文化財”AKB48センター伊藤百花、美脚際立つミニスカオフショットに反響「スタイル抜群」「大人っぽさも可愛さもある」 - モデルプレス",
+      "url": "https://mdpr.jp/news/detail/4893261",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:10.014507+09:00",
+      "published_at": "2026-12-17T18:16:47+09:00",
+      "image_url": "https://img-mdpr.freetls.fastly.net/article/PD2P/wm/PD2PGKrerZ5H261utbLJcMEfy53f0nQxylkT5aZUPOU.jpg?width=700&disable=upscale&format=auto&quality=80",
+      "description": "AKB48の伊藤百花が12月12日、自身のInstagramを更新。ミニスカート姿のオフショットを公開した。",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 1,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "芸能人記事で比喩のみ。仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "0c4ddb55160c",
+      "title": "岡山・西大寺観音院の門前にテイクアウト店 ライスバーガーなど販売 (みんなの経済新聞ネットワーク) - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/aa7b6ba7afb508772b72a9e15613755fffd699d5",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:09.691121+09:00",
+      "published_at": "2026-12-17T19:15:00+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00000066-minkei-000-3-view.jpg?exp=10800",
+      "description": "テイクアウト専門店「寺カフェ・五福のSANPOMICHI（サンポミチ）」（岡山市東区西大寺中3）が12月12日、西大寺観音院の西門前にオープンした。（岡山経済新聞）【写真】テイクアウト専門店「寺カフ",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 12,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "寺門前のテイクアウト店開業で仏像に触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "9574e3eaea0d",
+      "title": "不動明王像のすす払い 成田山仙台分院、31日まで開放 - 河北新報オンライン",
+      "url": "https://kahoku.news/articles/JY77GJ9NBGKHN.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:08.593048+09:00",
+      "published_at": "2026-12-17T19:45:00+09:00",
+      "image_url": "https://kahoku.news/images/2026/12/17/JY77GJ9NBGKHN/003_size7.jpg?timestamp=20261218231208",
+      "description": "仙台市青葉区の成田山仙台分院で17日、高さ16.5メートルの不動明王像の汚れを落とす年末恒例のすす払いがあった。…",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 66,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "高さ16.5mの不動明王像のすす払いと31日まで開放。像は具体的だが行事は終了済み",
+        "event": {
+          "event_name": "不動明王像 開放",
+          "place": "成田山仙台分院（仙台市青葉区）",
+          "start_date": "2026-12-17",
+          "end_date": "2026-12-31"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3c630a8edbdb",
+      "title": "観音マルシェが２０日に開催１０周年　井原・大江地区の住民が運営 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/sanyo/region/sanyo-20261218204716",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:05.972125+09:00",
+      "published_at": "2026-12-18T20:47:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/sanyo/m_sanyo-20261218204716.jpg",
+      "description": "井原市の大江まちづくり協議会が、地元の嫁いらず観音院（同市大江町）で定期開催している「観音マルシェ…",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 18,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "観音院の地域マルシェ10周年で仏像に触れていない",
+        "event": {
+          "event_name": "観音マルシェ10周年",
+          "place": "嫁いらず観音院（岡山県井原市）",
+          "start_date": "2026-12-20",
+          "end_date": "2026-12-20"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "ef059fb3c770",
+      "title": "観音マルシェが２０日に開催１０周年 井原・大江地区の住民が運営 - 47NEWS",
+      "url": "https://www.47news.jp/15400365.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:03.830350+09:00",
+      "published_at": "2026-12-18T20:47:16+09:00",
+      "image_url": "https://img.cf.47news.jp/public/photo/953c2ff727ca41feb784366498446ca8/photo.jpg",
+      "description": "井原市の大江まちづくり協議会が、地元の嫁いらず観音院（同市大江町）で定期開催している「観音マルシェ」が２０日、１０周年を迎える。新型コロナウイルス禍や運営スタッフの高齢化などにも直面したが、地域のに ...",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": true,
+        "reason": "同じマルシェ記事の重複で仏像に触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "c626b81c75fc",
+      "title": "【宏亞食品 FY2026 Q3 決算説明会】台湾の宏亞食品、前三季は黒字転換 EPS 0.26台湾ドル、観音工場の1.6億台湾ドル処分益の計上時期は未定 - BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/TW_1236.TW_2026-12-18",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:12:00.832499+09:00",
+      "published_at": "2026-12-18T22:04:00+09:00",
+      "image_url": "https://img.biggo.com/-prEFYaUsyHPU1Rl5a7cNaV8b9uVZdk5XPPuz7VTzKE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2Vhcm5pbmdzX2NhcmQvMjAyNi0xMi9UV18xMjM2LlRXXzIwMjYtMTItMThfMTc5NzU5OTM0MS53ZWJw.jpg",
+      "description": "台湾の宏亞食品（1236.TW）は12月18日、決算説明会を開催し、2026年前三季（1〜9月）の財務成果を公表した。累計売上高は14.46億台湾ドル（約70億円）で前年同期…",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "台湾の食品会社の決算で無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-18T23:15:57+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "8e61530b4a34",
+      "title": "戸塚祥太、「極愛2」ヒロイン・紺野彩夏の秘密を暴露「休憩中、足を高く上げて眠っていて」 - 朝日新聞",
+      "url": "https://www.asahi.com/and/entertainment/17146345",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-18T23:11:58.676427+09:00",
+      "published_at": "2026-12-18T22:20:50+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 芸能記事で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-18T23:15:49+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "4eca35f40a85",
       "title": "公文書管理の不備か 鳥取県庁内で発見の「優生保護審査会」記録 - 日本海新聞",
@@ -13006,355 +13382,6 @@
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-17T20:14:52+09:00",
         "score_version": 11
-      }
-    },
-    {
-      "id": "3ccbd268ae4c",
-      "title": "「紡ぐプロジェクト」２０２７年度の修理助成対象、京都・松尾大社の重要文化財「木造神像」など１０件 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/yomiuri/entertainment/yomiuri-20261216-GYT1T00268",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:12:12.004186+09:00",
-      "published_at": "2026-12-16T17:41:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/-/20261203141300/img/dmenu_service-brand-logo_200x200.png",
-      "description": "文化庁、宮内庁、読売新聞社による「紡ぐプロジェクト」は、２０２７年度の文化財修理助成事業の対象に、…",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 72,
-        "category": "修理・保存",
-        "duplicate": false,
-        "reason": "松尾大社の重文神像が修理助成対象に。神像は仏像同格、経過は後で減点",
-        "event": {
-          "event_name": "",
-          "place": "松尾大社（京都市西京区）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11,
-        "page_checked": true,
-        "page_date": "2026-12-16",
-        "post_text": "紡ぐプロジェクトの2027年度修理助成に、松尾大社の神像18体が選出。1143年の墨書銘を持つ女神像は日本最古の神像とされ、4年かけて直すらしい。",
-        "post_attempts": 1,
-        "post_format": 7,
-        "notified": true
-      }
-    },
-    {
-      "id": "669ca4ecd65e",
-      "title": "東京から大阪までUberで移動、年間1,420回利用した人も 「国内移動・旅行トレンドレポート2026」を初公開 - 観光経済新聞",
-      "url": "https://www.kankokeizai.com/2612161800kks/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:12:10.624791+09:00",
-      "published_at": "2026-12-16T18:04:22+09:00",
-      "image_url": "",
-      "description": "Uber Japan株式会社は2026年12月10日、2025年11月から2026年10月までのUber利用データを分析した「Uber 国内移動・旅行トレンドレポート2026」を初めて発表した。空港を起点とした移動、人気の観光スポット、訪日外国人の旅行先など、2026年の移動・旅行トレンドをまとめた。 Uberで向かっ ...",
-      "search_query": "\"清水寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 1,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "Uberの移動レポートで無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "cf125b9e82cf",
-      "title": "Cody (@Cody__RE) on X - Howl.Link",
-      "url": "https://t.co/hfYMDHrijV",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:12:09.126293+09:00",
-      "published_at": "2026-12-17T14:33:32+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "X投稿ページで内容不明、無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "08f7d89f6e2b",
-      "title": "金沢大学職員がまた飲酒運転 自転車で飲酒運転の30代男性職員を出勤停止処分に - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3164978",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:12:07.895964+09:00",
-      "published_at": "2026-12-17T17:38:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mro/m_mro-3164978.jpg",
-      "description": "金沢大学の30代の男性職員が9月、酒を飲んだあとに自転車を運転したとして、大学は17日、この男性職員を出勤…",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 大学職員の飲酒運転処分で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-17T20:14:42+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "70bf2e5931ce",
-      "title": "第1回「全国学生落語大会」開催へ！ 10大学が団体戦 決勝の舞台は国重要文化財“八千代座” 来年3月に熊本・山鹿市で - TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/rkk/3164856",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:12:04.361722+09:00",
-      "published_at": "2026-12-17T18:07:00+09:00",
-      "image_url": "https://newsdig.ismcdn.jp/mwimgs/e/f/1200w/img_ef862e02257af049e3df1db33c226ed0283599.jpg",
-      "description": "山鹿を「笑い」で包みたい。そんな思いから、第1回「全国学生落語大会」が熊本県山鹿市で来年3月に開かれることになりました。この大会は、国指定重要文化財「八千代座」を使って山鹿市の活性化を図る団体が発案し…",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 4,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "落語大会で劇場の文化財、仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "021a4d36ef9f",
-      "title": "第1回「全国学生落語大会」開催へ! 10大学が団体戦 決勝の舞台は国重要文化財“八千代座” 来年3月に熊本・山鹿市で - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/80ba5e695d4d8fe73e8f3f2054549735341caa15",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:12:01.420563+09:00",
-      "published_at": "2026-12-17T18:08:15+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-23164856-rkkv-000-1-thumb.jpg?exp=10800",
-      "description": "山鹿を「笑い」で包みたい。そんな思いから、第1回「全国学生落語大会」が熊本県山鹿市で来年3月に開かれることになりました。【写真を見る】第1回「全国学生落語大会」開催へ! 10大学が団体戦 決勝の舞台",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": true,
-        "reason": "落語大会の重複記事で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "948135f5f09f",
-      "title": "“顔面重要文化財”AKB48センター伊藤百花、美脚際立つミニスカオフショットに反響「スタイル抜群」「大人っぽさも可愛さもある」 - ライブドアニュース",
-      "url": "https://news.livedoor.com/topics/detail/33085022/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:11:59.420389+09:00",
-      "published_at": "2026-12-17T18:16:47+09:00",
-      "image_url": "https://image.news.livedoor.com/newsimage/stf/8/4/84e9c_749_58027b24_9b1c67c9.jpg",
-      "description": "AKB48の伊藤百花が12月12日、Instagramでミニスカ姿のオフショットを公開した。雑誌「mini」1月号への登場を報告し、美脚が際立つコーデに反響が寄せられた。ファンから「スタイル抜群」などの声が上がり、2作連続センターとして注目される",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "顔面重要文化財は比喩で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "503fa19c31c1",
-      "title": "“顔面重要文化財”AKB48センター伊藤百花、美脚際立つミニスカオフショットに反響「スタイル抜群」「大人っぽさも可愛さもある」 - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/6652ba3969f08da633974d8a0425502e5321fb05",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:11:58.040672+09:00",
-      "published_at": "2026-12-17T18:16:48+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-04893261-mdpr-000-1-view.jpg?exp=10800",
-      "description": "【モデルプレス＝2026/12/17】AKB48の伊藤百花が12月12日、自身のInstagramを更新。ミニスカート姿のオフショットを公開した。【写真】“顔面重要文化財”23歳AKB48センター「",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": true,
-        "reason": "比喩の芸能記事で重複",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "6b6549c791ad",
-      "title": "₿っちゃんさん (@tanktopmonkey) on X - Howl.Link",
-      "url": "https://t.co/TCjn4mrS5Q",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:11:56.112090+09:00",
-      "published_at": "2026-12-17T18:28:23+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "X投稿ページで内容不明、無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "bf7243ec97da",
-      "title": "(画像3/13) “顔面重要文化財”AKB48センター伊藤百花、美脚際立つミニスカオフショットに反響「スタイル抜群」「大人っぽさも可愛さもある」 - モデルプレス",
-      "url": "https://mdpr.jp/photo/detail/20822208",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:11:54.859682+09:00",
-      "published_at": "2026-12-17T18:42:54+09:00",
-      "image_url": "https://img-mdpr.freetls.fastly.net/article/HcMp/nm/HcMpxCPFMK_GYpmyshtVfYVO3zrrg2wnrvc6yjWQZn8.jpg",
-      "description": "AKB48の伊藤百花が12月12日、自身のInstagramを更新。ミニスカート姿のオフショットを公開した。(画像3/13)",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": true,
-        "reason": "比喩の芸能記事で重複",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "80bdecc122da",
-      "title": "網にかかった観音像…江戸時代には福井藩主も参拝した「玉川洞窟観音」 岩盤崩落を経て人工洞窟へ 苦難乗り越え漁師町の海を見守り続ける - FNNプライムオンライン",
-      "url": "https://www.fnn.jp/articles/-/1173678",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-17T20:11:53.275751+09:00",
-      "published_at": "2026-12-17T19:00:00+09:00",
-      "image_url": "https://fnn.ismcdn.jp/mwimgs/2/3/1200/img_2331988fb87a5f5a8eb6a16b2759ebe419670.jpg",
-      "description": "福井県内の魅力を再発見する小旅のコーナーでは今回、越前海岸沿いの洞窟にある、漁師町の海を見守り続ける玉川洞窟観音を紹介します。日本海が目の前に広がる越前町玉川。海沿いにそびえる鳥居をくぐると、神秘的な雰囲気に包まれた洞窟にたどり着きます。玉川洞窟観音です。参拝者をまず出迎えるのは、ずらりと並んだ30体以上の観音像。地元有志によるライトアップが施され、越前焼の器からもれる明かりが照らす幻想的な空間となっています。洞窟の一番奥にあるのが本殿。普段は閉ざされている鏡の奥にある扉の中に、玉川観音（十一…",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 66,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "網にかかった十一面観音と洞窟の紹介。公開日不明の読み物",
-        "event": {
-          "event_name": "",
-          "place": "玉川洞窟観音（福井県越前町）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-17T20:14:52+09:00",
-        "score_version": 11,
-        "page_checked": true,
-        "page_date": "2026-12-17"
       }
     },
     {
@@ -29372,40 +29399,6 @@
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-11-16T19:16:03+09:00",
         "score_version": 8
-      }
-    },
-    {
-      "id": "52d99072619d",
-      "title": "東大寺｜(12/16)良弁忌厳修・秘仏開扉・記念切り絵御朱印授与",
-      "url": "https://www.todaiji.or.jp/news-261116/",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-16T12:12:06+09:00",
-      "published_at": "2026-11-16T12:12:06+09:00",
-      "image_url": "https://www.todaiji.or.jp/wp-content/uploads/2022/05/daibutsuden00.jpg",
-      "description": "12月16日(水)「良弁忌」を厳修いたします。 【 秘仏開扉 】 ・法華堂 （法要終了後、9時台後半～16時）",
-      "ai": {
-        "score": 80,
-        "category": "秘仏・御開帳・特別公開",
-        "duplicate": false,
-        "reason": "東大寺法華堂の秘仏開扉(12/16)。公式一次情報の第一報だが約1か月先",
-        "event": {
-          "event_name": "良弁忌 法華堂 秘仏開扉",
-          "place": "東大寺法華堂（奈良県奈良市）",
-          "start_date": "2026-12-16",
-          "end_date": "2026-12-16"
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-16T12:15:04+09:00",
-        "score_version": 8,
-        "post_text": "12月16日の良弁忌にあわせて、東大寺の法華堂・開山堂・俊乗堂が開扉。執金剛神立像や良弁僧正坐像、重源上人坐像に会えるみたい。切り絵御朱印の授与もあって気になる。",
-        "post_attempts": 1,
-        "post_format": 7,
-        "notified": true
       }
     },
     {
