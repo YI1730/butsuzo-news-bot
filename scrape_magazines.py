@@ -394,11 +394,12 @@ def _starts_with_magazine(title: str, name: str) -> bool:
     return t.startswith(n) and (len(t) == len(n) or not (t[len(n)].isascii() and t[len(n)].isalpha()))
 
 
-def amazon_description(session: requests.Session, asin: str) -> str:
-    """商品ページの説明（雑誌は特集・目次が書かれていることが多い）。取れなければ空。"""
+def amazon_description(session: requests.Session, asin: str) -> str | None:
+    """商品ページの説明（雑誌は特集・目次が書かれていることが多い）。説明の欄が無ければ空。
+    断られた・確認ページが返ったときは None（見ていないので、呼び出し側は「見た号」にしない）。"""
     soup = fetch_page(session, f"https://www.amazon.co.jp/dp/{asin}")
-    if not soup:
-        return ""
+    if not soup or not soup.select_one("#productTitle"):
+        return None
     parts = []
     for sel in ("#bookDescription_feature_div", "#productDescription", "#editorialReviews_feature_div"):
         el = soup.select_one(sel)
@@ -416,6 +417,7 @@ def collect_amazon(session: requests.Session, today, skip_asins: set[str], seen:
     names = [n for n in order if n in names] + [n for n in names if n not in order]
     entries = []
     done = []
+    new_issues = 0
     for name in names:
         if _AMAZON_REFUSED[0]:
             print("  Amazon に断られているので、雑誌の検索は次回に", file=sys.stderr)
@@ -457,15 +459,25 @@ def collect_amazon(session: requests.Session, today, skip_asins: set[str], seen:
             picked += 1
             if c["asin"] in skip_asins or c["asin"] in seen:
                 continue
-            seen.append(c["asin"])
             text = c["title"]
             if not has_butsuzo_words(text):
                 time.sleep(SLEEP_AMAZON_MAGAZINE)
-                text = f"{c['title']} {amazon_description(session, c['asin'])}"
+                desc = amazon_description(session, c["asin"])
+                if desc is None:
+                    # 見られなかった号を「見た号」にすると二度と確かめないので、この誌ごと次回に回す
+                    print(f"  Amazon 雑誌検索: 商品ページを見られませんでした（{c['title'][:30]}）。今回はここまで",
+                          file=sys.stderr)
+                    _AMAZON_REFUSED[0] = True
+                    done.remove(name)
+                    break
+                text = f"{c['title']} {desc}"
+            seen.append(c["asin"])
+            new_issues += 1
             if has_butsuzo_words(text):
                 entries.append({"id": f"az-{c['asin']}", "magazine": name, "issue_label": label,
                                 "release_date": c["release_date"], "page": build_product_url(c["asin"]),
                                 "text": text, "amazon": c})
+    print(f"Amazon 雑誌検索: {len(names)} 誌のうち {len(done)} 誌を確認・初めて見た号 {new_issues} 件")
     # 次回の順番: 見られなかった誌を先に、見た誌を後ろに
     _AMAZON_ORDER[:] = [n for n in names if n not in done] + done
     _AMAZON_DONE[:] = done
