@@ -1,6 +1,285 @@
 {
-  "last_updated": "2026-12-19T14:01:39.628683+09:00",
+  "last_updated": "2026-12-19T14:12:08.688135+09:00",
   "items": [
+    {
+      "id": "dbfd8653b498",
+      "title": "吉備津神社（きびつじんじゃ） - 山陽新聞",
+      "url": "https://www.sanyonews.jp/photo/detail?article_id=176548&pid=6121467",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T14:12:07.576196+09:00",
+      "published_at": "2026-12-17T18:45:20+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "見出しのみで内容不明。仏像との関連が読み取れない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T14:14:27+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "f7a7d1d2ae19",
+      "title": "井笠鉄道表現した作品 仏絵画展で入選 大阪・豊中の画家井上さん描く - 山陽新聞",
+      "url": "https://www.sanyonews.jp/photo/detail?article_id=2035212&pid=6231796",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T14:12:05.407758+09:00",
+      "published_at": "2026-12-18T09:13:41+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 10,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "「仏絵画展」はフランス絵画展の誤変換的表記で、鉄道を描いた入選の話",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T14:14:27+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "a8cc1f2a3942",
+      "title": "石川・加賀市で住宅焼ける 81歳妻がのどの痛み訴え搬送 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3166001",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T14:12:04.359426+09:00",
+      "published_at": "2026-12-18T09:38:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mro/m_mro-3166001.jpg",
+      "description": "石川県加賀市で18日未明、住宅が焼ける火事があり、81歳の女性がのどの痛みを訴えて病院に運ばれました。18…",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 住宅火災の一般ニュースで仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-19T14:14:22+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "c23d61a9575a",
+      "title": "ぬいぐるみたちがお泊まり会、福島・桑折の国重要文化財「旧伊達郡役所」でほっこりイベント (福島民友新聞) - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/e21a8630dbd08c7160b241ab46a89d9490763cdf",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T14:12:02.996164+09:00",
+      "published_at": "2026-12-18T10:26:52+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00010011-minyu-000-1-view.jpg?exp=10800",
+      "description": "ぬいぐるみが福島県桑折町の国指定重要文化財「旧伊達郡役所」で”お泊まり”を楽しむ「ぬいぐるみのおとまりかい」が17日、3泊4日の日程で始まった。 お泊まりを通じ、子どもたちや保護者に歴史ある施設の魅",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "旧郡役所のぬいぐるみイベントで仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T14:14:27+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "a83355139ce9",
+      "title": "韮崎駅発着のウォーキングコース、2027年2月28日まで開催 - Dellows News",
+      "url": "https://news.dellows.jp/1741081/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T14:12:01.971630+09:00",
+      "published_at": "2026-12-18T10:30:02+09:00",
+      "image_url": "https://news.dellows.jp/wp-content/uploads/2026/12/1741081_1.jpg",
+      "description": "山梨県韮崎市で、JR東日本企画「駅からハイキング＆ウォーキングイベント」の韮崎駅発着コースが2027年2月28日（日）まで開催されている。約6.5kmのコースで、平和観音や映画『純愛上等！』、NHK連",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 12,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "ウォーキングイベントで平和観音は通過点にすぎない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T14:14:27+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "eaf2088a5d4b",
+      "title": "愛知 尾張地域の年末のごちそう！鶏のすきやき『ひきずり』 - NHK",
+      "url": "https://www.nhk.or.jp/nagoya/info/articles/310/083/23/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T14:12:01.087821+09:00",
+      "published_at": "2026-12-18T11:12:11+09:00",
+      "image_url": "https://www.nhk.or.jp/nagoya/info/articles/310/083/23/img/og.jpg",
+      "description": "【NHK】尾張地域では、鶏のすきやき「ひきずり」を年の瀬に味わう習慣がありました。そのおいしさと、ひきずりを使ったアレンジ料理の魅力を三輪洋雄アナウンサーがお伝えします。",
+      "search_query": "(寺宝 OR 仏師)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 郷土料理ひきずりの紹介で仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-19T14:14:22+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "f6dedbe67d6f",
+      "title": "年越しそばにも！ 日本屈指の門前町で味わう、ご当地グルメと門前そば【善光寺・新勝寺・延暦寺】 - おとなの週末Web",
+      "url": "https://otonano-shumatsu.com/articles/601793",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T14:12:00.777066+09:00",
+      "published_at": "2026-12-18T12:00:53+09:00",
+      "image_url": "https://otonano-shumatsu.com/wp-content/uploads/2026/12/1702d90a921613872adb56fae3b76306.jpg",
+      "description": "年末企画として、初詣に多くの人で賑わう神社仏閣のご当地グルメを特集しています。今回から2回にわたってご紹介するのは、お寺を中心に広がる門前町の代表的なグルメ、「門前そば」です。今年も残すところあとわずか。そろそろ「年越しそばはどこで食べようか」と、思案していらっしゃる方も多いのではないでしょうか。大晦日に食べるもよし、初詣で立ち寄るもよし。ぜひ、お気に入りの一杯を見つけてください。 第1回となる今日は、門前そばと「ご当地グルメ」を一緒に楽しめる3店に出没します。 いずれも日本屈指の門前町に店を構えるそば屋さんです。 どうぞご期待ください。",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 10,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "門前そばのグルメ記事で仏像に触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T14:14:27+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "dbe4a17ea05a",
+      "title": "江戸時代の浅間山噴火関連の「鎌原浅間焼け遺跡群」など４件、史跡指定へ…文化審議会が答申 - ライブドアニュース",
+      "url": "https://news.livedoor.com/article/detail/33095677/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T14:11:59.995637+09:00",
+      "published_at": "2026-12-18T18:00:00+09:00",
+      "image_url": "https://image.news.livedoor.com/newsimage/stf/8/1/81f97_1231_a757fb96_5207ca4c.jpg",
+      "description": "文化審議会は１８日、江戸時代の浅間山噴火に関連する「鎌原（かんばら）浅間焼け遺跡群」（群馬県嬬恋村）など４件を史跡に指定するよう文部科学相に答申した。",
+      "search_query": "\"勝常寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "浅間山噴火の遺跡の史跡指定で寺院・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T14:14:27+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "e88184e15ba0",
+      "title": "郡山市で乗用車と横断中の歩行者が衝突　87歳男性が右足骨折などの重傷　福島 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/fct/region/fct-2026121904738691",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T14:11:56.739057+09:00",
+      "published_at": "2026-12-19T11:51:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/fct/m_fct-2026121904738691.jpg",
+      "description": "12月18日午後3時2分ごろ、福島県郡山市安積町笹川の県道須賀川二本松線で、乗用車と道路を横断していた歩行…",
+      "search_query": "\"勝常寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 交通事故のニュースで仏教と全く関係ない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-19T14:14:22+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "a4446174fd23",
       "title": "YonYon@2026年末2500万円FIRE決定、40歳台終盤 (@spy666s9) on X - Howl.Link",
@@ -12696,130 +12975,6 @@
       }
     },
     {
-      "id": "f7eab1429233",
-      "title": "【横浜】DeNAと連携しこども病院訪問、三井寺眞も刺激「パワーあげられているんだと実感」 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/nikkansports/sports/f-sc-tp1-261218-202612170002316",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T13:12:06.695357+09:00",
-      "published_at": "2026-12-18T12:00:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/nikkansports/m_f-sc-tp1-261218-202612170002316.jpg",
-      "description": "J1横浜F・マリノスが、プロ野球の横浜DeNAベイスターズと競技の垣根を越えて連携し、病と闘う子どもたちと心…",
-      "search_query": "\"三井寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "サッカー選手の名前に三井寺が入っただけで無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T13:14:31+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "4927cc27faec",
-      "title": "【横浜】DeNAと連携しこども病院訪問、三井寺眞も刺激「パワーあげられているんだと実感」 - 日刊スポーツ",
-      "url": "https://www.nikkansports.com/soccer/photonews/photonews_nsInc_202612170002316-6.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T13:12:04.672165+09:00",
-      "published_at": "2026-12-18T12:00:00+09:00",
-      "image_url": "https://www.nikkansports.com/soccer/news/img/202612170002316-w1300_6.jpg",
-      "description": "J1横浜F・マリノスが、プロ野球の横浜DeNAベイスターズと競技の垣根を越えて連携し、病と闘う子どもたちと心を通わせた。GK朴一圭、FW宮市亮、MF山根陸、M… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com）",
-      "search_query": "\"三井寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": true,
-        "reason": "サッカー記事で無関係。重複でもある",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T13:14:31+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "c2b4c1915eee",
-      "title": "プレスリリース：［名古屋タカシマヤ］2千万円超からお値打ちな福袋まで幅広くご用意「2027 新春福袋」を販売（PR TIMES） - 毎日新聞",
-      "url": "https://mainichi.jp/articles/20261218/pr2/00m/020/322000c",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T13:12:03.121168+09:00",
-      "published_at": "2026-12-18T12:23:01+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "\"仁和寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 百貨店の福袋販売のプレスリリースで仏教関連なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-18T13:14:25+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "842dde05835b",
-      "title": "【名古屋タカシマヤ】2千万円超から...｜Release No.3141350｜eltha（エルザ） - eltha",
-      "url": "https://beauty.oricon.co.jp/pressrelease/3141350/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T13:12:01.863426+09:00",
-      "published_at": "2026-12-18T12:47:00+09:00",
-      "image_url": "https://prtimes.jp/img/47031/525/thumb/d47031-525-52fee9c9c848a6f14c76-11.jpg",
-      "description": "PRニュース｜Release No.3141350｜■会期：2027年1月3日（日）・４日（月）ジェイアール名古屋タカシマヤでは、2027年や干支・未の鳴き声「メェ〜」にかけた企画福袋をはじめ、最高額2,027万円のダイヤモンドルースから、新年に新調したい暮らし...",
-      "search_query": "特別公開 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 百貨店の福袋販売の宣伝記事で仏教関連なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-18T13:14:25+09:00",
-        "score_version": 11
-      }
-    },
-    {
       "id": "4a0c6d8d371e",
       "title": "いわき市 お知らせ｜いわき市労働福祉会館 食堂部分利活用事業者の募集について",
       "url": "https://www.city.iwaki.lg.jp/www/contents/1796188235391/index.html",
@@ -12872,161 +13027,6 @@
           "place": "高幡不動尊（東京都日野市）",
           "start_date": "2027-01-01",
           "end_date": "2027-01-07"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T12:15:46+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "20b9aae3a7f3",
-      "title": "武雄温泉で年末恒例の「すす払い」 国の重要文化財・楼門も1年の汚れ落とす【佐賀県】 - UQライフ",
-      "url": "https://portal.uqmobile.jp/detail/1/2/5/10475_5_r_20261216_1797391432113280",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T12:12:13.045730+09:00",
-      "published_at": "2026-12-16T12:21:00+09:00",
-      "image_url": "https://www.uqwimax.jp/common2/images/ogp.png",
-      "description": "UQ mobile（モバイル）の公式サイトです。UQ mobileの「UQ LiFE ダウンロードのご案内」のサポートページ。au 5G/4G LTEで快適に、eSIM対応もUQ mobile！",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "温泉の楼門のすす払いで仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T12:15:46+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "f854c767e8e0",
-      "title": "勝木、初の最優秀選手 日本陸連表彰式 - 大宮経済新聞",
-      "url": "https://omiya.keizai.biz/gpnews/1779951/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T12:12:10.030750+09:00",
-      "published_at": "2026-12-16T19:55:55+09:00",
-      "image_url": "https://images.keizai.biz/img/gp/m0094683958.jpg",
-      "description": "日本陸連の年間表彰式が１６日、東京都内で行われ、最優秀選手賞に当たる「アスリート・オブ・ザ・イヤー」に男子マラソン競歩で愛知・名古屋アジア大会金メダルの勝木隼人が初めて選ばれた。 【時事通信社】",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 陸上競技の表彰式で仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-18T12:15:40+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "a0e5b448bb20",
-      "title": "【海外マダム】ストライプのシャツ×黒のロングスカート！イエローの太いネックレスとベルトが映える季節ごとのコーデに反響 - LIMO | くらしとお金の経済メディア",
-      "url": "https://limo.media/articles/-/152600",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T12:12:09.184547+09:00",
-      "published_at": "2026-12-17T07:13:00+09:00",
-      "image_url": "https://img.limo.media/mw/41590a2e3f8e9ef39936d9942cb2f41388915.jpg?v=3&variant=ogp",
-      "description": "海外の@colleen_heidemannさんが披露する、ストライプのシャツで作る、イエローが映えるコーデを紹介！黒のロングスカートに太いイエローのネックレスとベルトを合わせ、季節ごとの装いまで楽しめる着こなし術を解説します。毎日の装いに取り入れやすいヒントもまとめています。さらに65歳以上の貯蓄と家計のリアルな事情についても解説。シニア世代の素敵な装いや老後資金に関心がある方必読の記事です。",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 海外ファッションと老後資金の記事で仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-18T12:15:40+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "d757aff59cf7",
-      "title": "漫談家の青空うれしさん死去、田原「観音まつり」名物司会 中畑清さんら駒大後輩も別れ惜しむ（東愛知新聞） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/55beee904ffceeb7a4ff3277b9b8f0d843a97c22",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T12:12:08.566416+09:00",
-      "published_at": "2026-12-17T08:00:09+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261217-00010000-hiaichi-000-1-view.jpg?exp=10800",
-      "description": "愛知県田原市福江町の潮音寺で毎夏開かれる「観音まつり」で、歌謡ショーやのど自慢大会などの進行役を長年務めた漫談家の青空うれしさんが今月7日、91歳で亡くなった。都内で14日に営まれた葬儀に参列した宮",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 10,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "漫談家の訃報で仏像の話ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T12:15:46+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "f874112c8c2b",
-      "title": "時遠 季沙 (@Xt65JJK9Cl46866) on X - Howl.Link",
-      "url": "https://t.co/DLhKl7QQZT",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T12:12:07.562679+09:00",
-      "published_at": "2026-12-17T22:01:54+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "SNSプロフィールのみで内容なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
         },
         "buddha_designation": false,
         "buddha_main": false,
