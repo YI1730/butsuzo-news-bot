@@ -1,6 +1,409 @@
 {
-  "last_updated": "2026-12-19T12:06:17.242374+09:00",
+  "last_updated": "2026-12-19T12:12:29.159991+09:00",
   "items": [
+    {
+      "id": "ce85561a69a4",
+      "title": "延暦寺｜2026.12.19 年末年始についてのご案内",
+      "url": "https://www.hieizan.or.jp/news/post-2315/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-19T12:12:29+09:00",
+      "published_at": "2026-12-19T12:12:29+09:00",
+      "image_url": "https://www.hieizan.or.jp/assets/img/ogp.jpg",
+      "description": "京都市と滋賀県大津市にまたがる天台宗総本山。「日本仏教の母」としての歴史と現在を紹介。",
+      "ai": {
+        "score": 20,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "年末年始の案内で展示や仏像の公開ではない。配信直後",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "b54e7dc0a75c",
+      "title": "岡山・西大寺観音院の門前にテイクアウト店　ライスバーガーなど販売 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/minkei/region/minkei-okayama1966",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:29.158421+09:00",
+      "published_at": "2026-12-17T19:15:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/minkei/m_minkei-okayama1966.jpg",
+      "description": "テイクアウト専門店「寺カフェ・五福のSANPOMICHI（サンポミチ）」（岡山市東区西大寺中3）が12月12日、西…",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 12,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "寺門前のテイクアウト店の話題で仏像に触れず無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "f87b101ccdcc",
+      "title": "テイクアウト専門店「寺カフェ・五福のSANPOMICHI」で提供するライスバーガー（サク旨エビカツバーガー） - 岡山経済新聞",
+      "url": "https://okayama.keizai.biz/photoflash/7750/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:28.195961+09:00",
+      "published_at": "2026-12-17T19:24:22+09:00",
+      "image_url": "https://images.keizai.biz/okayama_keizai/photonews/1797501971_b.jpg",
+      "description": "テイクアウト専門店「寺カフェ・五福のSANPOMICHI（サンポミチ）」（岡山市東区西大寺中3）が12月12日、西大寺観音院の西門前にオープンした。",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": true,
+        "reason": "門前の飲食店の話題で無関係。同内容の重複",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "5e1c95ef4ac0",
+      "title": "岡山・西大寺観音院の門前にテイクアウト店 ライスバーガーなど販売 - 岡山経済新聞",
+      "url": "https://okayama.keizai.biz/headline/1966/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:27.557377+09:00",
+      "published_at": "2026-12-17T19:24:22+09:00",
+      "image_url": "https://images.keizai.biz/okayama_keizai/headline/1797501903_photo.jpg",
+      "description": "テイクアウト専門店「寺カフェ・五福のSANPOMICHI（サンポミチ）」（岡山市東区西大寺中3）が12月12日、西大寺観音院の西門前にオープンした。",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": true,
+        "reason": "門前の飲食店の話題で無関係。同内容の重複",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "2b4708d07646",
+      "title": "年末回顧２０２６ 豊川市 豊川稲荷の御開帳に２４０万人 「大開帳」に向け課題も - www.chukei-news.co.jp",
+      "url": "https://www.chukei-news.co.jp/news/2026/12/18/OK0002612180601_02/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:26.871110+09:00",
+      "published_at": "2026-12-18T05:00:00+09:00",
+      "image_url": "https://www.chukei-news.co.jp/images/20261217_202837_24539.jpg",
+      "description": "豊川稲荷の御開帳が11月に特別行事として開催された。23日間で２４０万人が参拝に訪れ、事前に関係者",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 35,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "豊川稲荷の御開帳の年末回顧。開催は終了済みの事後報告",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "5444c4771acc",
+      "title": "文知摺観音・普門院で紅葉見頃 福島 | TBS NEWS DIG - TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/embed/3092008",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:25.739918+09:00",
+      "published_at": "2026-12-18T06:32:07+09:00",
+      "image_url": "https://newsdig.ismcdn.jp/mwimgs/6/c/1200w/img_6c22fd336f9d3dd9f9bbc7658366aa2d247003.jpg",
+      "description": "福島県福島市にある文知摺観音・普門院では17日、境内のモミジが色づき見頃を迎えています。【佐々木アナ】「窓の外に立つ真っ赤なモミジが日の光に照らされて床に映し出されています。この通称「床モミジ」を一目…",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "紅葉の見頃の話題で仏像に触れず。上限を大きく下回る",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "a952274642d8",
+      "title": "【海外マダム】キャメルのロングコート×黒のマフラー！ブラウンのハットと白×ワインレッドのバッグで楽しむコーデ - LIMO | くらしとお金の経済メディア",
+      "url": "https://limo.media/articles/-/152614",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:24.797954+09:00",
+      "published_at": "2026-12-18T09:04:00+09:00",
+      "image_url": "https://img.limo.media/mw/9d651763a8b7f855abd91bf6d342e487246753.jpg?v=3&variant=ogp",
+      "description": "海外の@gracemom52さんが披露する、キャメルのロングコートに黒のマフラーを重ねた秋の終わりのコーデを紹介！ブラウンのハットと黒いサングラスを合わせ、白とワインレッドのバッグで仕上げた着こなし術を解説します。毎日の装いに取り入れやすいヒントもまとめています。さらに65歳以上の貯蓄と家計のリアルな事情についても解説。シニア世代の素敵な装いや老後資金に関心がある方必読の記事です。",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ファッションコーデと家計記事で仏教・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-19T12:15:19+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "f8f9f7c5ca06",
+      "title": "大乗寺｜応挙と直弟子十二名の傑作を未来へ。第一弾：芦雪「猿の間」他（大乗寺 2026/11/16 公開） - クラウドファンディング - READYFOR",
+      "url": "https://readyfor.jp/projects/ohkyo",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:24.256074+09:00",
+      "published_at": "2026-12-18T21:49:05+09:00",
+      "image_url": "https://readyfor.jp/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjM2NTMxNSwicHVyIjoiYmxvYl9pZCJ9fQ==--0f09c44a446ed5b93841313b9e3bcf68439892f3/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpbGwiOls3MzYsNDE0XSwic2F2ZXIiOnsicXVhbGl0eSI6MTAwfX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--809954ebdd0c4d318d7f500d88793bbd84307db2/p175018-key-visual.png",
+      "description": "兵庫県大乗寺に伝わる円山応挙や長沢芦雪らの傑作・大乗寺客殿障壁画。立体曼荼羅を表す空間の保存に向けた高精細複製画制作へのご支援を。 - クラウドファンディング READYFOR",
+      "search_query": "特別公開 (寺 OR 仏)",
+      "ai": {
+        "score": 35,
+        "category": "その他の仏像関連",
+        "duplicate": false,
+        "reason": "障壁画複製のクラウドファンディング。仏像ではなく絵画が主",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "3f5455ebadd7",
+      "title": "95歳のおばあちゃんが孫と食べる昼食に“豚肉と卵の炒め物”を作ると…… 「ご飯が進みそうな昼食ですね」「昼食、お肉たっぷりでおいしそう！」 (LIMO) - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/972fff3249adfa311a37a8244125df8575ecca86",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:23.152846+09:00",
+      "published_at": "2026-12-19T08:32:55+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015028-toushin-000-1-view.jpg?exp=10800",
+      "description": "95歳のきのえおばあちゃんの日常を発信する@kinoe_playlandさんが投稿した「おばあちゃん特製の“豚肉と卵の炒め物”」の動画がYouTubeで注目を集めています。◆【写真】長寿おばあちゃん",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 高齢者の料理動画で仏像・寺院の話題は無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-19T12:15:19+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "52c6eb987de9",
+      "title": "愛らしい虎から大胆な屏風絵まで！ 約20年ぶりの大回顧展『円山応挙 リアルの先へ 空間革命』｜東京都江戸東京博物館 - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/9fdb48e6c6daf243c7986a39e88226bfccb5b97c?page=3",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:21.300742+09:00",
+      "published_at": "2026-12-19T09:20:13+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00010000-penonline-000-1-view.jpg?exp=10800",
+      "description": "江戸時代の絵師・円山応挙（1733～1795年）の約20年ぶりとなる大規模回顧展が、東京都江戸東京博物館で開催されている。対象を観察して描く「写生」で人々を魅了した応挙は、やがて絵画を一幅の画面から",
+      "search_query": "\"三十三間堂\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "円山応挙の絵画回顧展で仏教美術ではない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "1dbbef9b8965",
+      "title": "2千万円超からお値打ちな福袋まで幅広くご用意「2027 新春福袋」を販売【名古屋タカシマヤ】 - au Webポータル",
+      "url": "https://article.auone.jp/19ee50a6-2db1-4b40-97d5-365b71127a89",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:19.339294+09:00",
+      "published_at": "2026-12-19T11:34:41+09:00",
+      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/19/https___news_jp_i_1506847680624328770_w1280.webp",
+      "description": "ジェイアール名古屋タカシマヤでは、2027年や干支・未の鳴き声「メェ～」にかけた企画福袋をはじめ、最高額2,027万円のダイヤモンドルースから、新年に新調したい暮らしの定番アイテムをお値打ちにお求めい",
+      "search_query": "\"仁和寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 百貨店の福袋販売で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-19T12:15:19+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "203e77fd0866",
+      "title": "SOMPO美術館収蔵の《ひまわり》を3Dモデル化した映像作品公開へ - Dellows News",
+      "url": "https://news.dellows.jp/1751875/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:17.704327+09:00",
+      "published_at": "2026-12-19T11:59:36+09:00",
+      "image_url": "https://news.dellows.jp/wp-content/uploads/2026/12/1751875_1.jpg",
+      "description": "2026年12月19日(土)から2027年8月30日(月)まで、角川武蔵野ミュージアムでイマーシブ映像作品「ファン・ゴッホ ひまわりの情熱 ー 兄と僕と《ひまわり》の物語 ー」が公開される。制作を担当",
+      "search_query": "\"六波羅蜜寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 2,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "ゴッホの映像作品で仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "4c82ce202559",
+      "title": "重要文化財｢木村家住宅｣の隠居屋を一棟貸しの宿泊施設に 三好市東祖谷 古民家の暮らしを満喫 - 徳島新聞デジタル",
+      "url": "https://www.topics.or.jp/articles/-/1544880",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-19T12:12:15.709325+09:00",
+      "published_at": "2026-12-19T12:00:00+09:00",
+      "image_url": "https://tokushima.ismcdn.jp/mwimgs/d/f/1200wm/img_df532f476436a81209a4bce85b90fb0a151687.jpg",
+      "description": "三好市東祖谷釣井の重要文化財(重文)「木村家住宅」の隠居屋が、一棟貸し切りの宿泊施設「重文木村家」となり、国内外から観光客が訪れている。維持管理に多額の経費がかかる文化財建築を後世に残すため、収益の確保を目指して木村俊治さん(44)がオープンした...",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "民家の宿泊施設化で寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-19T12:15:26+09:00",
+        "score_version": 11
+      }
+    },
     {
       "title": "龍谷ミュージアム 企画展「トルファン文書の世界－出口常順コレクションと大谷探検隊－」（9月18日~11月21日）",
       "url": "https://museum.ryukoku.ac.jp/",
@@ -13184,378 +13587,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-18T10:16:49+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "2f59c242d350",
-      "title": "私自身の雪舟庭園を求めて : 視点の移動で立ち上がる庭の相貌 - Nippon.com",
-      "url": "https://www.nippon.com/ja/articles/-/57964",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T10:12:40.770353+09:00",
-      "published_at": "2026-12-17T06:00:00+09:00",
-      "image_url": "https://nippon.ismcdn.jp/mwimgs/f/d/1200wm/img_fdea7910ac29621a0eb2b68c335028df587843.jpg",
-      "description": "禅僧・雪舟が作ったと伝えられる庭に緊張と安らぎの波動を感じる人も少なくない。「場所と人との関係」を追い続ける写真家が捉えた雪舟庭園の姿とは…。",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 15,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "雪舟庭園の写真記事。庭園で仏像が出てこない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T10:16:49+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "0b8cdf8b5b89",
-      "title": "開館40周年 オルセー美術館 いまを生きる歓び【中編】 19世紀、芸術家たちは身近な「いま」 に歓びをすくい取った - 家庭画報",
-      "url": "https://www.kateigaho.com/culture/art/183717",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T10:12:39.606897+09:00",
-      "published_at": "2026-12-17T06:10:46+09:00",
-      "image_url": "https://images.www.kateigaho.com/media/article/183717/images/main_image_3e140cd2818cc392432b815bc440a63ac3893997.jpg",
-      "description": "〔特集〕開館40周年のオルセー美術館が日本に贈る いまを生きる歓び 陽光を受けて煌めくセーヌ河の川面に壮麗な姿を映すオルセー美術館。かつてパリ万博の折に造られた駅舎の遺構が、国家的なプロジェクトによって美術館に生まれ変わり40年という月日が...",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 西洋近代美術館の話で仏教美術と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-18T10:16:41+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "1f675311dd52",
-      "title": "〈東京富士美術館で開催中 This is SUEKI〉⑨ 重要文化財「脚付子持壺形須恵器」 - 聖教新聞",
-      "url": "https://www.seikyoonline.com/article/D9A3E5E65AD09E2E45E05154C1650B66",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T10:12:38.734959+09:00",
-      "published_at": "2026-12-18T05:21:32+09:00",
-      "image_url": "https://shimen.seikyoonline.com/image/S01/20261218/D9A3E5E65AD09E2E45E05154C1650B66/09D6225E411213A628D33E9B7653C650930EF8664F77BBDA3C1194500B773074_L.jpg",
-      "description": "「出雲型子持壺」と呼ばれる独特な須恵器で、7世紀に作られた。脚台部の装飾は透孔のみで、極めてシンプルな作りである。他の子持須恵器が器の体を保つのに対し、本作は…",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "須恵器の展示紹介で仏教美術ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T10:16:49+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "27f137b8db07",
-      "title": "綺麗な飾り包丁、丁寧に仕事された小肌、細かく刻んだ薬味。浅草で45年続く老舗寿司店のご主人が握る「色気のある寿司」 - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/e341d775680c816927f1fe5ce82f9610585ff0e7",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T10:12:36.620417+09:00",
-      "published_at": "2026-12-18T09:00:00+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261218-00015001-matomeshi-000-1-view.jpg?exp=10800",
-      "description": "全店実食調査！『おとなの週末』が自信を持っておすすめするお店をご紹介します。今回は、東京・浅草の寿司店『浅草観音裏 鮨 清司』です。 浅草観音裏には色気がある。そしてその一角に佇む『清司』の寿司にも",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "浅草の寿司店のグルメ記事で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T10:16:49+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "d7021d82066d",
-      "title": "ぬいぐるみたちがお泊まり、桑折・国重要文化財「旧伊達郡役所」でほっこり - UQライフ",
-      "url": "https://portal.uqmobile.jp/detail/1/2/5/10209_5_r_20261218_1797553417853197",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T10:12:34.364323+09:00",
-      "published_at": "2026-12-18T09:00:00+09:00",
-      "image_url": "https://www.uqwimax.jp/common2/images/ogp.png",
-      "description": "UQ mobile（モバイル）の公式サイトです。UQ mobileの「UQ LiFE ダウンロードのご案内」のサポートページ。au 5G/4G LTEで快適に、eSIM対応もUQ mobile！",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "旧郡役所のぬいぐるみ企画で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T10:16:49+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "48bd9efeb754",
-      "title": "ぬいぐるみたちがお泊まり、桑折・国重要文化財「旧伊達郡役所」でほっこり:イベント・レジャー - 福島民友新聞社",
-      "url": "https://www.minyu-net.com/news/detail/2026121809193758532",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T10:12:32.187108+09:00",
-      "published_at": "2026-12-18T09:00:00+09:00",
-      "image_url": "https://www.minyu-net.com/common/news/2026121809193758532_0.jpg",
-      "description": "ぬいぐるみが桑折町の国指定重要文化財「旧伊達郡役所」で&rdquo;お泊まり&rdquo;を楽しむ「ぬいぐるみのおとまりかい」が１７日、３泊４日の日程で始まった。 お泊ま…",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": true,
-        "reason": "旧郡役所のぬいぐるみ企画で無関係・重複",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T10:16:49+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "066c953d8428",
-      "title": "🎴黄金旅程🀄 (@carkun7) on X - Howl.Link",
-      "url": "https://t.co/fhCLdtC4RB",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T09:12:13.885502+09:00",
-      "published_at": "2026-12-16T12:33:27+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 仏像・寺院と無関係の個人アカウント記事で判断材料が少ない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-18T09:14:40+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "fbbe52558017",
-      "title": "【星野リゾート】2027年の干支「未（ひつじ）」にちなんだユニークな滞在を全国9施設で展開｜雪の中に浮かぶ「未ねぶた」 - ニコニコニュース",
-      "url": "https://news.nicovideo.jp/watch/nw20136592",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T09:12:10.637979+09:00",
-      "published_at": "2026-12-16T22:21:54+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "\"東寺\" 京都 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 星野リゾートの干支イベント、仏像や寺院の話題がない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-18T09:14:40+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "054f0e20b1f1",
-      "title": "公衆電話、｢災害時の手段に｣ 市内の防災拠点に900台超 - タウンニュース",
-      "url": "https://www.townnews.co.jp/0110/2026/12/17/866151.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T09:12:09.287572+09:00",
-      "published_at": "2026-12-17T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0110/images/a001497521_05.jpg",
-      "description": "１８９０年に横浜・東京間で電話が開通したことを記念する、12月16日の「電話創業の日」。かつて地域に点在していた「公衆電話」は携帯電話の普及で減少し続けているが、災害時...",
-      "search_query": "\"金沢文庫\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 公衆電話と防災の話で仏教関連の要素がない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-18T09:14:40+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "5a82d7ae69c0",
-      "title": "横浜ビー・コルセアーズ スタンプラリー開催中 - タウンニュース",
-      "url": "https://www.townnews.co.jp/0110/2026/12/17/866147.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T09:12:07.193347+09:00",
-      "published_at": "2026-12-17T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0110/images/a001497551_53.jpg",
-      "description": "プロバスケットボールＢプレミアの横浜ビー・コルセアーズは12月27日（日）まで、横浜市中区を中心とした施設や商店街を巡る「ｍｉｎｎａｔｏ ＹＯＫＯＨＡＭＡ スタンプラリ...",
-      "search_query": "\"称名寺\" (金沢区 OR 金沢文庫 OR 横浜) (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: プロバスケットボールのスタンプラリーで仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-18T09:14:40+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "d80acfc991d1",
-      "title": "「金沢八景の自然と史跡を守る会」で事務局長を務める 丸茂 信行さん 金沢区平潟町在住 82歳 - タウンニュース",
-      "url": "https://www.townnews.co.jp/0110/2026/12/17/866149.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T09:12:06.333166+09:00",
-      "published_at": "2026-12-17T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0110/images/a001498545_01.jpg",
-      "description": "地域の緑と歴史つなぐ ○…１９８４年に発足した「金沢八景の自然と史跡を守る会」で、長年にわたり事務局長として活動を支えてきた。地域の歴史的景観と自然環境を次世代へつなぐ活...",
-      "search_query": "\"称名寺\" (金沢区 OR 金沢文庫 OR 横浜) (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "人物紹介で仏像に触れず、史跡保存会の話題のみ",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T09:14:43+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "33da1113e179",
-      "title": "天皇ご一家 三の丸尚蔵館を訪問 重要文化財「萬国絵図屏風」などご覧に - ABEMA",
-      "url": "https://abema.tv/video/episode/89-42_s0_p555257",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-18T09:12:05.315135+09:00",
-      "published_at": "2026-12-17T18:57:48+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 10,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "皇室の訪問と屏風で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-18T09:14:43+09:00",
         "score_version": 11
       }
     },
@@ -29394,36 +29425,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "収蔵品検索システムのページで、仏像の公開情報ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-17T07:14:27+09:00",
-        "score_version": 8
-      }
-    },
-    {
-      "id": "45fb94a7d852",
-      "title": "東京国立博物館｜동양관과 호류지보물관의 레스토랑은 새 단장을 위해 휴업 중입니다. 올해 여름부터 가을에 걸쳐 순차적으로 다시 문을 열 예정입니다.",
-      "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=124&lang=ko",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-17T07:11:43+09:00",
-      "published_at": "2026-11-17T07:11:43+09:00",
-      "image_url": "https://www.tnm.jp/jp/exhibition/images/tmp/ogp/TNM_ogp.jpg",
-      "description": "방문 안내 시설 안내 레스토랑, 카페",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "レストラン休業の案内で仏像と無関係",
         "event": {
           "event_name": "",
           "place": "",
