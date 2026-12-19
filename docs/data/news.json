@@ -1,6 +1,101 @@
 {
-  "last_updated": "2026-12-20T04:49:16.266050+09:00",
+  "last_updated": "2026-12-20T05:11:56.387210+09:00",
   "items": [
+    {
+      "id": "a65b8eaa899f",
+      "title": "NHKエンタープライズが、壮大なスケールのイマーシブ映像作品「ファン・ゴッホ ひまわりの情熱」を制作！！ - ニコニコニュース",
+      "url": "https://news.nicovideo.jp/watch/nw20148447?news_ref=watch_20_nw20039043",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-20T05:11:53.753234+09:00",
+      "published_at": "2026-12-19T01:15:24+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "\"六波羅蜜寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ゴッホの絵画を扱うイマーシブ映像で仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-20T05:14:47+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "42f458dcd3f5",
+      "title": "福島・湯川村の勝常寺旧境内が国指定史跡に　寺院の変遷を示す - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/asahi_region/nation/asahi_region-ASVDL3RS8VDLUGTB00HM",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-20T05:11:53.471407+09:00",
+      "published_at": "2026-12-19T10:00:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/asahi_region/m_asahi_region-ASVDL3RS8VDLUGTB00HM.jpg",
+      "description": "国の文化審議会は18日、福島県湯川村の勝常寺旧境内を国指定の史跡にするよう文部科学相に答申した。答申…",
+      "search_query": "\"勝常寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 66,
+        "category": "発見・研究・新指定",
+        "duplicate": false,
+        "reason": "優先寺院の勝常寺だが史跡指定で仏像ではない。寺院関連の指定として中程度。durable",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-20T05:14:50+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "de2809558c7a",
+      "title": "ＴＨＥ国宝ミステリー【豊臣兄弟から激動の幕末まで】 - www.tv-tokyo.co.jp",
+      "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/29374_202612272100.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-20T05:11:50.842065+09:00",
+      "published_at": "2026-12-20T02:05:16+09:00",
+      "image_url": "https://www.bs-tvtokyo.co.jp/txcms/media/pg/L/8a/df/cab28282a72a2051e41ba0c5c966.png",
+      "description": "ＴＨＥ国宝ミステリー【豊臣兄弟から激動の幕末まで】(ＢＳテレ東、2026/12/27 21:00 OA)の番組情報ページ | テレ東・ＢＳテレ東 7ch(公式)",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 25,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "国宝を扱うテレビ番組情報で、仏像との関係が不明。放送は12/27",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-20T05:14:50+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "8e0b15d66239",
       "title": "【横浜FM】DeNAと連携し「こども医療センター」訪問。天野純、宮市亮、朴一圭、山根陸、三井寺眞が入院中・通院中の子どもたちと交流 - ライブドアニュース",
@@ -12523,100 +12618,6 @@
         "score_version": 11,
         "page_checked": true,
         "page_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "ba718c7f3826",
-      "title": "INIシュウ・フェンファン、辞めたいこと告白「自炊すればいいと思いつつ…」 - 朝日新聞",
-      "url": "https://www.asahi.com/and/entertainment/17145169",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-19T03:12:04.520495+09:00",
-      "published_at": "2026-12-18T16:30:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: アイドルの生活トークで仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-19T03:16:37+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "f2264afc0afc",
-      "title": "「大切な人などに手紙を出すきっかけになれば」高知県内唯一の国宝が初のオリジナル切手 大豊町の『豊楽寺・薬師堂』 | TBS NEWS DIG - TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/embed/3126328",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-19T02:12:07.665312+09:00",
-      "published_at": "2026-12-17T20:28:24+09:00",
-      "image_url": "https://newsdig.ismcdn.jp/mwimgs/e/3/1200w/img_e354b058bda0655e7c170c26e2137ada184120.jpg",
-      "description": "高知県内唯一の国宝、大豊町の豊楽寺薬師堂などを題材にした切手が、初めて作られました。四国最古の建造物で、県内唯一の国宝、大豊町の豊楽寺・薬師堂です。平安時代の1151年に建立されました。また、薬師堂の中…",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 50,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "薬師堂の切手化で建物中心。仏像の詳細は薄く上限内。配信29時間で鮮度は durable",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-19T02:14:37+09:00",
-        "score_version": 11,
-        "page_checked": true
-      }
-    },
-    {
-      "id": "c8e4dc74afe7",
-      "title": "愛らしい虎から大胆な屏風絵まで！ 約20年ぶりの大回顧展『円山応挙 リアルの先へ 空間革命』｜東京都江戸東京博物館 - Pen Online",
-      "url": "https://www.pen-online.jp/article/022925.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-19T02:12:04.761008+09:00",
-      "published_at": "2026-12-18T16:28:44+09:00",
-      "image_url": "https://www.pen-online.jp/assets_c/2026/12/d2eb3f37e0117ad6dabc236a34792b50495714a6-thumb-800x450---149224.jpeg",
-      "description": "『山水図屏風』 安永2年（1773） 三井記念美術館 展示期間：11月28日〜12月24日江戸時代の絵師・円山応挙（1733～1795年）の約20年ぶりとなる大規模回顧展が、東京都江戸東京博物館で開催...",
-      "search_query": "\"三十三間堂\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 15,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "円山応挙の絵画回顧展で仏教美術が主役ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-19T02:14:37+09:00",
-        "score_version": 11
       }
     },
     {
