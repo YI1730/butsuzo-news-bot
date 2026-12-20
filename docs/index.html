@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月21日 04:18<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月21日 05:11<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -13413,9 +13413,10 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・923件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・924件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.47news.jp/15401335.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">厚労省の働きやすい職場奨励賞 特養国見の里に賞状伝達 - 47NEWS</a><span class="block text-[11px] text-gray-400">12-21・介護施設の表彰記事で仏像・寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://okayama.keizai.biz/gpnews/1780049/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">安倍元首相の銅像建立 台湾 - 岡山経済新聞</a><span class="block text-[11px] text-gray-400">12-21・政治家の銅像建立の話で、仏像・寺院・仏教美術と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://okayama.keizai.biz/gpnews/1780048/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">駒大、目標は３位以内 - 岡山経済新聞</a><span class="block text-[11px] text-gray-400">12-21・駅伝の記事で仏像・寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://hongkong.keizai.biz/gpnews/1780023/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">首脳会談に臨む米韓首脳 - 香港経済新聞</a><span class="block text-[11px] text-gray-400">12-21・米韓首脳会談の政治記事で仏教関連なし</span></li>
@@ -32712,7 +32713,7 @@ Domary 笑う仏像、8cm樹脂弥勒フィギュア</p>
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-21T04:18:14.443027+09:00';
+    const PAGE_UPDATED = '2026-12-21T05:11:59.632702+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
