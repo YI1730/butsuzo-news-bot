@@ -1,6 +1,132 @@
 {
-  "last_updated": "2026-12-21T07:12:09.024642+09:00",
+  "last_updated": "2026-12-21T08:12:20.719219+09:00",
   "items": [
+    {
+      "id": "11d23c195ff3",
+      "title": "天狼星 (@tenrousei1969) on X - Howl.link",
+      "url": "https://t.co/PBsK8IIIkD",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T08:12:20.718282+09:00",
+      "published_at": "2026-12-19T08:47:20+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "X投稿のページで内容不明。仏像との関連が読み取れない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T08:15:12+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "02ece024f8ed",
+      "title": "🎴黄金旅程🀄 (@carkun7) on X - Howl.link",
+      "url": "https://t.co/TqQyoXyAiZ",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T08:12:19.490305+09:00",
+      "published_at": "2026-12-19T09:19:33+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "X投稿のページで内容不明。仏像との関連が読み取れない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T08:15:12+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "4407fb8699c6",
+      "title": "（フロントランナー）橋本昌人さん 「涙を流せば、人間不信が洗い流せるかも」 - 朝日新聞",
+      "url": "https://www.asahi.com/sp/articles/DA3S16611260.html?iref=sp_gold_latest_n",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T08:12:17.662224+09:00",
+      "published_at": "2026-12-20T05:00:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 人物インタビュー記事で仏像・寺院の話題が見当たらない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-21T08:15:08+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "e9a24be6fb9e",
+      "title": "『ゴジラ-0.0』キングギドラの西元祐貴による墨絵新作を豊川稲荷で公開 - 千葉テレビ放送株式会社",
+      "url": "https://www.chiba-tv.com/plus/detail/2026122338952",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T08:12:08.399028+09:00",
+      "published_at": "2026-12-20T07:43:03+09:00",
+      "image_url": "https://img.jp.ekkowassets.com/c_limit,w_360,f_auto,q_auto:eco/ch/images/1507146824996127972/origin_1.jpg",
+      "description": "豊川稲荷は、72年ぶりの御開帳を記念した映画『ゴジラ-0.0』とのコラボ企画として、12月19日から... （シアターテイメントNEWS）（チバテレ+プラス）",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 50,
+        "category": "その他の仏像関連",
+        "duplicate": false,
+        "reason": "72年ぶり御開帳記念の映画コラボ墨絵公開。仏像主役でなく絵が主題。24時間経過",
+        "event": {
+          "event_name": "ゴジラ-0.0 キングギドラ墨絵新作公開（豊川稲荷 72年ぶり御開帳記念）",
+          "place": "豊川稲荷",
+          "start_date": "2026-12-19",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T08:15:12+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-20"
+      }
+    },
     {
       "id": "6275757ca1f2",
       "title": "あびんぢゃらく (@AbhainnDeargsan) on X - Howl.link",
@@ -12513,130 +12639,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-19T19:46:55+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "d6e893e38c17",
-      "title": "西国第七番 岡寺 (@okadera3307) on X - Howl.Link",
-      "url": "https://t.co/6c90TkH3LM",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-19T19:44:23.829723+09:00",
-      "published_at": "2026-12-18T09:17:10+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 15,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "岡寺のX投稿ページで本文なし。内容不明で45時間経過",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-19T19:46:55+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "30395ff5cc9a",
-      "title": "AIで旅行計画『AVA Travel（アバトラベル）』、冬休みの旅の計画に。「車なしで行く旅先ランキング」ベスト7を発表 - イザ！",
-      "url": "https://www.iza.ne.jp/pressrelease/prtimes/6CBA5LN7OFJ5NMZO5DEEUDVL7U/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-19T19:44:23.691282+09:00",
-      "published_at": "2026-12-18T11:00:00+09:00",
-      "image_url": "https://www.iza.ne.jp/common/images/ogp_default_iza.png",
-      "description": "『AIで旅行計画『AVA Travel（アバトラベル）』、冬休みの旅の計画に。「車なしで行く旅先ランキング」ベスト7を発表』の記事ページです。",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: AI旅行計画サービスの宣伝で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-19T19:46:47+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "3e618d47ae57",
-      "title": "ドラマ『神の宝珠』ヤビョルチョ隊長が最後の戦いを宣言 - www.famtimes.co.kr",
-      "url": "https://www.famtimes.co.kr/ja/news/articleView.html?idxno=707059",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-19T19:44:21.972459+09:00",
-      "published_at": "2026-12-18T11:59:56+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 韓国ドラマ『神の宝珠』の記事で仏教美術とは無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-19T19:46:47+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "625be60e8be7",
-      "title": "【横浜】DeNAと連携しこども病院訪問、三井寺眞も刺激「パワーあげられているんだと実感」 - 日刊スポーツ",
-      "url": "https://www.nikkansports.com/soccer/photonews/photonews_nsInc_202612170002316-0.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-19T19:44:21.733161+09:00",
-      "published_at": "2026-12-18T12:00:00+09:00",
-      "image_url": "https://www.nikkansports.com/soccer/news/img/202612170002316-w1300_0.jpg",
-      "description": "J1横浜F・マリノスが、プロ野球の横浜DeNAベイスターズと競技の垣根を越えて連携し、病と闘う子どもたちと心を通わせた。GK朴一圭、FW宮市亮、MF山根陸、M… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com）",
-      "search_query": "\"三井寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: サッカーと野球の連携記事で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-19T19:46:47+09:00",
         "score_version": 11
       }
     },
