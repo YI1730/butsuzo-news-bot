@@ -1,6 +1,269 @@
 {
-  "last_updated": "2026-12-21T13:12:13.509528+09:00",
+  "last_updated": "2026-12-21T14:12:00.783664+09:00",
   "items": [
+    {
+      "id": "3eb88b72cce9",
+      "title": "敦賀市 お知らせ｜【人道の港 敦賀ムゼウム】企画展 Today, I Lost My Home －想像していなかった今…",
+      "url": "https://www.city.tsuruga.lg.jp/page/22570.html",
+      "source": "official_site",
+      "site_kind": "gov",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-21T14:12:01+09:00",
+      "published_at": "2026-12-21T14:12:01+09:00",
+      "image_url": "https://www.city.tsuruga.lg.jp/img/ogimage.png",
+      "description": "【人道の港 敦賀ムゼウム】企画展 Today, I Lost My Home －想像していなかった今日を生きる－",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "人道・難民関連の企画展で仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T14:15:33+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "0c661546e78d",
+      "title": "会津若松市 お知らせ｜会津若松市の文化財ガイドブックを作成しました",
+      "url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2026121600033/",
+      "source": "official_site",
+      "site_kind": "gov",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-21T14:12:01+09:00",
+      "published_at": "2026-12-21T14:12:01+09:00",
+      "image_url": "",
+      "description": "北会津村と河東町を編入合併した際に作成した「会津若松市の文化財ガイドブック」の掲載データが古くなったことから、公益財団法人弓田八平会津歴史文化保護財団の助成を受け、令和8年に新たな「会津若松市の文化財ガイドブック」を作成しま...",
+      "ai": {
+        "score": 25,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "文化財ガイドブック作成の案内で仏像の話が見えない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T14:15:33+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "b6c412e26aec",
+      "title": "新庄トオル🇹🇭ToruShinjo (@shinjotoru) on X - Howl.link",
+      "url": "https://t.co/iHRY9fDUx9",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T14:12:00.782293+09:00",
+      "published_at": "2026-12-19T18:24:16+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 新庄トオル個人のXアカウントで仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-21T14:15:27+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "7999551eae5a",
+      "title": "川崎が快勝 Ｊリーグ - 香港経済新聞",
+      "url": "https://hongkong.keizai.biz/gpnews/1780033/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T14:12:00.649498+09:00",
+      "published_at": "2026-12-19T21:05:42+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094730146.jpg",
+      "description": "川崎―柏。後半、ゴールを決める川崎の脇坂（左）。川崎が４―０で快勝した＝１９日、神奈川・ＵｖａｎｃｅとどろきスタジアムｂｙＦｕｊｉｔｓｕ 【時事通信社】",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: Jリーグのサッカー記事で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-21T14:15:27+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "21cfdf9e408b",
+      "title": "「本当にびっくり」約1000年前！平安時代の木造地蔵菩薩像 広島市重要文化財に指定 禅宗時代の本尊か 阿弥陀如来像にかわった後も大切に受け継がれる | RCC NEWS | 広島ニュース | RCC中国放送 (2ページ) - TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/rcc/3169005?page=2",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T14:11:57.896715+09:00",
+      "published_at": "2026-12-20T19:11:00+09:00",
+      "image_url": "https://newsdig.ismcdn.jp/mwimgs/f/2/1200w/img_f21e176cb8aef3ad8d27514bfff305dd605336.jpg",
+      "description": "広島市内の寺院に安置されている木造の「地蔵菩薩像」が18日、広島市の重要文化財に新たに指定されました。像が造られたのは約1000年前の平安時代とみられています。◇ ◇ ◇明法寺 橘智行 住職（74） 「… (2ページ)",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 50,
+        "category": "発見・研究・新指定",
+        "duplicate": true,
+        "reason": "配信済みの広島市指定の地蔵菩薩像と同じ出来事で重複",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": true,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T14:15:33+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "68b33662301a",
+      "title": "幻の春画「稚児草紙」初公開 京都・福田美術館 - 静岡新聞DIGITAL",
+      "url": "https://news.at-s.com/article/2124490",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T14:11:52.626079+09:00",
+      "published_at": "2026-12-21T12:59:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "\"醍醐寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "春画の初公開で仏像とは無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T14:15:33+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "085de40433e5",
+      "title": "東京国立博物館で「国宝 三井寺のすべて」が開催。三井寺の秘仏が一挙公開 - 美術手帖",
+      "url": "https://bijutsutecho.com/magazine/news/exhibition/33321",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T14:11:51.202087+09:00",
+      "published_at": "2026-12-21T13:24:05+09:00",
+      "image_url": "https://bt.imgix.net/magazine/33321/main/1794362764326_821b1c76c2dd111436569cf7c6c0ac41.jpg?v=25&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+      "description": "東京・上野の東京国立博物館 平成館で、智証大師諡号1100年記念 特別展「国宝 三井寺のすべて」が開催される。会期は2027年4月20日〜6月13日。",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 88,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "東博の大型特別展の第一報。三井寺の秘仏公開で優先寺院、先の予定でも抑えない",
+        "event": {
+          "event_name": "智証大師諡号1100年記念 特別展「国宝 三井寺のすべて」",
+          "place": "東京国立博物館 平成館（東京都台東区）",
+          "start_date": "2027-04-20",
+          "end_date": "2027-06-13"
+        },
+        "buddha_designation": false,
+        "buddha_main": true,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T14:15:33+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-21",
+        "official_url": "",
+        "official_image": "",
+        "post_text": "三井寺の寺宝が、約20年ぶりの大規模展として上野に。2027年4月20日から6月13日まで、東京国立博物館 平成館で開かれるそう。十一面観音菩薩立像も並ぶ予定で、今から楽しみ。",
+        "post_attempts": 1,
+        "post_format": 7,
+        "notified": true
+      }
+    },
+    {
+      "id": "292834c2a91e",
+      "title": "飯沼観音で「銚子大仏 垢落とし厄落とし」 新年に向けて大仏と心清める｜銚子経済新聞 - Howl.link",
+      "url": "https://t.co/kobXytyrZo",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T14:11:49.311900+09:00",
+      "published_at": "2026-12-21T13:34:48+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 70,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "銚子大仏の垢落とし行事。年末の近い行事で第一報、詳細日不明",
+        "event": {
+          "event_name": "銚子大仏 垢落とし厄落とし",
+          "place": "飯沼観音（千葉県銚子市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T14:15:33+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "post_text": "",
+        "post_attempts": 1,
+        "post_format": 7,
+        "notified": true
+      }
+    },
     {
       "id": "b0e00432d8f7",
       "title": "東大寺｜大晦日～1/4 リモート参拝（ニコニコ動画ライブ）",
@@ -12796,192 +13059,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-12-20T01:14:39+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "38c38f55bc94",
-      "title": "黒いレザーブルゾンの海外マダム→同じ黒パンツのまま白シャツに替えると…… 変わる印象に「とてもエレガント」「いつもエレガントでシック」 (LIMO) - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/62c83c00d4bea2f41c38daae3ea8de5e0a9b3a81",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T01:11:56.606887+09:00",
-      "published_at": "2026-12-19T19:19:00+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015143-toushin-000-1-view.jpg?exp=10800",
-      "description": "ファッションを発信する@susirejanoさんが投稿した「黒いレザーブルゾンと黒いパンツのコーデ」の写真が、黒のコーディネートで注目を集めています。◆【写真】黒のレザーブルゾン×黒いパンツのコーデ",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: ファッション記事で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-20T01:14:39+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "e38d2ffcd950",
-      "title": "木像まで磔にする徹底ぶり…豊臣秀吉はなぜ長年にわたって重用した千利休を死に追いやったのか(渡邊大門)へのコメント - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/profile/expert/comments/cfcf3bd8-da43-4b00-8d16-0a9f1bb5aeed",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T00:53:14.174703+09:00",
-      "published_at": "2026-12-19T18:30:35+09:00",
-      "image_url": "https://s.yimg.jp/images/news-web/versions/20261218-3e2fddb/all/images/ogp_user_commentPerma.jpg",
-      "description": "木像まで磔にする徹底ぶり…豊臣秀吉はなぜ長年にわたって重用した千利休を死に追いやったのか(渡邊大門)へのコメント",
-      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
-      "ai": {
-        "score": 22,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "千利休と秀吉の歴史コラムへのコメント欄。木像は利休像で仏像の話題ではなく、仏像リンク向きでない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T00:55:47+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "1de6c3aa17c3",
-      "title": "狭い場所でも扉を開閉しやすい！前後観音扉を採用した放熱性に優れた19インチサーバーラックを発売 - Infoseek",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000006252_000011495/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T00:12:21.195824+09:00",
-      "published_at": "2026-12-18T00:40:00+09:00",
-      "image_url": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
-      "description": "[画像1:https://prcdn.freetls.fastly.net/release_image/11495",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "サーバーラックの観音扉の商品宣伝で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T00:15:50+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "ef059fb3c770",
-      "title": "観音マルシェが２０日に開催１０周年 井原・大江地区の住民が運営 - 47NEWS",
-      "url": "https://www.47news.jp/15400365.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T00:12:19.165197+09:00",
-      "published_at": "2026-12-18T20:47:16+09:00",
-      "image_url": "https://img.cf.47news.jp/public/photo/953c2ff727ca41feb784366498446ca8/photo.jpg",
-      "description": "井原市の大江まちづくり協議会が、地元の嫁いらず観音院（同市大江町）で定期開催している「観音マルシェ」が２０日、１０周年を迎える。新型コロナウイルス禍や運営スタッフの高齢化などにも直面したが、地域のに ...",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 15,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "観音院のマルシェ10周年で仏像に触れず。当日開催だが対象外",
-        "event": {
-          "event_name": "観音マルシェ10周年",
-          "place": "嫁いらず観音院（岡山県井原市）",
-          "start_date": "2026-12-20",
-          "end_date": "2026-12-20"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "breaking",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T00:15:50+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "c626b81c75fc",
-      "title": "【宏亞食品 FY2026 Q3 決算説明会】台湾の宏亞食品、前三季は黒字転換 EPS 0.26台湾ドル、観音工場の1.6億台湾ドル処分益の計上時期は未定 - BigGo ファイナンス",
-      "url": "https://finance.biggo.jp/news/TW_1236.TW_2026-12-18",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T00:12:17.969374+09:00",
-      "published_at": "2026-12-18T22:04:00+09:00",
-      "image_url": "https://img.biggo.com/-prEFYaUsyHPU1Rl5a7cNaV8b9uVZdk5XPPuz7VTzKE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2Vhcm5pbmdzX2NhcmQvMjAyNi0xMi9UV18xMjM2LlRXXzIwMjYtMTItMThfMTc5NzU5OTM0MS53ZWJw.jpg",
-      "description": "台湾の宏亞食品（1236.TW）は12月18日、決算説明会を開催し、2026年前三季（1〜9月）の財務成果を公表した。累計売上高は14.46億台湾ドル（約70億円）で前年同期…",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "台湾企業の決算で観音は工場の地名。仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T00:15:50+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "8e61530b4a34",
-      "title": "戸塚祥太、「極愛2」ヒロイン・紺野彩夏の秘密を暴露「休憩中、足を高く上げて眠っていて」 - 朝日新聞",
-      "url": "https://www.asahi.com/and/entertainment/17146345",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T00:12:16.950784+09:00",
-      "published_at": "2026-12-18T22:20:50+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 芸能記事で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-20T00:15:47+09:00",
         "score_version": 11
       }
     },
@@ -29435,66 +29512,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-11-17T22:16:10+09:00",
-        "score_version": 8
-      }
-    },
-    {
-      "id": "bfba36c40aeb",
-      "title": "鯖江市 お知らせ｜重要文化財「旧瓜生家住宅」の保存修理工事について",
-      "url": "https://www.city.sabae.fukui.jp/kosodate_kyoiku/manabenoyakata/oshirase/uryuuke-repair.html",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-17T21:12:13+09:00",
-      "published_at": "2026-11-17T21:12:13+09:00",
-      "image_url": "https://www.city.sabae.fukui.jp/images/ogp.png",
-      "description": "「めがねのまちさばえ」福井県鯖江市の公式ホームページです。鯖江市は、国内シェア96%の日本随一の眼鏡フレームの聖地です。",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "旧瓜生家住宅は民家の修理で寺院・仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-17T21:16:11+09:00",
-        "score_version": 8
-      }
-    },
-    {
-      "id": "ce183f93ea5a",
-      "title": "奈良市 お知らせ｜奈良ビジネスリスト（ビジネスマッチング展示会×合同就職説明会）",
-      "url": "https://www.nara-cci.or.jp/r/businesslist.2026",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-17T20:12:01+09:00",
-      "published_at": "2026-11-17T20:12:01+09:00",
-      "image_url": "",
-      "description": "※現在、iPhoneでご覧いただいている方で画面中央でスクロールすると画像のみ動く現象がおきております。 右側のスクロールバーよりスクロールしていただくと下まで確認することができます。 現在原因を調査中です。ご迷惑をおかけして大変申し訳ございません。",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "ビジネス展示会・就職説明会の案内で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-17T20:15:53+09:00",
         "score_version": 8
       }
     },
