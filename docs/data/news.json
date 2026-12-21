@@ -1,6 +1,163 @@
 {
-  "last_updated": "2026-12-22T03:07:27.424308+09:00",
+  "last_updated": "2026-12-22T03:12:11.725795+09:00",
   "items": [
+    {
+      "id": "0cbe85f646c7",
+      "title": "震災遺構、防災訴え１０年 - 香港経済新聞",
+      "url": "https://hongkong.keizai.biz/gpnews/1780052/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-22T03:12:11.723247+09:00",
+      "published_at": "2026-12-20T17:45:43+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094741304.jpg",
+      "description": "東日本大震災の津波で児童ら８４人が犠牲となった震災遺構「大川小学校」（宮城県石巻市）で、遺族が防災の大切さを訴える活動が１０年を迎えた。写真は、語り部活動をする佐藤敏郎さん（右）と鈴木典行さん＝２０日 【時事通信社】",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 震災遺構の防災活動で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-22T03:14:30+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "eb91d530af36",
+      "title": "若冲の重文と新発見の絵巻が共演 佐野市立吉沢美術館の企画展「若冲がやってきた！」－NEWS - www.tochigi-tv.jp",
+      "url": "https://www.tochigi-tv.jp/news2/page.php?id=297030",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-22T03:12:07.277201+09:00",
+      "published_at": "2026-12-21T11:02:48+09:00",
+      "image_url": "https://www.tochigi-tv.jp/common/sysfile/news/ID00297030_img1.jpg",
+      "description": "生き物や植物を主な題材に江戸時代中期に活躍した絵師、伊藤若冲（いとうじゃくちゅう）の作品を一堂...",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 30,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "若冲の絵画展で仏像が主役でない。仏教美術とも言いにくく低め",
+        "event": {
+          "event_name": "若冲がやってきた！",
+          "place": "佐野市立吉沢美術館（栃木県佐野市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-22T03:14:33+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "c84852f81ed1",
+      "title": "東京国立博物館で「国宝 三井寺のすべて」が開催。三井寺の秘仏が一挙公開｜画像ギャラリー 10 / 12 - 美術手帖",
+      "url": "https://bijutsutecho.com/magazine/news/exhibition/33321/pictures/10",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-22T03:12:04.112081+09:00",
+      "published_at": "2026-12-21T17:24:15+09:00",
+      "image_url": "https://bt.imgix.net/magazine/33321/content/1794362979646_1e5d4ccde65ce0a0848d9c70bf8484bf.jpg?v=0&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+      "description": "国宝《智証大師坐像（中尊大師）》（平安時代・10世紀）滋賀・三井寺",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 55,
+        "category": "展覧会",
+        "duplicate": true,
+        "reason": "配信済みの「国宝 三井寺のすべて」と同じ出来事の画像ギャラリー記事で重複",
+        "event": {
+          "event_name": "国宝 三井寺のすべて",
+          "place": "東京国立博物館（東京都台東区）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": true,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-22T03:14:33+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "c3dd9c0a2ed7",
+      "title": "関西財界、中国副首相と面会 - 岡山経済新聞",
+      "url": "https://okayama.keizai.biz/gpnews/1780092/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-22T03:12:02.310750+09:00",
+      "published_at": "2026-12-21T20:05:20+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094757851.jpg",
+      "description": "関西経済連合会や大阪商工会議所などの代表団は２１日、中国の何立峰副首相と北京の人民大会堂で面会した。写真は中国の何氏（右）と面会する訪中団の共同団長で関西経済連合会の松本正義会長＝代表撮影 【時事通信社】",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 経済団体と中国副首相の面会で仏教要素なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-22T03:14:30+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "4f339f7f869c",
+      "title": "高市首相、政策アピールを指示 - 岡山経済新聞",
+      "url": "https://okayama.keizai.biz/gpnews/1780094/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-22T03:12:00.247003+09:00",
+      "published_at": "2026-12-21T21:08:40+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094758136.jpg",
+      "description": "高市早苗首相（自民党総裁）は２１日の党役員会で、燃料油や電気・ガス代の支援、食料品の消費税減税、日本成長戦略といった高市政権の政策をアピールするよう指示した。写真は首相官邸に入る高市首相＝同日 【時事通信社】",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 首相の政策アピールで仏教・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-22T03:14:30+09:00",
+        "score_version": 11
+      }
+    },
     {
       "title": "開運!なんでも鑑定団【総額億超え&超衝撃値祭り!年末年忘れ4時間SP】字デ多解（12月29日 火曜 17:55 テレ東）",
       "url": "https://bangumi.org/tv_events/AmfAQwIXsAM",
@@ -13052,161 +13209,6 @@
           "end_date": ""
         },
         "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T14:16:01+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "a9d010477627",
-      "title": "年末ジャンボ「幸運を手にして」 宝くじアンバサダー・池田さんPR - 47NEWS",
-      "url": "https://www.47news.jp/15400212.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T14:12:26.315566+09:00",
-      "published_at": "2026-12-18T19:00:00+09:00",
-      "image_url": "https://img.cf.47news.jp/public/photo/498e3399db35543988d81a7181b1a347/photo.jpg",
-      "description": "「宝くじ幸運アンバサダー」の池田彩菜さん（23）＝東京都＝が18日、佐賀市の佐賀新聞社を訪れ、発売中の「年末ジャンボ宝くじ」「年末ジャンボミニ」をPRした。1等・前後賞合わせてそれぞれ10億円、5千 ...",
-      "search_query": "\"勝常寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 宝くじのPR記事で仏像・寺院との関係なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-20T14:15:53+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "6b09c7dfb6d6",
-      "title": "旧奈良監獄がミュージアムに 独居房も...歴史を残す保存棟 国の重要文化財で特別体験 奈良市【いまダケッ】 - TVer",
-      "url": "https://tver.jp/episodes/ep4tk5y8be",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T14:12:22.985020+09:00",
-      "published_at": "2026-12-18T23:17:55+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "旧奈良監獄の話で寺院・仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T14:16:01+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "caf76272cb1a",
-      "title": "受賞者らを表彰 青少年健全育成推進町民大会 国見 - 47NEWS",
-      "url": "https://www.47news.jp/15401344.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T14:12:22.313153+09:00",
-      "published_at": "2026-12-19T05:54:00+09:00",
-      "image_url": "https://img.cf.47news.jp/public/photo/ec6615370c790496e5a5ca4e8894eee2/photo.jpg",
-      "description": "国見町青少年健全育成推進町民大会は１３日、町観月台文化センターで開かれた。 町青少年育成町民会議の主催で、会長の村上利通町長があいさつし、県と町の「家庭の日」作品コンクール受賞の国見小児童、県北 ...",
-      "search_query": "\"勝常寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 青少年健全育成大会の表彰で仏教関連話題なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-20T14:15:53+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "c42820af9bab",
-      "title": "京都・東本願寺の国指定重要文化財 大玄関にて、矢後直規 グラフィック展『Pangraphics』が開幕。11月8日まで無料公開中。 - 朝日新聞",
-      "url": "https://www.asahi.com/and/pressrelease/17018319",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T14:12:19.986367+09:00",
-      "published_at": "2026-12-19T07:58:16+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 30,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "東本願寺でのグラフィック展で仏像に触れない",
-        "event": {
-          "event_name": "矢後直規 グラフィック展『Pangraphics』",
-          "place": "東本願寺 大玄関（京都市下京区）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T14:16:01+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "bd0440b88aea",
-      "title": "「本当にびっくり」約1000年前 平安時代の木造地蔵菩薩像 広島市重要文化財に指定 禅宗時代の本尊か 阿弥陀如来像にかわった後も大切に受け継がれる - TBS NEWS DIG",
-      "url": "https://newsdig.tbs.co.jp/articles/-/3169005?display=1",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T14:12:11.880672+09:00",
-      "published_at": "2026-12-19T08:00:00+09:00",
-      "image_url": "",
-      "description": "DIG：掘り起こす、探求する、発見する。TBS系JNN28局のニュースサイト、「TBS NEWS DIG」は、国内外の取材網を生かし、いち速く正確な情報・動画と、より深い調査報道・より分かりやすい解説で、社会の関心に応えます。",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 30,
-        "category": "発見・研究・新指定",
-        "duplicate": true,
-        "reason": "配信済みの広島市重文指定と同一。重複",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": true,
         "buddha_main": false,
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
