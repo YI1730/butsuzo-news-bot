@@ -1,6 +1,287 @@
 {
-  "last_updated": "2026-12-21T14:28:06.423807+09:00",
+  "last_updated": "2026-12-21T15:12:13.672989+09:00",
   "items": [
+    {
+      "id": "30e289ca436e",
+      "title": "伊豆の国市 お知らせ｜伊豆中央道・修善寺道路、静浦バイパスに関する情報",
+      "url": "https://www.city.izunokuni.shizuoka.jp/kensetu/event/chuodosyuzenjidouro.html",
+      "source": "official_site",
+      "site_kind": "gov",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-21T15:12:13+09:00",
+      "published_at": "2026-12-21T15:12:13+09:00",
+      "image_url": "https://www.city.izunokuni.shizuoka.jp/shared/images/sns/logo.jpg",
+      "description": "伊豆中央道・修善寺道路、静浦バイパスに関する情報",
+      "ai": {
+        "score": 2,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "道路情報で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T15:15:44+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "cd24ddc988ef",
+      "title": "伊豆の国市 お知らせ｜令和8年度伊豆の国市文化財講演会「祈りのかたち 伊豆の仏像」",
+      "url": "https://www.city.izunokuni.shizuoka.jp/bunka_bunkazai/event/2026bunkazaikouenkai.html",
+      "source": "official_site",
+      "site_kind": "gov",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-21T15:12:13+09:00",
+      "published_at": "2026-12-21T15:12:13+09:00",
+      "image_url": "https://www.city.izunokuni.shizuoka.jp/shared/images/sns/logo.jpg",
+      "description": "伊豆の仏像に関する専門家による講演会",
+      "ai": {
+        "score": 62,
+        "category": "その他の仏像関連",
+        "duplicate": false,
+        "reason": "伊豆の仏像の講演会。公式一次情報だが講演で日程不明、関連イベント扱い",
+        "event": {
+          "event_name": "文化財講演会「祈りのかたち 伊豆の仏像」",
+          "place": "伊豆の国市（静岡県）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T15:15:44+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "9cee9e0d7423",
+      "title": "糸魚川大火から１０年 - 岡山経済新聞",
+      "url": "https://okayama.keizai.biz/gpnews/1780035/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T15:12:13.671308+09:00",
+      "published_at": "2026-12-19T22:01:29+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094730302.jpg",
+      "description": "新潟県糸魚川市で２０１６年、住宅や店舗など１４７棟を焼いた糸魚川大火から１０年となるのを前に、同市は１９日、防火対策を考えるシンポジウムを開いた。 【時事通信社】",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 糸魚川大火は防火対策の話で仏教・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-21T15:15:38+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "b8daee3a114e",
+      "title": "だるまの目入れ 願い込め 筑北・岩殿寺 住職、総代らが作業 - 市民タイムス",
+      "url": "https://www.shimintimes.co.jp/news/2026/12/post-17639/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T15:12:05.657789+09:00",
+      "published_at": "2026-12-21T04:51:20+09:00",
+      "image_url": "https://www.shimintimes.co.jp/wp-content/uploads/2026/12/岩殿寺.jpg?20250725",
+      "description": "松本・安曇野・塩尻・木曽 信州の地域紙",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 12,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "だるまの目入れで仏像に触れず低評価",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T15:15:44+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "c0111aa21616",
+      "title": "「西国三十三所」巡礼者気分に 寺院や本尊紹介 紀北町海山郷土資料館で企画展 - 伊勢新聞",
+      "url": "https://www.isenp.co.jp/2026/12/21/157897/%E3%80%8C%E8%A5%BF%E5%9B%BD%E4%B8%89%E5%8D%81%E4%B8%89%E6%89%80%E3%80%8D%E5%B7%A1%E7%A4%BC%E8%80%85%E6%B0%97%E5%88%86%E3%81%AB%E3%80%80%E5%AF%BA%E9%99%A2%E3%82%84%E6%9C%AC%E5%B0%8A%E7%B4%B9%E4%BB%8B/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T15:12:02.867942+09:00",
+      "published_at": "2026-12-21T10:02:46+09:00",
+      "image_url": "https://www.isenp.co.jp/wp-content/uploads/2026/12/8d8090a7d3663fa8da6972fbfd55ebd9.jpg",
+      "description": "【北牟婁郡】近畿６府県と岐阜県にまたがり、日本最古の巡礼路とされる「西国三十三所」を構成する札所の寺院や本尊を紹介する企画展が、紀北町中里の町海山郷土資料館で開 […続きを読む]",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 66,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "西国三十三所の本尊紹介の企画展。小規模で日程不明、仏像が主役か不明",
+        "event": {
+          "event_name": "西国三十三所 企画展",
+          "place": "紀北町海山郷土資料館（三重県紀北町）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T15:15:44+09:00",
+        "score_version": 11,
+        "page_checked": true,
+        "page_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "cd306e9664ee",
+      "title": "正月用の食材など並ぶ　京都・東寺で「終い弘法」 - Infoseek",
+      "url": "https://news.infoseek.co.jp/article/abcnews_64273/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T15:11:59.687072+09:00",
+      "published_at": "2026-12-21T12:13:36+09:00",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/abcnews/abcnews_64273_0-enlarge.jpg",
+      "description": "京都の東寺で、年末恒例の縁日「終い弘法」が開かれています。京都市南区の東寺では弘法大師・空海の月命日にあたる毎月２",
+      "search_query": "\"東寺\" 京都 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 25,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "東寺の縁日で仏像に触れず。本日夕方まで",
+        "event": {
+          "event_name": "終い弘法",
+          "place": "東寺（京都市南区）",
+          "start_date": "2026-12-21",
+          "end_date": "2026-12-21"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T15:15:44+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "7c41f89a7605",
+      "title": "京都・東寺で今年一年を締めくくる縁日「終い弘法」 約1200軒の露店が並び正月飾りなど買い求め きょう21日夕方まで - TBS NEWS DIG",
+      "url": "https://newsdig.tbs.co.jp/articles/mbs/3171290",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T15:11:57.831914+09:00",
+      "published_at": "2026-12-21T12:18:06+09:00",
+      "image_url": "https://newsdig.ismcdn.jp/mwimgs/3/d/1200w/img_3d0ece2f36708f18b998abb2fefad4e5176557.jpg",
+      "description": "京都の東寺では、今年一年を締めくくる縁日「終い弘法」が開かれています。東寺では毎月、弘法大師の月命日にあたる21日に「弘法市」が開かれていて、年内最後となる12月は「終い弘法」と呼ばれています。約1200軒…",
+      "search_query": "\"東寺\" 京都 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 5,
+        "category": "寺院の行事",
+        "duplicate": true,
+        "reason": "終い弘法の重複記事で仏像に触れず",
+        "event": {
+          "event_name": "終い弘法",
+          "place": "東寺（京都市南区）",
+          "start_date": "2026-12-21",
+          "end_date": "2026-12-21"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T15:15:44+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "089d1f7a563c",
+      "title": "京都・東寺で今年一年を締めくくる縁日「終い弘法」　約1200軒の露店が並び正月飾りなど買い求め　きょう21日夕方まで - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/mbs_news/region/mbs_news-3171290",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T15:11:55.428867+09:00",
+      "published_at": "2026-12-21T12:24:39+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/mbs_news/m_mbs_news-3171290.jpg",
+      "description": "京都の東寺では、今年一年を締めくくる縁日「終い弘法」が開かれています。東寺では毎月、弘法大師の月命日…",
+      "search_query": "\"東寺\" 京都 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 5,
+        "category": "寺院の行事",
+        "duplicate": true,
+        "reason": "終い弘法の重複記事で仏像に触れず",
+        "event": {
+          "event_name": "終い弘法",
+          "place": "東寺（京都市南区）",
+          "start_date": "2026-12-21",
+          "end_date": "2026-12-21"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T15:15:44+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "ddd7f96408a5",
+      "title": "井上尚弥、来年３月に世界戦 - 岡山経済新聞",
+      "url": "https://okayama.keizai.biz/gpnews/1780067/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T15:11:52.779695+09:00",
+      "published_at": "2026-12-21T13:02:41+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094752897.jpg",
+      "description": "プロボクシングの井上尚弥が、来年３月９日に東京ドームで世界ボクシング評議会（ＷＢＣ）フェザー級王者のブルース・キャリントン（米国）に挑戦することが決まり、２１日に主催者から発表された。 【時事通信社】",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 井上尚弥のボクシング世界戦で仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-21T15:15:38+09:00",
+        "score_version": 11
+      }
+    },
     {
       "id": "e38d2ffcd950",
       "title": "木像まで磔にする徹底ぶり…豊臣秀吉はなぜ長年にわたって重用した千利休を死に追いやったのか(渡邊大門)へのコメント - Yahoo!ニュース",
@@ -352,7 +633,7 @@
         "score_version": 11,
         "page_checked": true,
         "post_text": "",
-        "post_attempts": 2,
+        "post_attempts": 3,
         "post_format": 7,
         "notified": true
       }
@@ -12838,225 +13119,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-12-20T03:14:24+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "4284536229e5",
-      "title": "教科書の外を歩く！ガクテンソク奥田の歴史雑談#14 - TVer",
-      "url": "https://tver.jp/episodes/ep00um01wl",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T03:12:00.516107+09:00",
-      "published_at": "2026-12-20T01:43:57+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "\"円覚寺\" 鎌倉 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "歴史雑談のTV番組ページで仏像への言及なし。速報性も関係なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T03:14:27+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "bf7243ec97da",
-      "title": "(画像3/13) “顔面重要文化財”AKB48センター伊藤百花、美脚際立つミニスカオフショットに反響「スタイル抜群」「大人っぽさも可愛さもある」 - モデルプレス",
-      "url": "https://mdpr.jp/photo/detail/20822208",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T02:12:05.135101+09:00",
-      "published_at": "2026-12-18T09:27:20+09:00",
-      "image_url": "https://img-mdpr.freetls.fastly.net/article/HcMp/nm/HcMpxCPFMK_GYpmyshtVfYVO3zrrg2wnrvc6yjWQZn8.jpg",
-      "description": "AKB48の伊藤百花が12月12日、自身のInstagramを更新。ミニスカート姿のオフショットを公開した。(画像3/13)",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "「顔面重要文化財」は比喩でアイドル記事。仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T02:15:38+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "0cee2430cc01",
-      "title": "東大寺再建と岡山のつながり紹介 岡山シティミュージアムで企画展 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2039891?kw=:",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T02:12:01.713107+09:00",
-      "published_at": "2026-12-19T08:36:43+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/3/2/9/a/329aba327c18353cbf491c9c3e14290f_1.jpg",
-      "description": "東大寺（奈良市）の復興に尽力した僧・重源と臨済宗の開祖・栄西（岡山市出身）の業績をたどる企画展が、岡山シティミュージアム（北区駅元町）...",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 50,
-        "category": "展覧会",
-        "duplicate": true,
-        "reason": "配信済みの同一企画展の記事と重複。重源・栄西の業績展で仏像主役か不明",
-        "event": {
-          "event_name": "東大寺再建と岡山のつながり展",
-          "place": "岡山シティミュージアム（岡山市北区）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T02:15:38+09:00",
-        "score_version": 11,
-        "page_checked": true,
-        "page_date": "2026-12-19"
-      }
-    },
-    {
-      "id": "4684bb51c8a1",
-      "title": "井笠鉄道表現した作品 仏絵画展で入選 大阪・豊中の画家井上さん描く - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2035212?kw=43",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T02:11:59.183041+09:00",
-      "published_at": "2026-12-19T09:25:19+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/4/6/e/2/46e21fee26363a261db193b5f25c05c0_1.jpg",
-      "description": "大阪府豊中市の画家・井上晴雄さん（４９）の、在りし日の井笠鉄道を描いた作品「その音は今も聞こえている（Ｏｎ ｌ’ｅｎｔｅｎｄ ｅｎｃｏ...",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "仏はフランスの意で絵画展入選。仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T02:15:38+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "b3368bf75d00",
-      "title": "新庄トオル🇹🇭ToruShinjo (@shinjotoru) on X - Howl.link",
-      "url": "https://t.co/4qkqLGYi4j",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T02:11:55.581734+09:00",
-      "published_at": "2026-12-19T18:09:09+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 人物のXプロフィールで仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-20T02:15:35+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "be376aa22b8c",
-      "title": "エルサレム総大司教、ガザ訪問 - 香港経済新聞",
-      "url": "https://hongkong.keizai.biz/gpnews/1780010/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T01:12:11.441811+09:00",
-      "published_at": "2026-12-18T16:47:13+09:00",
-      "image_url": "https://images.keizai.biz/img/gp/m0094715721.jpg",
-      "description": "カトリック教会のピッツァバッラ・エルサレム総大司教（左）は１７日、パレスチナ自治区ガザを訪問した。クリスマスを前に、中心都市ガザ市などの小さなキリスト教区を訪れ、住民や聖職者らと会うのが目的という。 【AFP時事】",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: キリスト教の総大司教のガザ訪問で仏教・仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-20T01:14:39+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "344296c2eb30",
-      "title": "声優・薬師寺李有の初冠番組『薬師寺李有のリア活。』が2027年1月、ニコニコチャンネルプラスでスタート - 産経ニュース",
-      "url": "https://www.sankei.com/pressrelease/prtimes/7SQ7MIH7BZOLHMAN2E6KME3O44/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T01:12:08.145795+09:00",
-      "published_at": "2026-12-18T18:00:00+09:00",
-      "image_url": "https://www.sankei.com/resizer/v2/https%3A%2F%2Fdpgdieoe6npux.cloudfront.net%2Fprtimes%2FRMWDJMVIZFPJ3HD4PAGJLMBJ4Y?auth=08842bd946f6c26448de93d86f2aa45a172c0f30f315a182c5288ec6b61867fe&quality=50&smart=true&width=1200&height=675",
-      "description": "『声優・薬師寺李有の初冠番組『薬師寺李有のリア活。』が2027年1月、ニコニコチャンネルプラスでスタート』の記事ページです。",
-      "search_query": "\"薬師寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 「薬師寺」は声優の人名で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-20T01:14:39+09:00",
         "score_version": 11
       }
     },
@@ -29412,36 +29474,6 @@
       }
     },
     {
-      "id": "5188ec7449c5",
-      "title": "東福寺｜2026年11月18日 日曜坐禅会、常楽説法のご案内",
-      "url": "https://tofukuji.jp/news/%e6%97%a5%e6%9b%9c%e5%9d%90%e7%a6%85%e4%bc%9a%e3%80%81%e5%b8%b8%e6%a5%bd%e8%aa%ac%e6%b3%95%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85-4/",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-18T11:12:11+09:00",
-      "published_at": "2026-11-18T11:12:11+09:00",
-      "image_url": "",
-      "description": "【日曜坐禅会】 令和８年 12月 ／13日・ 20日・27日 令和9年 1月 ／ 10日・24日・31日 2月／7日・14日・21日・28日 11月1日～12月6日の間は坐禅 […]",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "坐禅会の案内で仏像に触れていない。速報性も関係なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-18T11:15:46+09:00",
-        "score_version": 8
-      }
-    },
-    {
       "id": "rem-3c6b76a51519-ending",
       "title": "長福寺（掛川）開創１３００年大祭 ２１日まで ４０年ぶり本尊御開帳 - 静岡新聞DIGITAL",
       "url": "https://news.at-s.com/article/2092405",
@@ -29481,36 +29513,6 @@
         "post_header": "【あすから開幕】",
         "post_format": 7,
         "notified": true
-      }
-    },
-    {
-      "id": "493bfd43b3a0",
-      "title": "九州国立博物館｜＃19 特別展「卑弥呼の鏡」",
-      "url": "https://www.youtube.com/watch?v=4dX0TFlu9go",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-17T22:12:32+09:00",
-      "published_at": "2026-11-17T22:12:32+09:00",
-      "image_url": "",
-      "description": "",
-      "ai": {
-        "score": 10,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "卑弥呼の鏡の特別展動画で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-17T22:16:10+09:00",
-        "score_version": 8
       }
     },
     {
