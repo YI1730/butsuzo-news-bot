@@ -1,6 +1,227 @@
 {
-  "last_updated": "2026-12-21T16:41:34.379856+09:00",
+  "last_updated": "2026-12-21T17:12:06.525058+09:00",
   "items": [
+    {
+      "id": "fb9ab12912ba",
+      "title": "中宮寺｜2026.12.21 お知らせ ～お知らせ～",
+      "url": "https://www.chuguji.jp/news/734/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-21T17:12:06+09:00",
+      "published_at": "2026-12-21T17:12:06+09:00",
+      "image_url": "",
+      "description": "2027年1月10日（日）寺内行事の為、午前中（9時～12時）は 閉門いたしますので拝観いただけません。",
+      "ai": {
+        "score": 30,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "閉門の案内で展示や仏像の中身と関係が薄い。公式新着だが低評価",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T17:16:33+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "af7543199cc1",
+      "title": "興福寺｜2026.12.21 令和９年 中金堂吉祥天倚像 御開帳",
+      "url": "https://www.kohfukuji.com/news/1658/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-21T17:12:06+09:00",
+      "published_at": "2026-12-21T17:12:06+09:00",
+      "image_url": "",
+      "description": "",
+      "ai": {
+        "score": 90,
+        "category": "秘仏・御開帳・特別公開",
+        "duplicate": false,
+        "reason": "興福寺公式の第一報。中金堂の吉祥天倚像の御開帳で優先寺院。日程は不明",
+        "event": {
+          "event_name": "中金堂吉祥天倚像 御開帳",
+          "place": "興福寺中金堂（奈良市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": true,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T17:16:33+09:00",
+        "score_version": 11,
+        "post_text": "令和9年、興福寺の中金堂で吉祥天倚像が御開帳されるそう。椅子に腰かけた姿の吉祥天さんに会える機会が、また巡ってくると思うと今から楽しみ。",
+        "post_attempts": 1,
+        "post_format": 7,
+        "notified": true
+      }
+    },
+    {
+      "id": "4a3ea184d45e",
+      "title": "興福寺｜2026.12.21 「除夜の鐘」について",
+      "url": "https://www.kohfukuji.com/news/1201/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-21T17:12:06+09:00",
+      "published_at": "2026-12-21T17:12:06+09:00",
+      "image_url": "",
+      "description": "",
+      "ai": {
+        "score": 25,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "除夜の鐘の案内で仏像に触れておらず優先度は低い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T17:16:33+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "bbc301fa9f01",
+      "title": "日大、アメフト最上位リーグ復帰 - 香港経済新聞",
+      "url": "https://hongkong.keizai.biz/gpnews/1780031/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T17:12:06.523738+09:00",
+      "published_at": "2026-12-19T21:25:43+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094728856.jpg",
+      "description": "アメリカンフットボールの関東大学リーグ１部で下位リーグに所属する日大の「有志の会」が１９日、最上位リーグ「トップ８」への来季昇格を決めた。写真は胴上げされる須永恭通監督＝東京・アミノバイタルフィールド 【時事通信社】",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: アメフト記事で仏教・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-21T17:16:28+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "0183f9ca823b",
+      "title": "埼玉が２連勝 ラグビー・リーグワン - 香港経済新聞",
+      "url": "https://hongkong.keizai.biz/gpnews/1780032/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T17:12:05.909234+09:00",
+      "published_at": "2026-12-19T21:29:06+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094730162.jpg",
+      "description": "ラグビーのＮＴＴリーグワンは１９日、東京・秩父宮ラグビー場などで１部第２節の２試合が行われ、埼玉が武蔵を３１―１９で下し、開幕２連勝とした。写真は後半、逆転トライを決める埼玉の谷山。 【時事通信社】",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ラグビーの試合結果で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-21T17:16:28+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "ddab5a560ede",
+      "title": "万富東大寺瓦窯跡でスタンプラリー　来年１月の東大寺サミットに合わせ - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/sanyo/region/sanyo-20261221111000",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T17:12:04.773076+09:00",
+      "published_at": "2026-12-21T11:10:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/sanyo/m_sanyo-20261221111000.jpg",
+      "description": "岡山市は、鎌倉時代の東大寺（奈良市）再建で瓦を供給した国史跡・万富東大寺瓦窯跡（岡山市東区瀬戸町万…",
+      "search_query": "\"東大寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 40,
+        "category": "寺院の行事",
+        "duplicate": true,
+        "reason": "東大寺再建の企画展と同系統で瓦窯跡のスタンプラリー。仏像でなく重複扱い",
+        "event": {
+          "event_name": "万富東大寺瓦窯跡スタンプラリー",
+          "place": "万富東大寺瓦窯跡（岡山市東区）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-21T17:16:33+09:00",
+        "score_version": 11
+      }
+    },
+    {
+      "id": "b4f3f7c7ac9e",
+      "title": "色鮮やかな電飾で幻想的に演出　玉野・深山イギリス庭園でイルミネーション - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/sanyo/region/sanyo-20261221140902",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-21T17:12:02.780103+09:00",
+      "published_at": "2026-12-21T14:09:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/sanyo/m_sanyo-20261221140902.jpg",
+      "description": "深山公園（玉野市田井）内の深山イギリス庭園では、イルミネーション「光のファンタジー２０２６ 〜星降…",
+      "search_query": "\"東大寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 公園のイルミネーションで仏像・寺院・仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-21T17:16:28+09:00",
+        "score_version": 11
+      }
+    },
     {
       "title": "石川県立歴史博物館 テーマ展「刀鍛冶が開いた真宗道場－将監家次と正賢寺－」（1月9日~3月7日）",
       "url": "https://ishikawa-rekihaku.jp/",
@@ -1451,7 +1672,7 @@
         "score_version": 11,
         "page_checked": true,
         "post_text": "",
-        "post_attempts": 4,
+        "post_attempts": 5,
         "post_format": 7,
         "notified": true
       }
@@ -12998,130 +13219,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-12-20T04:51:40+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "b90d09fd3538",
-      "title": "若き日の弘法大師・空海が歩いた奈良・吉野山から高野山への道を駆ける。「Kobo Trail 2027 ～弘法大師の道～」エントリー受付開始！ - PR TIMES",
-      "url": "https://prtimes.com/main/html/rd/p/000000692.000142065.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T04:12:16.371895+09:00",
-      "published_at": "2026-12-18T10:46:54+09:00",
-      "image_url": "https://prcdn.freetls.fastly.net/release_image/142065/692/142065-692-b6c7c5d825c202926e6fcadf7fba6ccb-1910x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "еҘҲиүҜзңҢгҒ®гғ—гғ¬гӮ№гғӘгғӘгғјгӮ№пјҲ2026е№ҙ12жңҲ18ж—Ҙ 10жҷӮ46еҲҶпјүиӢҘгҒҚж—ҘгҒ®ејҳжі•еӨ§её«гғ»з©әжө·гҒҢжӯ©гҒ„гҒҹеҘҲиүҜгғ»еҗүйҮҺеұұгҒӢгӮүй«ҳйҮҺеұұгҒёгҒ®йҒ“гӮ’й§ҶгҒ‘гӮӢгҖӮгҖҢKobo Trail 2027 пҪһејҳжі•еӨ§её«гҒ®йҒ“пҪһгҖҚгӮЁгғігғҲгғӘгғјеҸ—д»ҳй–Ӣе§ӢпјҒ",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "トレイルランのエントリー告知で仏像に触れず。配信41時間経過",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T04:16:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "8f3f718e3e5b",
-      "title": "【名古屋タカシマヤ】2千万円超からお値打ちな福袋まで幅広くご用意「2027 新春福袋」を販売 - PR TIMES",
-      "url": "https://prtimes.com/main/html/rd/p/000000525.000047031.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T04:12:14.001964+09:00",
-      "published_at": "2026-12-18T11:00:03+09:00",
-      "image_url": "https://prcdn.freetls.fastly.net/release_image/47031/525/47031-525-96acf1c18ffd0c43f2a5a8f84872f1ce-1344x753.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "株式会社 ジェイアール東海高島屋のプレスリリース（2026年12月18日 11時00分）【名古屋タカシマヤ】2千万円超からお値打ちな福袋まで幅広くご用意「2027 新春福袋」を販売",
-      "search_query": "特別公開 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 百貨店の福袋販売で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-20T04:16:07+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "572d5fb8e1ce",
-      "title": "学術会議「仏陀後期の記念碑システムを通じた感謝と恩返し」への論文投稿のご案内 - Vietnam.vn",
-      "url": "https://www.vietnam.vn/ja/thu-moi-viet-tham-luan-hoi-thao-khoa-hoc-tri-an-va-bao-an-qua-he-thong-bia-tuong-hau-phat",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T04:12:12.434951+09:00",
-      "published_at": "2026-12-18T14:51:51+09:00",
-      "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/18/1797569077697_web-5.png",
-      "description": "「後仏碑と仏像の体系を通じた感謝と恩返し」をテーマとしたこの学術会議は、碑文の内容を特定、体系化、解読し、後仏として崇拝されている人物の歴史的価値を判断し、ベトナム仏教文化における後仏崇拝の伝統の意味を明らかにすることを目的として開催された。",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 25,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "ベトナムの学術会議の論文募集で日本の読者向けでない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T04:16:11+09:00",
-        "score_version": 11
-      }
-    },
-    {
-      "id": "f2db2cef82cc",
-      "title": "東大寺再建と岡山のつながり紹介 岡山シティミュージアムで企画展 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2039891?kw=43",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-20T04:12:09.612129+09:00",
-      "published_at": "2026-12-19T08:16:00+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/3/2/9/a/329aba327c18353cbf491c9c3e14290f_1.jpg",
-      "description": "東大寺（奈良市）の復興に尽力した僧・重源と臨済宗の開祖・栄西（岡山市出身）の業績をたどる企画展が、岡山シティミュージアム（北区駅元町）...",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 30,
-        "category": "展覧会",
-        "duplicate": true,
-        "reason": "配信済みと同じ東大寺再建の企画展記事のため重複",
-        "event": {
-          "event_name": "東大寺再建と岡山のつながり展",
-          "place": "岡山シティミュージアム（岡山市北区）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-20T04:16:11+09:00",
         "score_version": 11
       }
     },
@@ -29379,102 +29476,6 @@
       "image_url": "",
       "id": "bd5448d1e910",
       "fetched_at": "2026-11-18T15:30:46.067528+09:00"
-    },
-    {
-      "id": "4bf1b7cec8bd",
-      "title": "奈良国立博物館｜2026年11月18日 トピックス NEW 特別陳列「久修園院の名宝（仮）」展覧会ページを公開しました",
-      "url": "https://www.narahaku.go.jp/news/20261118_16289/",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-18T14:12:07+09:00",
-      "published_at": "2026-11-18T14:12:07+09:00",
-      "image_url": "",
-      "description": "特別陳列「久修園院の名宝（仮）」",
-      "ai": {
-        "score": 72,
-        "category": "展覧会",
-        "duplicate": false,
-        "reason": "奈良博の特別陳列ページ公開の一次情報。詳細不明で日程も不明",
-        "event": {
-          "event_name": "特別陳列「久修園院の名宝（仮）」",
-          "place": "奈良国立博物館（奈良県奈良市）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-18T14:14:42+09:00",
-        "score_version": 8,
-        "official_url": "https://www.narahaku.go.jp/news/20261118_16289/",
-        "official_image": "",
-        "post_text": "奈良国立博物館で、特別陳列「久修園院の名宝（仮）」の展覧会ページが公開されたみたい。どんな名宝が並ぶのか、今から楽しみ。",
-        "post_attempts": 1,
-        "post_format": 7,
-        "notified": true
-      }
-    },
-    {
-      "id": "24377a84c8d3",
-      "title": "文化庁 報道発表｜令和11年度国民文化祭の開催地の内定について",
-      "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94464601.html",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-18T14:12:07+09:00",
-      "published_at": "2026-11-18T14:12:07+09:00",
-      "image_url": "https://www.bunka.go.jp/img/bunka_ogp.png",
-      "description": "令和11年度国民文化祭の開催地の内定について掲載しています。",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "国民文化祭の開催地内定で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-18T14:14:42+09:00",
-        "score_version": 8
-      }
-    },
-    {
-      "id": "48f6f41e0166",
-      "title": "文化庁 報道発表｜令和8年度地域文化功労者表彰被表彰者の決定",
-      "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94467301.html",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-18T14:12:07+09:00",
-      "published_at": "2026-11-18T14:12:07+09:00",
-      "image_url": "https://www.bunka.go.jp/img/bunka_ogp.png",
-      "description": "令和8年度地域文化功労者表彰被表彰者の決定",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "地域文化功労者表彰で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-18T14:14:42+09:00",
-        "score_version": 8
-      }
     },
     {
       "id": "rem-3c6b76a51519-ending",
