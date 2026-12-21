@@ -3083,24 +3083,22 @@
    "reminded": []
   },
   {
-   "id": "c2e9a1a633a7",
-   "event_name": "開館記念特別展「仏に籠める。－像内納入文書之世界－」前期12/19～1/17・後期1/23～3/22",
-   "place": "長岡京市まちなかミュージアムれきしる長岡京",
-   "place_key": "長岡京市まちなか",
+   "id": "1ea19d023655",
+   "event_name": "開館記念特別展「仏に、籠める。－像内納入…」",
+   "place": "れきしる長岡京（京都府長岡京市）",
+   "place_key": "れきしる長岡京",
    "start": "2026-12-19",
    "end": "2027-03-22",
    "category": "展覧会",
-   "source_url": "https://www.city.nagaokakyo.lg.jp/category/19-0-0-0-0-0-0-0-0-0.html",
-   "source_title": "長岡京市まちなかミュージアムれきしる長岡京 開館記念特別展「仏に籠める。－像内納入文書之世界－」前期12/19～1/17・後期1/23～3/22",
-   "source_score": 0,
-   "first_seen": "2026-11-05T10:32:27+09:00",
+   "source_url": "https://www.kyoto-np.co.jp/articles/-/1846254",
+   "source_title": "京都府長岡京市で地域の歴史に触れる新拠点オープン 「最古の一日造立仏」胎内文書を初公開 - 京都新聞デジタル",
+   "source_score": 84,
+   "first_seen": "2026-12-19T06:14:54+09:00",
    "reminded": [
-    "found"
+    "found",
+    "start"
    ],
-   "origin": "kanbutsu",
-   "remind": false,
-   "exhibit_score": 78,
-   "exhibit_reason": "像内納入文書で仏像が主役の開館記念展。地域の仏像で関心高い"
+   "news_candidate": true
   },
   {
    "id": "94b878064cc6",
@@ -3121,23 +3119,6 @@
    "remind": false,
    "exhibit_score": 78,
    "exhibit_reason": "開幕5日前の地域の古刹展。願成寺の仏像が見込まれる。展覧会情報は経過時間で減点なし"
-  },
-  {
-   "id": "1ea19d023655",
-   "event_name": "開館記念特別展「仏に、籠める。－像内納入…」",
-   "place": "れきしる長岡京（京都府長岡京市）",
-   "place_key": "れきしる長岡京",
-   "start": "2026-12-19",
-   "end": "",
-   "category": "展覧会",
-   "source_url": "https://www.kyoto-np.co.jp/articles/-/1846254",
-   "source_title": "京都府長岡京市で地域の歴史に触れる新拠点オープン 「最古の一日造立仏」胎内文書を初公開 - 京都新聞デジタル",
-   "source_score": 84,
-   "first_seen": "2026-12-19T06:14:54+09:00",
-   "reminded": [
-    "start"
-   ],
-   "news_candidate": true
   },
   {
    "id": "9212fe39a7fc",
@@ -3430,6 +3411,20 @@
    "news_candidate": true
   },
   {
+   "id": "7677f4db4be7",
+   "event_name": "日野七福神めぐり",
+   "place": "高幡不動尊（東京都日野市）",
+   "place_key": "高幡不動尊",
+   "start": "2027-01-01",
+   "end": "2027-01-07",
+   "category": "寺院の行事",
+   "source_url": "https://www.takahatafudoson.or.jp/?p=10722",
+   "source_title": "高幡不動尊｜2026.12.18 日野七福神めぐりのご案内",
+   "source_score": 38,
+   "first_seen": "2026-12-18T12:15:46+09:00",
+   "reminded": []
+  },
+  {
    "id": "d1bb80ca38d6",
    "event_name": "名品ギャラリー 1F-1 彫刻 仏像入門（平成知新館）",
    "place": "京都国立博物館（京都府京都市）",
@@ -3446,34 +3441,6 @@
    "remind": false,
    "exhibit_score": 62,
    "exhibit_reason": "常設の仏像入門展示。開幕は先で仏像が主役だが小規模のため中程度"
-  },
-  {
-   "id": "b2dd96767476",
-   "event_name": "宋時代へのあこがれ―中国と日本をつなぐ美の古典―",
-   "place": "東京国立博物館 東洋館（東京都台東区）",
-   "place_key": "東京国立博物館東",
-   "start": "2027-01-01",
-   "end": "2027-03-22",
-   "category": "展覧会",
-   "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2778",
-   "source_title": "東京国立博物館｜予告 宋時代へのあこがれ―中国と日本をつなぐ美の古典― 2027年1月1日（金）～2027年3月22…",
-   "source_score": 35,
-   "first_seen": "2026-12-17T11:15:11+09:00",
-   "reminded": []
-  },
-  {
-   "id": "7677f4db4be7",
-   "event_name": "日野七福神めぐり",
-   "place": "高幡不動尊（東京都日野市）",
-   "place_key": "高幡不動尊",
-   "start": "2027-01-01",
-   "end": "2027-01-07",
-   "category": "寺院の行事",
-   "source_url": "https://www.takahatafudoson.or.jp/?p=10722",
-   "source_title": "高幡不動尊｜2026.12.18 日野七福神めぐりのご案内",
-   "source_score": 38,
-   "first_seen": "2026-12-18T12:15:46+09:00",
-   "reminded": []
   },
   {
    "id": "3b5522847f48",
@@ -3820,6 +3787,20 @@
    "reminded": []
   },
   {
+   "id": "416baa2e12c1",
+   "event_name": "永尾まる 猫絵十兵衛にゃんまみれ展 in 三井寺",
+   "place": "総本山三井寺金堂（滋賀県大津市）",
+   "place_key": "総本山三井寺金堂",
+   "start": "2027-01-30",
+   "end": "2027-03-14",
+   "category": "展覧会",
+   "source_url": "https://collabo-cafe.com/events/collabo/nagao-maru-nekoe-juubee-nyanmamire-exhibition-miidera-2027/",
+   "source_title": "永尾まる 猫絵十兵衛にゃんまみれ展 in 三井寺 ’27年1月30日より開催! - コラボカフェ",
+   "source_score": 30,
+   "first_seen": "2026-12-20T19:15:11+09:00",
+   "reminded": []
+  },
+  {
    "id": "f3554bb42a99",
    "event_name": "根津美術館の仏像コレクション（企画展）",
    "place": "根津美術館（東京都港区）",
@@ -3838,20 +3819,6 @@
    "remind": false,
    "exhibit_score": 76,
    "exhibit_reason": "仏像コレクションが主役の企画展。開幕は先だが減点なし"
-  },
-  {
-   "id": "416baa2e12c1",
-   "event_name": "永尾まる 猫絵十兵衛にゃんまみれ展 in 三井寺",
-   "place": "総本山三井寺金堂（滋賀県大津市）",
-   "place_key": "総本山三井寺金堂",
-   "start": "2027-01-30",
-   "end": "2027-03-14",
-   "category": "展覧会",
-   "source_url": "https://collabo-cafe.com/events/collabo/nagao-maru-nekoe-juubee-nyanmamire-exhibition-miidera-2027/",
-   "source_title": "永尾まる 猫絵十兵衛にゃんまみれ展 in 三井寺 ’27年1月30日より開催! - コラボカフェ",
-   "source_score": 30,
-   "first_seen": "2026-12-20T19:15:11+09:00",
-   "reminded": []
   },
   {
    "id": "c871ff93f2e5",
@@ -4057,26 +4024,6 @@
    "news_candidate": true
   },
   {
-   "id": "ec11db7c03ec",
-   "event_name": "国宝 三井寺のすべて",
-   "place": "東京国立博物館（東京都）",
-   "place_key": "東京国立博物館",
-   "start": "2027-04-20",
-   "end": "2027-06-13",
-   "category": "展覧会",
-   "source_url": "https://www.museum.or.jp/event/127356",
-   "source_title": "特別展「国宝 三井寺のすべて」 東京国立博物館 | 東京都（2027年4月20日〜6月13日）",
-   "source_score": 50,
-   "first_seen": "2026-12-17T11:15:11+09:00",
-   "reminded": [
-    "found"
-   ],
-   "origin": "exhibition",
-   "remind": false,
-   "exhibit_score": 88,
-   "exhibit_reason": "東博の大型特別展。園城寺(三井寺)は優先寺院で国宝仏像も期待。先の予定でも減点なし"
-  },
-  {
    "id": "92d744c1e316",
    "event_name": "特別展「弘法大師空海―高野山の至宝と信仰のひろがり―」",
    "place": "九州国立博物館（福岡県太宰府市）",
@@ -4125,6 +4072,22 @@
    "reminded": []
   },
   {
+   "id": "662d6be11dcb",
+   "event_name": "シリーズ展 仏教の思想と文化 特集展示：アジアの万神殿（仮称）",
+   "place": "龍谷ミュージアム（京都府京都市）",
+   "place_key": "龍谷ミュージアム",
+   "start": "2027-07-10",
+   "end": "2027-08-15",
+   "category": "展覧会",
+   "source_url": "https://museum.ryukoku.ac.jp/exhibition/index.html",
+   "source_title": "龍谷ミュージアム（京都府京都市） シリーズ展 仏教の思想と文化 特集展示：アジアの万神殿（仮称）",
+   "source_score": 0,
+   "first_seen": "2026-12-21T09:33:01+09:00",
+   "reminded": [],
+   "origin": "museum",
+   "remind": false
+  },
+  {
    "id": "61dec5303d72",
    "event_name": "特別展「菅原道真」",
    "place": "東京国立博物館（東京都台東区）",
@@ -4160,5 +4123,5 @@
    "exhibit_reason": "泉涌寺の名宝を集めた東博の大型特別展。先の開幕でも減点せず、楊貴妃観音など仏像が期待される"
   }
  ],
- "last_updated": "2026-12-21T09:14:59+09:00"
+ "last_updated": "2026-12-21T09:33:13+09:00"
 }
