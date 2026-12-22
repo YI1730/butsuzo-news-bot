@@ -67,7 +67,9 @@ POST_FORMAT = 7
 #   9: 仏像が主役の公開・展示か（is_buddha_main）を答えさせ、公式サイトの第一報 × 優先寺院の下限（OFFICIAL_FIRST_FLOOR）を追加。
 #      会場（place）は公式の「場所」「会場」欄から取る
 #  10: 優先寺院の見直し（伏見稲荷を外し、国宝の仏像を持つ寺・関東近郊の寺を足す。一覧は config/priority_temples.json）
-SCORE_VERSION = 11
+#  12: 独自の情報源（監視サイトの新着・観仏三昧などの展覧会カレンダー）の公開・展示と寺院の行事を、
+#      仏像の有無に関わらず配信候補に上げる（own_topic と OWN_SOURCE_FLOORS）
+SCORE_VERSION = 12
 NEW_DESIGNATION_FLOOR = 85       # 仏像の新指定の下限点（配信から FLOOR_HOURS 時間以内・重複でない場合）
 NEW_DESIGNATION_FLOOR_HOURS = 72
 # 反応が特に高い寺院（config/priority_temples.json）。検索（post_news.py）・採点の加点（SCORE_SYSTEM）・下限点で同じ一覧を使う
@@ -89,6 +91,14 @@ OFFICIAL_FIRST_FLOOR = 90
 OFFICIAL_FIRST_FLOOR_HOURS = 72
 OFFICIAL_FIRST_CATEGORIES = {"秘仏・御開帳・特別公開", "展覧会"}
 OFFICIAL_FIRST_MIN_AI = 70       # AI の点（経過時間の減点前）がこれ未満なら持ち上げない（終了済み・仏像が脇役などの誤判定よけ）
+
+# 独自の情報源の下限点（2026-12-22 代表の指示）。Google ニュースの検索では拾えない一次情報は仏像リンクならではなので、
+# 仏像の有無に関わらず配信候補（70 点以上）に上げる。重複・終了済み・72 時間より前のものは持ち上げない
+OWN_SOURCES = {"official_site", "exhibit_calendar"}  # 監視サイトの新着、観仏三昧・館のページから入る展覧会カレンダー
+OWN_TOPICS = ["公開・展示", "寺院の行事", "対象外"]
+OWN_SOURCE_FLOORS = {"公開・展示": 80, "寺院の行事": 75}
+OWN_BUDDHA_MAIN_FLOOR = 85       # 公開・展示のうち仏像が主役のもの（優先寺院は OFFICIAL_FIRST_FLOOR の 90 点）
+OWN_SOURCE_FLOOR_HOURS = 72
 
 PWA_URL = "https://yi1730.github.io/butsuzo-news-bot/"
 TARGET_SOURCES = {"google_news", "official_site", "kaicho_info", "exhibition"}  # official_site は watch_sites.py
@@ -194,6 +204,7 @@ reason では、点数に速報性がどう効いたかにも触れてくださ�
   仏画・禅・寺宝・祭礼の美術の展覧会や特別陳列、出陳品一覧・展示替え・作品リストの公表、
   担当研究員のブログ・展覧会の解説記事（例: 東京国立博物館の大徳寺展のブログ、奈良国立博物館の
   「春日若宮おん祭の信仰と美術」の出陳品一覧）。仏像が含まれる・主役なら、上の基準でさらに高く
+- 寺院・神社の行事（法要・縁日・護摩・除夜の鐘・新年行事など）の案内は、仏像に触れていなくても 75〜80 点（上限 60 点の決まりより優先）
 - 営業案内、ショップ・グッズ、講座の募集、休館日、入館料・アクセスなど、展示の中身と関係のないものは低く評価してください
 - 終了した公開・展覧会の報告は、公式サイトでも上の「終了済み」の基準（60 点以下）による
 
@@ -205,6 +216,16 @@ reason では、点数に速報性がどう効いたかにも触れてくださ�
 - 仏教・寺社と関係のない展覧会（一般の絵画・茶道具・建築・現代美術などだけのもの）は 0〜39 点。
   仏画・禅・寺宝など仏教・神道の美術の展覧会は、仏像が主役でなくても 60〜75 点
 - 展覧会の関連講演会・グッズ・コラボ商品の告知は、展覧会そのものの情報ではないので 40 点まで
+
+# own_topic（「公式サイトの新着」と「展覧会の情報」の記事だけ。ほかの kind は必ず「対象外」）
+- 「公開・展示」: これから始まる・開催中の、秘仏の御開帳、仏像・寺宝・堂内の特別公開、展覧会・特別陳列・展示替え・出陳品の公表。
+  寺院・神社のサイトと、展覧会の情報は、仏像が出るかどうかを問わない。
+  博物館・美術館・自治体・観光協会のサイトは、仏教・神道・寺社・地域の文化財のどれかに関わるものだけ
+- 「寺院の行事」: 寺院・神社で、これから行われる・開催中の、一般の人が参拝・参加できる行事
+  （法要・縁日・護摩・除夜の鐘・修正会・新年行事・夜間拝観・巡礼の催しなど）。仏像に触れていなくてよい
+- 「対象外」: 終わった行事・展示の報告、休会・休館・閉門・拝観時間・交通・天候の案内、グッズ・授与品・御朱印だけの案内、
+  講座・講演会・体験の参加者募集、テレビ放送、人事・工事・寄付・申請の案内、サイトの常設の案内ページ、
+  寺社と関係のない市の催し。中身が題名から分からないものも「対象外」
 
 # 公開期間（カレンダー用）
 仏像の公開・開帳・展覧会など期間のある出来事なら、記事から次を抜き出してください。
@@ -248,10 +269,11 @@ SCORE_SCHEMA = {
                     "is_buddha_designation": {"type": "boolean"},
                     "is_buddha_main": {"type": "boolean"},
                     "freshness": {"type": "string", "enum": ["breaking", "durable"]},
+                    "own_topic": {"type": "string", "enum": OWN_TOPICS},
                 },
                 "required": ["id", "score", "category", "duplicate", "reason",
                              "event_name", "place", "start_date", "end_date", "is_buddha_designation", "is_buddha_main",
-                             "freshness"],
+                             "freshness", "own_topic"],
                 "additionalProperties": False,
             },
         }
@@ -557,6 +579,20 @@ def official_first_floor_applies(it: dict, r: dict, ai_score: int, hours: int | 
             and ai_score >= OFFICIAL_FIRST_MIN_AI and not (it.get("ai") or {}).get("stale"))
 
 
+def own_source_floor(it: dict, r: dict, hours: int | None) -> int:
+    """独自の情報源（監視サイトの新着・展覧会カレンダー）の公開・展示と寺院の行事の下限点。当てないときは 0。"""
+    if (it.get("source") not in OWN_SOURCES or r.get("duplicate") or (it.get("ai") or {}).get("stale")
+            or hours is None or hours > OWN_SOURCE_FLOOR_HOURS):
+        return 0
+    end = (r.get("end_date") or "").strip()
+    if end and end < datetime.now(JST).strftime("%Y-%m-%d"):
+        return 0   # 終わった公開・行事
+    topic = r.get("own_topic")
+    if topic == "公開・展示" and r.get("is_buddha_main"):
+        return OWN_BUDDHA_MAIN_FLOOR
+    return OWN_SOURCE_FLOORS.get(topic, 0)
+
+
 def hours_since(iso: str | None) -> int | None:
     """配信からの経過時間（時間単位、不明なら None）。"""
     try:
@@ -759,6 +795,7 @@ def score_items(client, usage: Usage, items: list[dict], recent_candidates: list
                 score = NEW_DESIGNATION_FLOOR  # AI の点数のぶれで、仏像の新指定が下がりすぎないようにする
             if score < OFFICIAL_FIRST_FLOOR and official_first_floor_applies(it, r, ai_score, hours):
                 score = OFFICIAL_FIRST_FLOOR   # 優先寺院の公式サイトの第一報は、上限 85 点の枠に埋もれさせない
+            score = max(score, own_source_floor(it, r, hours))   # 仏像リンクならではの一次情報を埋もれさせない
             if kept.get("stale"):
                 score = min(score, STALE_SCORE_CAP)  # 古い記事の再配信と分かっているものは、再採点でも低いまま
             it["ai"] = {
@@ -770,6 +807,7 @@ def score_items(client, usage: Usage, items: list[dict], recent_candidates: list
                 "event": {k: r[k].strip() for k in ("event_name", "place", "start_date", "end_date")},
                 "buddha_designation": bool(r.get("is_buddha_designation")),
                 "buddha_main": bool(r.get("is_buddha_main")),
+                "own_topic": r.get("own_topic", "対象外"),
                 "freshness": freshness,
                 "model": MODEL,
                 "scored_at": now,
