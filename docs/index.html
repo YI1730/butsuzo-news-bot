@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月22日 11:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月22日 11:54<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -244,7 +244,7 @@
         <button type="button" onclick="toggleSkip('085de40433e5')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="4cf934383d75" data-fetched="2026-12-22T10:12:07.324764+09:00" data-url="https://www.butuzou-world.com/column/miyazawa/20261222-2/">
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="4cf934383d75" data-fetched="2026-12-22T10:12:07.324764+09:00" data-url="https://www.butuzou-world.com/column/miyazawa/20261222-2/" data-skipped="1">
       <img src="https://www.butuzou-world.com/wp-content/uploads/2026/12/20b2704073d1cdc09a31cc953f89b1db.jpg" alt="" loading="lazy"
            class="w-full h-40 object-cover rounded-xl mb-3"
            onerror="this.style.display='none'">
@@ -418,7 +418,7 @@
         <button type="button" onclick="toggleSkip('b7b22617aaa8')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="e4ac3cc7c502" data-fetched="2026-12-22T05:12:11.493452+09:00" data-url="https://www.daily.co.jp/gossip/2026/12/22/0021160467.shtml">
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="e4ac3cc7c502" data-fetched="2026-12-22T05:12:11.493452+09:00" data-url="https://www.daily.co.jp/gossip/2026/12/22/0021160467.shtml" data-skipped="1">
       <img src="https://i.daily.jp/gossip/2026/12/22/Images/f_21160468.jpg" alt="" loading="lazy"
            class="w-full h-40 object-cover rounded-xl mb-3"
            onerror="this.style.display='none'">
@@ -34199,7 +34199,7 @@ rockible 阿如来 樹脂製 仏像 フィギュア 座像 彫刻 表情 手の�
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-22T11:12:48.793939+09:00';
+    const PAGE_UPDATED = '2026-12-22T11:54:50.900843+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
