@@ -1196,23 +1196,6 @@
    ]
   },
   {
-   "id": "63da4e7747ca",
-   "event_name": "足利 中央・北部地区 文化財特別公開",
-   "place": "栃木県足利市",
-   "place_key": "栃木県足利市",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://www.shimotsuke.co.jp/articles/-/1460344",
-   "source_title": "貴重な文化財３１カ所公開 - 下野新聞社",
-   "source_score": 84,
-   "first_seen": "2026-11-10T16:14:28+09:00",
-   "reminded": [
-    "start"
-   ],
-   "news_candidate": true
-  },
-  {
    "id": "f33a550d45ce",
    "event_name": "特別展「南武蔵の平安仏」関連講演会",
    "place": "横浜市歴史博物館（神奈川県横浜市）",
@@ -1228,40 +1211,6 @@
     "start",
     "ending"
    ]
-  },
-  {
-   "id": "d598ff78a190",
-   "event_name": "足利市 文化財特別公開",
-   "place": "足利市内（栃木県足利市）",
-   "place_key": "足利市内",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "category": "その他の仏像関連",
-   "source_url": "https://www.47news.jp/15240189.html",
-   "source_title": "足利市内の貴重な文化財を紹介 21、22日に特別公開 元首相ゆかりの品も - 47NEWS",
-   "source_score": 62,
-   "first_seen": "2026-11-16T21:16:17+09:00",
-   "reminded": [
-    "start"
-   ],
-   "news_candidate": true
-  },
-  {
-   "id": "2311a639b987",
-   "event_name": "足利の文化財特別公開2026",
-   "place": "足利市（栃木県）",
-   "place_key": "足利市",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://topics.smt.docomo.ne.jp/article/tokyo/region/tokyo-528632",
-   "source_title": "文化財を特別公開　足利 31カ所で仏像や歴史的建造物　21、22日　 - ｄメニューニュース",
-   "source_score": 78,
-   "first_seen": "2026-11-17T19:14:58+09:00",
-   "reminded": [
-    "start"
-   ],
-   "news_candidate": true
   },
   {
    "id": "5d621ee8f98f",
@@ -1314,20 +1263,6 @@
    ]
   },
   {
-   "id": "74e03273116b",
-   "event_name": "豊川稲荷 御開帳秋季大祭",
-   "place": "豊川稲荷（愛知県豊川市）",
-   "place_key": "豊川稲荷",
-   "start": "2026-11-21",
-   "end": "2026-11-22",
-   "category": "寺院の行事",
-   "source_url": "https://source.tonichi.net/news/8no51zosz8bzjfwt/",
-   "source_title": "豊川稲荷で御開帳秋季大祭始まる - 東日新聞",
-   "source_score": 55,
-   "first_seen": "2026-11-22T00:14:54+09:00",
-   "reminded": []
-  },
-  {
    "id": "80bb92f4d9f7",
    "event_name": "「開創1300年記念 特別御開帳」※11月21日・22日・23日・28日・29日",
    "place": "赤岩寺",
@@ -1342,23 +1277,6 @@
    "reminded": [],
    "origin": "kanbutsu",
    "remind": false
-  },
-  {
-   "id": "e1d7feae8537",
-   "event_name": "眞野寺 覆面千手観音御開帳 万灯会",
-   "place": "眞野寺（千葉県館山市）",
-   "place_key": "眞野寺",
-   "start": "2026-11-22",
-   "end": "",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://topics.smt.docomo.ne.jp/article/eventbank/region/eventbank-10654347",
-   "source_title": "真野寺　覆面千手観音御開帳　万灯会 - ｄメニューニュース",
-   "source_score": 78,
-   "first_seen": "2026-11-12T10:14:22+09:00",
-   "reminded": [
-    "start"
-   ],
-   "news_candidate": true
   },
   {
    "id": "6634e2c07030",
@@ -3830,6 +3748,21 @@
    "reminded": []
   },
   {
+   "id": "c4b8626a0890",
+   "event_name": "紀三井寺 初観音",
+   "place": "紀三井寺（和歌山市）",
+   "place_key": "紀三井寺",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "category": "寺院の行事",
+   "source_url": "https://topics.smt.docomo.ne.jp/article/eventbank/region/eventbank-10657837",
+   "source_title": "紀三井寺　初観音 - ｄメニューニュース",
+   "source_score": 72,
+   "first_seen": "2026-12-23T00:15:53+09:00",
+   "reminded": [],
+   "news_candidate": true
+  },
+  {
    "id": "d7bcbddc0ddb",
    "event_name": "特別展「源氏物語 王朝のかがやき」",
    "place": "東京国立博物館（東京都台東区）",
@@ -4314,5 +4247,5 @@
    "exhibit_reason": "泉涌寺の名宝を集めた東博の大型特別展。先の開幕でも減点せず、楊貴妃観音など仏像が期待される"
   }
  ],
- "last_updated": "2026-12-22T23:15:21+09:00"
+ "last_updated": "2026-12-23T00:15:53+09:00"
 }
