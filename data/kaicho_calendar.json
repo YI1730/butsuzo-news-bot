@@ -3095,9 +3095,9 @@
    "start": "2026-12-21",
    "end": "2026-12-21",
    "category": "寺院の行事",
-   "source_url": "https://www.fnn.jp/articles/-/1175509",
-   "source_title": "京都・東寺 「終い弘法」 ゆかり深い弘法大師・空海の命日にちなんで毎月21日に「縁日」 年内最後の12月は多くの人でにぎわう - FNNプライムオンライン",
-   "source_score": 42,
+   "source_url": "https://news.infoseek.co.jp/article/abcnews_64273/",
+   "source_title": "正月用の食材など並ぶ　京都・東寺で「終い弘法」 - Infoseek",
+   "source_score": 45,
    "first_seen": "2026-12-21T12:15:01+09:00",
    "reminded": []
   },
@@ -3257,11 +3257,12 @@
    "start": "2026-12-31",
    "end": "2027-01-01",
    "category": "寺院の行事",
-   "source_url": "https://www.todaiji.or.jp/ritual-261204/",
-   "source_title": "東大寺｜年末年始の行事・法要について（除夜の鐘・初詣・坊雑）",
-   "source_score": 50,
+   "source_url": "https://www.todaiji.or.jp/news-261221/",
+   "source_title": "東大寺｜大晦日～1/4 リモート参拝（ニコニコ動画ライブ）",
+   "source_score": 75,
    "first_seen": "2026-12-04T11:14:46+09:00",
-   "reminded": []
+   "reminded": [],
+   "news_candidate": true
   },
   {
    "id": "d5eda326d997",
@@ -3289,6 +3290,21 @@
    "source_title": "長谷寺｜令和９年 新年行事について",
    "source_score": 72,
    "first_seen": "2026-12-19T11:16:28+09:00",
+   "reminded": [],
+   "news_candidate": true
+  },
+  {
+   "id": "b9356a1eefc8",
+   "event_name": "興福寺 除夜の鐘",
+   "place": "興福寺（奈良市）",
+   "place_key": "興福寺",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "category": "寺院の行事",
+   "source_url": "https://www.kohfukuji.com/news/1201/",
+   "source_title": "興福寺｜2026.12.21 「除夜の鐘」について",
+   "source_score": 77,
+   "first_seen": "2026-12-22T12:58:19+09:00",
    "reminded": [],
    "news_candidate": true
   },
@@ -3550,7 +3566,7 @@
    "category": "展覧会",
    "source_url": "https://www.osaka-art-museum.jp/planned_exhibition/10443",
    "source_title": "大阪市立美術館｜開催予定 アジアの彫刻 2027.01.09～04.11 企画展示",
-   "source_score": 72,
+   "source_score": 85,
    "first_seen": "2026-12-21T13:14:45+09:00",
    "reminded": [],
    "news_candidate": true
@@ -3847,6 +3863,20 @@
    "reminded": []
   },
   {
+   "id": "eea2d0afaced",
+   "event_name": "AFK Resonance Exhibition",
+   "place": "東福寺禅堂（京都市東山区）",
+   "place_key": "東福寺禅堂",
+   "start": "2027-03-05",
+   "end": "2027-03-10",
+   "category": "展覧会",
+   "source_url": "https://niewmedia.com/news/2612afkresonance/",
+   "source_title": "東福寺の「禅堂」が初の展示会場に。『AFK Resonance Exhibition』京都で開催 - NiEW",
+   "source_score": 30,
+   "first_seen": "2026-12-22T12:58:19+09:00",
+   "reminded": []
+  },
+  {
    "id": "a400aa6f0100",
    "event_name": "善光寺御開帳 回向柱お披露目",
    "place": "善光寺（長野県長野市）",
@@ -4011,9 +4041,9 @@
    "start": "2027-04-20",
    "end": "2027-06-13",
    "category": "展覧会",
-   "source_url": "https://artexhibition.jp/topics/news/20261016-AEJ3020566/",
-   "source_title": "【記者発表】特別展「国宝 三井寺のすべて」東京国立博物館で2027年4月20日～6月13日開催 智証大師諡号1100年記念 - 美術展ナビ",
-   "source_score": 88,
+   "source_url": "https://bijutsutecho.com/magazine/news/exhibition/33321?page=2",
+   "source_title": "東京国立博物館で「国宝 三井寺のすべて」が開催。三井寺の秘仏が一挙公開｜Page 2 - 美術手帖",
+   "source_score": 90,
    "first_seen": "2026-10-16T20:59:55+09:00",
    "reminded": [
     "found"
@@ -4142,5 +4172,5 @@
    "exhibit_reason": "泉涌寺の名宝を集めた東博の大型特別展。先の開幕でも減点せず、楊貴妃観音など仏像が期待される"
   }
  ],
- "last_updated": "2026-12-22T12:15:53+09:00"
+ "last_updated": "2026-12-22T12:58:19+09:00"
 }
