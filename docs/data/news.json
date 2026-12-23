@@ -1,6 +1,135 @@
 {
-  "last_updated": "2026-12-24T01:12:03.391176+09:00",
+  "last_updated": "2026-12-24T02:11:58.983257+09:00",
   "items": [
+    {
+      "id": "4b0187862c81",
+      "title": "平和な新年願い餅つき - 下野新聞社",
+      "url": "https://www.shimotsuke.co.jp/articles/-/1482268",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T02:11:58.982051+09:00",
+      "published_at": "2026-12-22T05:00:00+09:00",
+      "image_url": "https://soon.ismcdn.jp/mwimgs/a/f/1200wm/img_af449aa69d5f2a17ecc97970f712b25e114878.jpg",
+      "description": "平和な新年願い餅つき 日光山輪王寺で御供加持｜朝刊・夕刊ニュース｜下野新聞デジタル",
+      "search_query": "\"輪王寺\" 日光 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 62,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "輪王寺の餅つき行事（御供加持）だが配信45時間経過で既に実施済みの可能性が高く、仏像への言及なし",
+        "event": {
+          "event_name": "",
+          "place": "日光山輪王寺（栃木県日光市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-24T02:14:39+09:00",
+        "score_version": 12,
+        "page_checked": true,
+        "page_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "858ab83772e7",
+      "title": "太田は１億２０００万円 プロ野球 - 大宮経済新聞",
+      "url": "https://omiya.keizai.biz/gpnews/1780122/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T02:11:56.945490+09:00",
+      "published_at": "2026-12-22T21:27:16+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094767147.jpg",
+      "description": "オリックスの太田が５０００万円増の１億２０００万円で更改した。自身最多の１２５試合に出場し、２年連続で規定打席に到達。９年目の来季は２０本塁打、１００打点を目標に掲げた。（金額は推定）＝２２日、大阪市 【時事通信社】",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: プロ野球選手の年俸更改記事で仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-24T02:14:36+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "5e7a916ddfd7",
+      "title": "10月20日（火） | 日本の轍 - www.ktv.jp",
+      "url": "https://www.ktv.jp/wadachi/261020.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T02:11:54.686855+09:00",
+      "published_at": "2026-12-23T00:29:09+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "テレビ番組表で内容なし、仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-24T02:14:39+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "96ec4940188a",
+      "title": "三池炭鉱の電気機関車4両が国の重要文化財に ｜KBCニュース - KBC九州朝日放送",
+      "url": "https://kbc.co.jp/news/article.php?id=18722844",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T02:11:54.057781+09:00",
+      "published_at": "2026-12-23T01:35:07+09:00",
+      "image_url": "https://kbc.co.jp/up/news/05c8366b4829d8ea9df64e88a64b3505a7a8a56e.jpg",
+      "description": "大牟田市が所有する、日本の石炭産業を支えた電気機関車4両が今月7日に、国の重要文化財に指定され、説明会が行われました。大牟田市立図書館山田元樹館長は「古い電気機関車の中でも最古級に属するものということで評価をいただいている」と説明しました。国の重要文化財に指定されたのは大牟田市西港町の三池炭鉱三川坑跡に展示されている鉄道電気機関車4両です。かつて日本最大級の出炭量を誇った三池炭鉱を支え、1997年の閉山まで石炭を輸送するため走り続けました。指定された4両は現存する国内最古の鉱山用電気機関車や、大正時代の国産初期の電気機関車など、日本の電気機関車の系譜を現在に伝えるものとして高い価値を持つものです。土日祝日に無料で公開されています。",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 4,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "炭鉱の電気機関車の指定で寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-24T02:14:39+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "d8ffb489103c",
       "title": "[MOM5724]前橋育英MF田村獅道(1年)_出場3戦3発でU-16日本一! 中学同期・三井寺の活躍にも刺激「負けてらんないなと」 - ゲキサカ",
@@ -13181,132 +13310,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-23T03:14:40+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "a9bec56f8e64",
-      "title": "｢津軽一代様」の祈願凧　2027年のえと｢未｣と｢大日如来｣に願いを込めて - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/abanet/region/abanet-210106",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T03:12:02.517950+09:00",
-      "published_at": "2026-12-22T18:45:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/abanet/m_abanet-210106.jpg",
-      "description": "弘前市の津軽藩ねぷた村では、津軽地方の慣習「津軽一代様」と2027年のえと未を題材にした津軽凧の制作が進…",
-      "search_query": "(釈迦如来 OR 大日如来 OR 聖観音)",
-      "ai": {
-        "score": 42,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "大日如来を題材にした祈願凧の制作で仏像そのものではなく、小さな話題。",
-        "event": {
-          "event_name": "",
-          "place": "津軽藩ねぷた村（青森県弘前市）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-23T03:14:40+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "46fb34dd91a0",
-      "title": "しらせ、昭和基地沖に到達 - 岡山経済新聞",
-      "url": "https://okayama.keizai.biz/gpnews/1780121/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T03:11:59.553072+09:00",
-      "published_at": "2026-12-22T19:47:36+09:00",
-      "image_url": "https://images.keizai.biz/img/gp/m0094767114.jpg",
-      "description": "南極観測船「しらせ」は２２日午前８時３１分（日本時間同日午後２時３１分）、昭和基地の沖合約２８０メートルの定着氷に到達し「接岸」した。今後、燃料、物資の輸送が本格化する（南極観測隊同行記者撮影） 【時事通信社】",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 南極観測船しらせの話題で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-23T03:14:34+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "b0923e78a501",
-      "title": "本学所蔵の「建内記」が2026（令和8）年12月7日付で重要文化財に指定されました - 京都大学",
-      "url": "https://www.kyoto-u.ac.jp/ja/news/2026-12-22",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T03:11:57.397655+09:00",
-      "published_at": "2026-12-22T21:00:00+09:00",
-      "image_url": "https://www.kyoto-u.ac.jp/sites/default/files/styles/ogp_image/public/2026-12/261207-news-i-340687bb492394e2b5ac0f18d23f9446.jpg?itok=hqnjP1aM",
-      "description": "本学附属図書館および総合博物館が所蔵する「建内記」が2026（令和8）年12月7日付官報告示により、正式に重要文化財に指定されました（官報号外第264号、文部科学省告示第131号）。 告示に先立ち、指定を記念した特別展（2026年度特別展 重要文化財指定記念展示『建内記』－自筆本が伝える世界－、開催期間：2026年9月2日～10月4日）および関連講演会（開催日：2026年9月30日）を、総合博物館にて開催しました（主催：附属図書館、総合博物館／共催：文学研究科、人間・環境学研究科）。 特別展では、室町時代の公卿・万里小路時房の日記「建内記」から、時房の花押が残る永享2年2月記巻頭や、室町幕府6代将軍・足利義教が籤（くじ）で選ばれた経緯を記す応永35年正月18日条などを解説・翻刻とともに公開したほか、菊亭文庫の貴重史料も紹介しました。展示に併せて作成したリーフレットは、京都大学学術情報リポジ",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "公卿の日記の重文指定で仏教と無関係。展示も終了済み。",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-23T03:14:40+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "a446dc09cabe",
-      "title": "インフラ輸出、３０年に５０兆円 - 大宮経済新聞",
-      "url": "https://omiya.keizai.biz/gpnews/1780124/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T03:11:55.779587+09:00",
-      "published_at": "2026-12-22T21:06:47+09:00",
-      "image_url": "https://images.keizai.biz/img/gp/m0094767410.jpg",
-      "description": "政府は２２日、経協インフラ戦略会議を開き、現行のインフラシステム海外展開戦略の改定版を示した。最終年に当たる２０３０年の受注額を５兆円引き上げ、５０兆円とする＝首相官邸 【時事通信社】",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: インフラ輸出の経済ニュースで仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-23T03:14:34+09:00",
         "score_version": 12
       }
     },
