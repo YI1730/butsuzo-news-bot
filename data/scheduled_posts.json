@@ -194,5 +194,17 @@
     "use_media_upload": true,
     "enabled": true,
     "until": "2026-12-29"
+  },
+  {
+    "id": "butsulog-152",
+    "label": "仏ログ（1回だけ）",
+    "weekdays": [
+      "*"
+    ],
+    "time": "23:00",
+    "text": "【仏ログ】暗がりに目が慣れると、堂いっぱいに毘沙門天が浮かび上がってきた。倉敷の安養寺の収蔵庫。池の向こうの大仏級の半跏の毘沙門天や、石段の先の多宝塔よりも、足がすくんだのはこの暗がりの中だった。",
+    "image_url": "https://butsuzolink.com/wp-content/uploads/2026/12/butsulog-152.jpg",
+    "use_media_upload": true,
+    "enabled": false
   }
 ]
