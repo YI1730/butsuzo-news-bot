@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-25T03:11:57.769387+09:00",
+  "last_updated": "2026-12-25T04:11:53.841896+09:00",
   "items": [
+    {
+      "id": "78d98dca2bb5",
+      "title": "「ナウシカ」施設のイメージ公開 愛知ジブリパーク - 山形新聞",
+      "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Lifestyle_Human_Interest&no=2026122401001480",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-25T04:11:50.650061+09:00",
+      "published_at": "2026-12-24T17:11:00+09:00",
+      "image_url": "https://www.yamagata-np.jp/images/title.gif",
+      "description": "愛知県は２４日、愛・地球博記念公園（同県長久手市）にあるジブリパークに整備する、映画「風の谷のナウシカ」を題材にした施設のイメージ図を公開した。２０３０年度以降のオープンを目指す。 作品に登場する",
+      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 2,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "ジブリパークの施設の話で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-25T04:14:40+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "058af4038611",
       "title": "史跡や寺院で出土の瓦一堂に 岡山市埋文センターが企画展 - 山陽新聞",
@@ -13663,38 +13695,6 @@
       "image_url": "",
       "id": "188b8e0adc39",
       "fetched_at": "2026-12-23T23:17:09.234581+09:00"
-    },
-    {
-      "id": "362e4bf44c2f",
-      "title": "篠原ともえが「御朱印帳」をデザインしたらこうなる⇨奈良の大仏と鹿に「めちゃくちゃ可愛い」「愛用してます」の声 - ハフポスト",
-      "url": "https://www.huffingtonpost.jp/entry/story_jp_6b28cab5e4b0abd3a8e7a912",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T23:12:24.892491+09:00",
-      "published_at": "2026-12-22T09:26:37+09:00",
-      "image_url": "https://img.huffingtonpost.com/asset/67fde0cb1700002600e1c630.jpeg?cache=NRnr8FMMK8&ops=1200_630",
-      "description": "篠原ともえさんが奈良国立博物館で開催中の「正倉院展」を鑑賞。東大寺の御朱印帳をデザインしており、注目が集まっています。【2026年回顧】",
-      "search_query": "\"東大寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 30,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "御朱印帳デザインの話題で仏像に触れず。回顧記事で鮮度も低い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-23T23:15:00+09:00",
-        "score_version": 12
-      }
     },
     {
       "id": "ac1f282c9041",
