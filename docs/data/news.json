@@ -1,6 +1,291 @@
 {
-  "last_updated": "2026-12-24T12:06:31.906814+09:00",
+  "last_updated": "2026-12-24T12:12:20.285765+09:00",
   "items": [
+    {
+      "id": "d32c485d60c8",
+      "title": "京都国立博物館｜京博ウェブサイト（館蔵品データベース他）一時停止のお知らせ ―2026年12月24日（木）～2027…",
+      "url": "https://www.kyohaku.go.jp/jp/announcements/post_261224.html",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-24T12:12:20+09:00",
+      "published_at": "2026-12-24T12:12:20+09:00",
+      "image_url": "https://www.kyohaku.go.jp/ogp.png",
+      "description": "京都国立博物館の公式ウェブサイトです。京博の展示・イベント情報やご利用案内、ご自宅で楽しめるコンテンツ等を紹介しています。",
+      "ai": {
+        "score": 5,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "ウェブサイト一時停止のお知らせで展示内容と無関係。速報性なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-24T12:15:01+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "8a1ab7b55f25",
+      "title": "【コンフォートホテルERA京都東寺】クリスマス・お正月限定メニューを朝食ビュッフェで提供 - 時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?k=000000229.000053694&g=prt",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T12:12:20.284318+09:00",
+      "published_at": "2026-12-22T16:16:00+09:00",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/53694/229/53694-229-c76222769ea898c67a17083c3877065a-3900x2925.jpg",
+      "description": "［グリーンズ］～クリスマスケーキやお雑煮など、季節を感じるメニューが期間限定で登場～ グローバルブランド「コンフォートホテル」を中心に、60年以上のホテル運営実績を有する株式会社グリーンズ（本社：三重県四日市市、代表取締役社長：村木雄哉、証券コード：6547）が運営する「コンフォートホテルERA京都東寺」では、クリスマスと年末年始の期間に合わせ、クリスマスケーキや年越しそば、お雑煮など、季節の行事にちなんだ料理を、朝食ビュッフェにて期間限定でご用意します。 コンフォートホテルERAでは、「Che…",
+      "search_query": "\"東寺\" 京都 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ホテルの食事メニューの宣伝で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-24T12:14:56+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "fd2f4b2219ce",
+      "title": "Vsinger「燎火ジア」、初のライブ配信開催決定 配信ビジュアルを初披露 - 朝日新聞",
+      "url": "https://www.asahi.com/and/entertainment/17153865",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T12:12:19.690560+09:00",
+      "published_at": "2026-12-22T16:24:31+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: バーチャルシンガーのライブ配信で仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-24T12:14:56+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "69627fb98ad9",
+      "title": "静岡県のおすすめ初詣スポット、2027年の初詣行事やご利益は？ - るるぶWeb",
+      "url": "https://rurubu.jp/andmore/article/5342",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T12:12:10.390700+09:00",
+      "published_at": "2026-12-22T17:00:00+09:00",
+      "image_url": "https://rurubu.jp/img_srw/andmore/images/thumbnail/l_zmNF37SHGSDcdXZJdAeZ3rFc2oZUZQN7jbSUvrvl.jpeg",
+      "description": "2027年の始まりは初詣に出かけませんか。静岡県（静岡市、富士宮、熱海など）で初詣におすすめの神社や寺院などをご紹介。各寺社の由来や初詣行事、「厄除け、開運、縁結び、商売繁盛…」などの主なご利益、お正月の混雑時間などをチェック。2027年のお正月にお参りしたいスポットを探してみて。",
+      "search_query": "\"願成就院\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 30,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "初詣の一般的まとめで仏像への言及なし。配信43時間経過",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-24T12:15:01+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "ee40d182fab1",
+      "title": "神戸の宮大工、タイの伝統木造様式で海外初挑戦 バンコクデザインウィーク2027に出展 - Infoseek",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000003_000134386/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T12:12:09.914446+09:00",
+      "published_at": "2026-12-22T23:45:22+09:00",
+      "image_url": "https://media.image.infoseek.co.jp/isnews/pc/img/noimage_203x120_busi-econ-1.0.png",
+      "description": "～日タイ修好140周年、日本とタイの木材でパビリオンを現地で制作～株式会社TSU-GUMY（本社：兵庫県神戸市中央",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 5,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "宮大工のタイ出展で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-24T12:15:01+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "4166c015c949",
+      "title": "大阪府のおすすめ初詣スポット、2027年の初詣行事やご利益は？ - るるぶWeb",
+      "url": "https://rurubu.jp/andmore/article/5352",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T12:12:04.706496+09:00",
+      "published_at": "2026-12-23T18:40:25+09:00",
+      "image_url": "https://rurubu.jp/img_srw/andmore/images/0000690314/l_xzS6GiFwGwQranjMDJQoSkjMgMrNR28I39wAcAGy.jpg",
+      "description": "2027年の始まりは初詣に出かけませんか。大阪府（大阪市、寝屋川、東大阪など）で初詣におすすめの神社や寺院などをご紹介。各寺社の由来や初詣行事、「厄除け、開運、縁結び、商売繁盛…」などの主なご利益、お正月の混雑時間などをチェック。2027年のお正月にお参りしたいスポットを探してみて。",
+      "search_query": "\"観心寺\" 河内長野 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 30,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "初詣の一般的まとめで仏像に触れず。優先度低い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-24T12:15:01+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "e7ab7d058af6",
+      "title": "東大寺再建と岡山のつながり紹介 岡山シティミュージアムで企画展 - 山陽新聞",
+      "url": "https://www.sanyonews.jp/photo/detail?article_id=2039891",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T12:12:03.881564+09:00",
+      "published_at": "2026-12-23T20:04:33+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "\"東大寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 45,
+        "category": "展覧会",
+        "duplicate": true,
+        "reason": "配信済みの東大寺再建展と同一。重複のため減点",
+        "event": {
+          "event_name": "東大寺再建と岡山のつながり展",
+          "place": "岡山シティミュージアム（岡山市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-24T12:15:01+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "00bd0859b0ec",
+      "title": "繁栄伝える商家屋敷「旧服部家住宅」公開 瀬戸内市発足以来初の重文 - 山陽新聞",
+      "url": "https://www.sanyonews.jp/photo/detail?article_id=2043420&pid=6249352",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T12:12:02.811474+09:00",
+      "published_at": "2026-12-23T20:34:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 20,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "商家屋敷の重文で寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-24T12:15:01+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "ad28e4f89c38",
+      "title": "B.A.P出身ユ・ヨンジェ、2027年2月に東京でファンミーティング開催決定！ - アットプレス",
+      "url": "https://www.atpress.ne.jp/news/661923",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-24T12:11:59.249185+09:00",
+      "published_at": "2026-12-24T12:00:00+09:00",
+      "image_url": "https://www.atpress.ne.jp/attachments/rBfqFLbFQ3PGOPugko7d.png",
+      "description": "ユ・ヨンジェのファンミーティング「ヨンジェ出没地域」が2027年2月20日（土）に東京・IKUSA ARENAで開催決定！昼夜2部制で、ライブステージやトーク、ファン参加型コーナーを予定。VIP席は1...",
+      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 韓国アイドルのファンミーティングで仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-24T12:14:56+09:00",
+        "score_version": 12
+      }
+    },
     {
       "title": "日本民藝館 「蓮の意匠－東アジアの絵画と工芸」（6月10日~8月15日）",
       "url": "https://mingeikan.or.jp/",
@@ -13483,38 +13768,6 @@
       }
     },
     {
-      "id": "0cc0c951a593",
-      "title": "大俵と小俵が完成　福島・会津坂下の「大俵引き」 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/asahi_region/nation/asahi_region-ASVDQ41B6VDQUGTB002M?fm=latestnews",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T11:13:45.145685+09:00",
-      "published_at": "2026-12-23T10:00:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/asahi_region/m_asahi_region-ASVDQ41B6VDQUGTB002M.jpg",
-      "description": "福島県会津坂下（ばんげ）町の正月行事「大俵引き」で使われる大俵と小俵が22日に完成し、報道公開された…",
-      "search_query": "\"勝常寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 30,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "正月の民俗行事で仏像と無関係。寺院の行事とも言えない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-23T11:15:56+09:00",
-        "score_version": 12
-      }
-    },
-    {
       "title": "終了奈良エリア奈良市菩提山町157正暦寺冬至祭・秘仏特別公開2026年12月22日（終了しました）冬至祭に併せて、正暦寺の収蔵庫にあたる「瑠璃殿」にて、正暦寺所蔵の仏像などと...催事場：正暦寺",
       "url": "https://inori.nara-kankou.or.jp/inori/hihou/shoryakuji/event/krgwq8cnu6/",
       "source": "祈りの回廊",
@@ -13808,228 +14061,6 @@
       "id": "09d416fbd708",
       "fetched_at": "2026-12-23T10:15:16.364680+09:00",
       "description": ""
-    },
-    {
-      "id": "d5c852738e81",
-      "title": "広島初、旧石器を県重要文化財に 東広島の遺跡から出土 文化や集落研究に貢献 - 47NEWS",
-      "url": "https://www.47news.jp/15419932.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T10:11:59.326150+09:00",
-      "published_at": "2026-12-21T15:37:00+09:00",
-      "image_url": "https://img.cf.47news.jp/public/photo/8a7cbf50a61e491fbbcbd39083d078b1/photo.jpg",
-      "description": "広島県教委は23日、教育委員会議を開き、東広島市の広島大東広島キャンパス内にある西ガガラ遺跡から出土した旧石器217点を県重要文化財に指定すると決めた。旧石器の県重文指定は初となる。県内の旧石器文化 ...",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "旧石器の県重文指定で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-23T10:14:17+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "7b9c34f66fb6",
-      "title": "陽斜面からの大きな岩が突然落下し、カインレ峠を塞ぎました。 - Laodong.vn",
-      "url": "https://ja.laodong.vn/xa-hoi/da-lon-tu-taluy-duong-bat-ngo-roi-chan-ngang-deo-khanh-le-1820690.ldo",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T10:11:56.471009+09:00",
-      "published_at": "2026-12-21T20:53:38+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 岩の落下による峠封鎖の記事で、仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-23T10:14:12+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "3210bf1233af",
-      "title": "ハローキティが紫式部に! 東京国立博物館初の「源氏物語展」に限定コラボグッズ登場、上村松園「焔」のスカジャンも - Infoseek",
-      "url": "https://news.infoseek.co.jp/article/mynavi_3258416/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T10:11:55.504107+09:00",
-      "published_at": "2026-12-22T08:37:33+09:00",
-      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/mynavi/mynavi_3258416_0-enlarge.jpg",
-      "description": "東京国立博物館平成館で2027年1月19日より、特別展「源氏物語王朝のかがやき」が開催される。会場では、紫式部をイ",
-      "search_query": "\"平等院\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "源氏物語展のコラボグッズ告知で仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-23T10:14:17+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "160d7d2a5b80",
-      "title": "遠藤雄弥が罪の意識に苦しむ仏師に…構想10年、飛騨の四季を約1年かけて撮影した映画『仏師-BUSSHI-』特報映像公開 - 映画チャンネル",
-      "url": "https://eigachannel.jp/movie/264808/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T10:11:54.709258+09:00",
-      "published_at": "2026-12-22T10:43:52+09:00",
-      "image_url": "https://eigachannel.jp/wp-content/uploads/2026/12/busshi.jpg",
-      "description": "遠藤雄弥が主演を務め、土村芳、尾野真千子、渡辺いっけいらが共演する映画『仏師-BUSSHI-』が、2027年4月16日（金）より全国公開される。罪の意識に苛まれながらも懸命に生きようとする仏師の姿を通して、祈りと再生を描く本作。今回、ポスタービジュアルと特報映像が公開され、キャストと監督からコメントも寄せられた。（文・編集部）",
-      "search_query": "(寺宝 OR 仏師)",
-      "ai": {
-        "score": 45,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "仏師が主人公の映画の特報。公開は4月先で優先度低め",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-23T10:14:17+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "6afb877a9c6a",
-      "title": "なぜ東京国立博物館に高級鮨店が誕生したのか？ 「鮨会席 おく乃」に見る東博の新たな経営戦略｜Page 2 - 美術手帖",
-      "url": "https://bijutsutecho.com/magazine/insight/33495?page=2",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T10:11:54.483709+09:00",
-      "published_at": "2026-12-22T11:14:31+09:00",
-      "image_url": "https://bt.imgix.net/magazine/33495/main/1797593563855_72871ae4d4268c19b935da632bb746e3.jpg?v=3&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
-      "description": "東京国立博物館の法隆寺宝物館に9月30日、「鮨会席 おく乃」がオープンした。ディナー価格は2万5000円（税・サービス料込み）と、国立博物館の飲食施設としては思い切った高級路線だ。…",
-      "search_query": "\"法隆寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 10,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "東博の鮨店の経営の話で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-23T10:14:17+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "fd44e23cb2e6",
-      "title": "東福寺の「禅堂」が初の展示会場に。『AFK Resonance Exhibition』京都で開催 - カルチャーメディアNiEW",
-      "url": "https://niewmedia.com/news/2612afkresonance/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T10:11:53.834924+09:00",
-      "published_at": "2026-12-22T12:23:00+09:00",
-      "image_url": "https://niewmedia.com/wp-content/uploads/2026/12/261221_2612afkresonance_yoko_kv_1920x1080-1280x720.webp",
-      "description": "『ARTISTS’ FAIR KYOTO 2027』（略称：AFK2027）の企画展『AFK Resonance Exhibition』が、京都の大本山東福寺と嵯峨嵐山文華館（SAMAC）で2027年3月5日（金）から3月10日（水）まで開催される。 AFK2027は、アーティスト主導のアートフェア『ARTISTS’ FAIR KYOTO』の10回目となる開...",
-      "search_query": "\"東福寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 35,
-        "category": "展覧会",
-        "duplicate": false,
-        "reason": "東福寺禅堂での現代アート展。仏像は主題でなく先の予定",
-        "event": {
-          "event_name": "AFK Resonance Exhibition",
-          "place": "東福寺（京都市東山区）、嵯峨嵐山文華館",
-          "start_date": "2027-03-05",
-          "end_date": "2027-03-10"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-23T10:14:17+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "1046fdd102dc",
-      "title": "柴田聡子、呂布カルマら6人が語る『ちいかわ』熱狂の正体。非公式評論書が登場 - カルチャーメディアNiEW",
-      "url": "https://niewmedia.com/news/2612chiikawashiron/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-23T10:11:52.984078+09:00",
-      "published_at": "2026-12-22T12:30:49+09:00",
-      "image_url": "https://niewmedia.com/wp-content/uploads/2026/12/261218_2612chiikawashiron_yoko_kv_1920x1080-1280x720.webp",
-      "description": "『ちいかわ』を6人の書き手が論じた非公式の評論書『ちいかわ私論 語れば社会が見えてくる』が、扶桑社から12月22日（火）に発売される。 2026年にあらゆる場面で話題を集めた『ちいかわ』は、街中でもSNSでも語られる存在になった。同書では、「あの場面はどういう意味だったのか」「あの子はどこからやってきたのか」といった問いを出発点に、作品世界と熱狂の正体を紐解...",
-      "search_query": "\"東福寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 『ちいかわ』の評論書の話題で、仏教美術や寺院との関係がない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-23T10:14:12+09:00",
-        "score_version": 12
-      }
     },
     {
       "id": "c0cb8c83b9c3",
@@ -29098,36 +29129,6 @@
       "j_post_attempts": 1,
       "j_post_format": 2,
       "j_post_text": "仏像と日本の宗教との関わりを入門的に扱う電子書籍。"
-    },
-    {
-      "id": "eacb49d8227a",
-      "title": "南禅寺｜バス駐車場について",
-      "url": "https://www.nanzenji.or.jp/information/notices/20200902",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-21T10:12:14+09:00",
-      "published_at": "2026-11-21T10:12:14+09:00",
-      "image_url": "",
-      "description": "臨済宗大本山 南禅寺 公式サイト",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "南禅寺のバス駐車場案内で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-21T10:14:46+09:00",
-        "score_version": 8
-      }
     },
     {
       "id": "rem-6634e2c07030-start",
