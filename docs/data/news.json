@@ -1,6 +1,69 @@
 {
-  "last_updated": "2026-12-25T08:12:07.436229+09:00",
+  "last_updated": "2026-12-25T09:12:03.564388+09:00",
   "items": [
+    {
+      "id": "0aa7c18094db",
+      "title": "東大寺｜(1/1)NHK BSP4K「MISIA PEACEFUL PARK LIVE @東大寺」再放送のお…",
+      "url": "https://www.todaiji.or.jp/media-261224/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-25T09:12:03+09:00",
+      "published_at": "2026-12-25T09:12:03+09:00",
+      "image_url": "https://www.todaiji.or.jp/wp-content/uploads/2022/05/daibutsuden00.jpg",
+      "description": "2023年10月に大仏殿前庭で行われた東大寺開山良弁僧正1250年ご遠忌慶讃MISIA PEACEFUL PA",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "テレビ再放送の案内で対象外。速報性も関係なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-25T09:14:37+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "2e4949216d77",
+      "title": "飲酒運転根絶を呼び掛け 大根や啓発物を配布 - タウンニュース",
+      "url": "https://www.townnews.co.jp/0110/2026/12/24/866962.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-25T09:11:59.752724+09:00",
+      "published_at": "2026-12-24T00:00:00+09:00",
+      "image_url": "https://www.townnews.co.jp/0110/images/a001499919_01.jpg",
+      "description": "年末の交通事故防止運動期間（12月11日〜20日・スローガン「飲みません 今日は私が ハンドルキーパー」）にあわせ、金沢区と磯子区でも啓発キャンペーンが実施された。 金...",
+      "search_query": "\"金沢文庫\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 飲酒運転防止の啓発記事で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-25T09:14:35+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "26f9a9df6356",
       "title": "【写真特集】優雅な船旅 自然美満喫 三井オーシャンサクラ「秋の日向、下関クルーズ」 - 山陽新聞",
@@ -13676,38 +13739,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-12-24T02:14:36+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "5e7a916ddfd7",
-      "title": "10月20日（火） | 日本の轍 - www.ktv.jp",
-      "url": "https://www.ktv.jp/wadachi/261020.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-24T02:11:54.686855+09:00",
-      "published_at": "2026-12-23T00:29:09+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "テレビ番組表で内容なし、仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-24T02:14:39+09:00",
         "score_version": 12
       }
     },
@@ -28914,36 +28945,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "来場者1万人の報告で仏像不明",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-25T16:14:46+09:00",
-        "score_version": 8
-      }
-    },
-    {
-      "id": "4f1f0a68e900",
-      "title": "栃木市 お知らせ｜12月6日は栃木市寺尾財産区議会議員選挙の投票日です",
-      "url": "https://www.city.tochigi.lg.jp/soshiki/58/95300.html",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-25T15:12:16+09:00",
-      "published_at": "2026-11-25T15:12:16+09:00",
-      "image_url": "https://www.city.tochigi.lg.jp/img/ogp.jpg",
-      "description": "",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "選挙の案内で無関係",
         "event": {
           "event_name": "",
           "place": "",
