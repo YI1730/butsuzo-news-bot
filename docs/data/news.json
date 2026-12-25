@@ -1,6 +1,227 @@
 {
-  "last_updated": "2026-12-25T10:50:30.179411+09:00",
+  "last_updated": "2026-12-25T11:12:05.840495+09:00",
   "items": [
+    {
+      "id": "6172a905a6e0",
+      "title": "京都国立博物館｜和束谷の開拓者―原山古墳被葬者の実像―",
+      "url": "https://www.kyohaku.go.jp/jp/learn/assets/guides/2027_wazuka_guide_ja.pdf",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-25T11:12:06+09:00",
+      "published_at": "2026-12-25T11:12:06+09:00",
+      "image_url": "",
+      "description": "",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "古墳被葬者の展示で仏教と無関係。公式サイトの新着だが対象外",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-25T11:15:05+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "7d0241e3467b",
+      "title": "京都国立博物館｜おうちで学ぶ・楽しむ 鑑賞ガイド・ワークシート 子どもから大人まで作品に楽しく向き合えるような鑑賞の…",
+      "url": "https://www.kyohaku.go.jp/jp/learn/home/guides/",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-25T11:12:06+09:00",
+      "published_at": "2026-12-25T11:12:06+09:00",
+      "image_url": "https://www.kyohaku.go.jp/ogp.png",
+      "description": "京都国立博物館の公式ウェブサイトです。京博の展示・イベント情報やご利用案内、ご自宅で楽しめるコンテンツ等を紹介しています。",
+      "ai": {
+        "score": 10,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "鑑賞ガイド・ワークシートの常設案内で展示の中身ではない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-25T11:15:05+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "b0803468a214",
+      "title": "パンのおともに新提案！ カネカの「ほら、お茶ミルク」をパンと一緒に楽しんでみた - TRILL",
+      "url": "https://trilltrill.jp/articles/5282351",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-25T11:12:05.839458+09:00",
+      "published_at": "2026-12-23T12:14:34+09:00",
+      "image_url": "https://media.trilltrill.jp/articles/5282351/featured-image.88e870f64654405d019e418cdee640e4?w=1200",
+      "description": "話題のグルメやドリンクを、マイナビウーマン読者パートナーのグルメ好きメンバーが実食。そのレポートをお届けします！",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: グルメ記事で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-25T11:15:02+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "8c8678b896fd",
+      "title": "𝙃𝘼𝙇 お取引 多忙の為対応ゆっくりです (@halgreen06) on X - Howl.link",
+      "url": "https://t.co/A5ET56SFUm",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-25T11:12:02.930367+09:00",
+      "published_at": "2026-12-23T19:35:06+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 内容不明の個人取引投稿で仏教関連の情報なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-25T11:15:02+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "b5c320715c7c",
+      "title": "防衛監察、２５日に初期報告 - 香港経済新聞",
+      "url": "https://hongkong.keizai.biz/gpnews/1780186/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-25T11:11:59.879590+09:00",
+      "published_at": "2026-12-25T04:52:30+09:00",
+      "image_url": "https://images.keizai.biz/img/gp/m0094783836.jpg",
+      "description": "陸上自衛隊員らによる私的な「訓練」に参加した３等陸尉が死亡した事件で、小泉進次郎防衛相（写真）は２５日、特別防衛監察について初期報告を受ける。その後、記者会見を開く予定＝２４日、東京・永田町 【時事通信社】",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 防衛監察の政治・事件記事で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-25T11:15:02+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "10f6953164af",
+      "title": "山種美術館で開館60周年記念特別展「速水御舟 ―炎舞から名樹散椿へ―」が開催。重要文化財2点の同時公開は6年ぶり - 美術手帖",
+      "url": "https://bijutsutecho.com/magazine/news/exhibition/33483",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-25T11:11:57.798917+09:00",
+      "published_at": "2026-12-25T10:37:37+09:00",
+      "image_url": "https://bt.imgix.net/magazine/33483/main/1798159815951_8188039a9855109a5b79d364780b9380.jpg?v=16&cs=origin&q=90&fm=jpg&fit=crop&crop=faces%2Cedges&w=1200&h=630",
+      "description": "東京・広尾の山種美術館で、開館60周年記念特別展「速水御舟 ―炎舞から名樹散椿へ―」が開催される。会期は2027年3月20日〜5月16日。",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 12,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "速水御舟の一般絵画展で仏教と関係が薄い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-25T11:15:05+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "2a50fbdae962",
+      "title": "第１回 岩崎彌之助さんの志から。 | 常設展へ行こう！ 019 静嘉堂文庫美術館 篇 - ほぼ日",
+      "url": "https://www.1101.com/n/s/josetu/seikado/2026-12-25.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-25T11:11:55.882631+09:00",
+      "published_at": "2026-12-25T11:00:00+09:00",
+      "image_url": "https://www.1101.com/n/s/wp-content/uploads/2026/12/og_019_seikado_1798091644_f3047bdc52c2.jpg",
+      "description": "シリーズ第19弾は、丸の内の静嘉堂文庫美術館。現在開催中の展覧会「THE MASKS」の会場をめぐりながらお話をうかがいました。",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "静嘉堂の常設展インタビュー、仏像と関係なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-25T11:15:05+09:00",
+        "score_version": 12
+      }
+    },
     {
       "title": "愛媛県歴史文化博物館 特別展「江戸時代　四国遍路の旅－「遍路日記」の世界－」（2月20日~4月5日）",
       "url": "https://www.i-rekihaku.jp/",
@@ -13576,163 +13797,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-12-24T04:16:05+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "e57237772d6b",
-      "title": "Ｊ２横浜Ｃが４強 天皇杯サッカー - Excite エキサイト",
-      "url": "http://www.excite.co.jp/news/article/Jiji_3938642/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-24T04:12:18.506289+09:00",
-      "published_at": "2026-12-23T22:22:00+09:00",
-      "image_url": "https://s.eximg.jp/exnews/feed/Jiji/1a/Jiji_3938642/Jiji_3938642_1.jpg",
-      "description": "サッカーの第１０６回天皇杯全日本選手権。準々決勝が行われ、Ｊ１以外で唯一勝ち残りのＪ２横浜Ｃは、横浜...",
-      "search_query": "\"三井寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: サッカー天皇杯の結果で仏教美術と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-24T04:16:05+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "13a2e709398c",
-      "title": "【2026→27年】年末年始に見られる関東・甲信越の美術展・展覧会 28展 - 美術展ナビ",
-      "url": "https://artexhibition.jp/topics/news/20261221-AEJ3067167/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-24T04:12:16.993642+09:00",
-      "published_at": "2026-12-24T03:29:00+09:00",
-      "image_url": "https://artexhibition.jp/wp-content/uploads/2026/12/eyecatch_nenmatsu2026_kanto-koshinetsu.png",
-      "description": "年末年始の休みに関東（東京以外）と甲信越（長野・山梨・新潟）で見られる美術展・展覧会をまとめました。12月29日～1月3日にも開いている展覧会、年明けに再開する展覧会、12月27日までの展覧会に分けて紹介します。 箱根の",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 25,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一般の美術展まとめで仏像への言及なし。第一報だが関連薄い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-24T04:16:09+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "b0923e78a501",
-      "title": "本学所蔵の「建内記」が2026（令和8）年12月7日付で重要文化財に指定されました - 京都大学",
-      "url": "https://www.kyoto-u.ac.jp/ja/news/2026-12-22",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-24T03:12:06.536408+09:00",
-      "published_at": "2026-12-22T21:00:00+09:00",
-      "image_url": "https://www.kyoto-u.ac.jp/sites/default/files/styles/ogp_image/public/2026-12/261207-news-i-340687bb492394e2b5ac0f18d23f9446.jpg?itok=hqnjP1aM",
-      "description": "本学附属図書館および総合博物館が所蔵する「建内記」が2026（令和8）年12月7日付官報告示により、正式に重要文化財に指定されました（官報号外第264号、文部科学省告示第131号）。 告示に先立ち、指定を記念した特別展（2026年度特別展 重要文化財指定記念展示『建内記』－自筆本が伝える世界－、開催期間：2026年9月2日～10月4日）および関連講演会（開催日：2026年9月30日）を、総合博物館にて開催しました（主催：附属図書館、総合博物館／共催：文学研究科、人間・環境学研究科）。 特別展では、室町時代の公卿・万里小路時房の日記「建内記」から、時房の花押が残る永享2年2月記巻頭や、室町幕府6代将軍・足利義教が籤（くじ）で選ばれた経緯を記す応永35年正月18日条などを解説・翻刻とともに公開したほか、菊亭文庫の貴重史料も紹介しました。展示に併せて作成したリーフレットは、京都大学学術情報リポジ",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "古記録(日記)の重文指定で寺院・仏像と無関係。指定も12/7で後追い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-24T03:14:38+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "a446dc09cabe",
-      "title": "インフラ輸出、３０年に５０兆円 - 大宮経済新聞",
-      "url": "https://omiya.keizai.biz/gpnews/1780124/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-24T03:12:06.135242+09:00",
-      "published_at": "2026-12-22T21:06:47+09:00",
-      "image_url": "https://images.keizai.biz/img/gp/m0094767410.jpg",
-      "description": "政府は２２日、経協インフラ戦略会議を開き、現行のインフラシステム海外展開戦略の改定版を示した。最終年に当たる２０３０年の受注額を５兆円引き上げ、５０兆円とする＝首相官邸 【時事通信社】",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: インフラ輸出の経済ニュースで仏教・仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-24T03:14:35+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "bfcf7485afee",
-      "title": "イアル◆ (@i_a_ru) on X - Howl.link",
-      "url": "https://t.co/QUyribmYwi",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-24T03:12:05.165895+09:00",
-      "published_at": "2026-12-22T21:42:16+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 個人のXアカウント表示のみで内容が不明、仏像関連の手がかりなし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-24T03:14:35+09:00",
         "score_version": 12
       }
     },
@@ -28889,66 +28953,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-11-25T19:16:30+09:00",
-        "score_version": 8
-      }
-    },
-    {
-      "id": "cf1475380bff",
-      "title": "河内長野市 お知らせ｜東尾メック寺ケ池公園におけるイベント、講習会について 令和8年度12月広報掲載分",
-      "url": "https://www.city.kawachinagano.lg.jp/soshiki/23/131819.html",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-25T19:12:35+09:00",
-      "published_at": "2026-11-25T19:12:35+09:00",
-      "image_url": "",
-      "description": "大阪府河内長野市のホームページです。",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "公園のイベント案内で寺名は地名のみ",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-25T19:16:30+09:00",
-        "score_version": 8
-      }
-    },
-    {
-      "id": "e370bc3570a3",
-      "title": "栃木県立博物館 お知らせ｜第146回企画展「もっと知りたい！とちぎの宝～デジタルで拡がる新たな魅力～」来場者１万人達成！",
-      "url": "https://www.muse.pref.tochigi.lg.jp/news/2026/11/146.html",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-25T15:12:16+09:00",
-      "published_at": "2026-11-25T15:12:16+09:00",
-      "image_url": "https://www.muse.pref.tochigi.lg.jp/news/assets_c/2026/11/20261125-1-thumb-320x320-7229.jpg",
-      "description": "企画展「もっと知りたい！とちぎの宝～デジタルで拡がる新たな魅力～」来場者が、11...",
-      "ai": {
-        "score": 10,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "来場者1万人の報告で仏像不明",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-25T16:14:46+09:00",
         "score_version": 8
       }
     },
