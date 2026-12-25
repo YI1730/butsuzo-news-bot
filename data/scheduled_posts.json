@@ -195,5 +195,17 @@
     "use_media_upload": true,
     "enabled": true,
     "until": "2026-12-29"
+  },
+  {
+    "id": "butsulog-262",
+    "label": "仏ログ（1回だけ）",
+    "weekdays": [
+      "*"
+    ],
+    "time": "23:00",
+    "text": "【仏ログ】彩色が落ちて、寄木の継ぎ目がよく見えた。石川のお寺の、薬師・釈迦・阿弥陀の三尊。これほど大きな像が3体も、なぜこの寺にあるのか。廃仏毀釈のときに移ってきた、と伝わる。継ぎ目を目で追うほどに、背景を知りたくなる像だった。",
+    "image_url": "https://butsuzolink.com/wp-content/uploads/2026/12/butsulog-262.jpg",
+    "use_media_upload": true,
+    "enabled": false
   }
 ]
