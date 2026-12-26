@@ -2,6 +2,38 @@
   "last_updated": "2026-12-26T15:31:44.764890+09:00",
   "items": [
     {
+      "id": "ef1010c67832",
+      "title": "滋賀県立琵琶湖文化館｜【続きはコチラ】",
+      "url": "https://biwakobunkakan.jp/db/db_01/db_01_047.html",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-26T16:17:51+09:00",
+      "published_at": "2026-12-26T16:17:51+09:00",
+      "image_url": "",
+      "description": "琵琶湖文化館は滋賀県の文化財を守ります。",
+      "ai": {
+        "score": 15,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "内容不明の定型文で展示情報なし。第一報だが中身がなく対象外",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-26T16:20:33+09:00",
+        "score_version": 12
+      }
+    },
+    {
       "title": "九州国立博物館 特別展「菅原道真」（10月9日~12月5日）",
       "url": "https://www.kyuhaku.jp/",
       "source": "kanbutsu",
@@ -28485,36 +28517,6 @@
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-11-29T16:14:58+09:00",
         "score_version": 10
-      }
-    },
-    {
-      "id": "d7cb99295dab",
-      "title": "文化庁 報道発表｜『極主夫道』とのコラボ等によるポスター・動画を公開し、宗教法人格の不正利用防止に向けた普及啓発を行い…",
-      "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94471901.html",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-27T14:12:23+09:00",
-      "published_at": "2026-11-27T14:12:23+09:00",
-      "image_url": "",
-      "description": "『極主夫道』とのコラボ等によるポスター・動画を公開し、宗教法人格の不正利用防止に向けた普及啓発を行います",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "宗教法人格の不正利用防止の啓発。仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-27T14:16:59+09:00",
-        "score_version": 8
       }
     },
     {
