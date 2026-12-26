@@ -1,6 +1,135 @@
 {
-  "last_updated": "2026-12-26T12:06:33.369018+09:00",
+  "last_updated": "2026-12-26T12:12:10.117908+09:00",
   "items": [
+    {
+      "id": "c75ac963f5fa",
+      "title": "国宝勝興寺、新年へすす払い 1年間の汚れ取り除く - UQライフ",
+      "url": "https://portal.uqmobile.jp/detail/1/2/5/10207_5_r_20261225_1798142656755745",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-26T12:12:10.116098+09:00",
+      "published_at": "2026-12-25T06:01:24+09:00",
+      "image_url": "https://www.uqwimax.jp/common2/images/ogp.png",
+      "description": "UQ mobile（モバイル）の公式サイトです。UQ mobileの「UQ LiFE ダウンロードのご案内」のサポートページ。au 5G/4G LTEで快適に、eSIM対応もUQ mobile！",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 45,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "勝興寺のすす払い。仏像に触れず、配信30時間経過の年末行事",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-26T12:14:56+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "339bc8cbed23",
+      "title": "【熊野町交差点レトロ空間】最後のクリスマス会に行ってきた！ - いたばしTIMES",
+      "url": "https://itabashi-times.com/archives/kumanocho-retro20261224.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-26T12:12:09.859747+09:00",
+      "published_at": "2026-12-25T06:04:58+09:00",
+      "image_url": "https://i0.wp.com/itabashi-times.com/wp-content/uploads/2026/12/IMG_7288.jpeg?fit=1000%2C750&ssl=1",
+      "description": "【熊野町交差点レトロ空間】 最後のクリスマス会に行ってきた！🎄 ド派手なイルミネーションに、想像を超える大行列。 サンタに扮した加藤さんが、来場者にプレゼントを手渡していました🎅 12月25日も",
+      "search_query": "(釈迦如来 OR 大日如来 OR 聖観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: クリスマス会・イルミネーションの話題で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-26T12:14:52+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "14c8a18c2b27",
+      "title": "新年に向け「お札さし」　唐招提寺 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/asahi_region/nation/asahi_region-ASVDT3SXYVDTPOMB002M?fm=latestnews",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-26T12:12:06.865287+09:00",
+      "published_at": "2026-12-26T10:45:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/asahi_region/m_asahi_region-ASVDT3SXYVDTPOMB002M.jpg",
+      "description": "奈良市の唐招提寺で25日、正月三が日に参拝者に授与する「千手観音守護札」をわらの束にさす「お札さし」…",
+      "search_query": "(千手観音 OR 十一面観音 OR 愛染明王)",
+      "ai": {
+        "score": 45,
+        "category": "寺院の行事",
+        "duplicate": true,
+        "reason": "唐招提寺の守護札準備は配信済みと同じ出来事で重複",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-26T12:14:56+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "a00abcc693ee",
+      "title": "岐阜の六ヶ寺で七福神の秘仏を一斉に御開帳「新春夢めぐり」 令和9年は1月10日（日）まで延長 - 時事ドットコム",
+      "url": "https://www.jiji.com/jc/article?k=000000001.000197345&g=prt",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-26T12:12:04.571576+09:00",
+      "published_at": "2026-12-26T11:45:00+09:00",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/197345/1/197345-1-daaf8262420ff794cba0dc7f233253ab-1600x1137.jpg",
+      "description": "［宗教法人瑞巖寺］16年目を迎える「ぎふ七福神めぐり」。三が日を過ぎた週末もゆっくりお参りいただけます岐阜市・各務原市の六ヶ寺でつくる「ぎふ七福神めぐり」は、令和9年1月3日（日）から10日（日）までの8日間、新春恒例の特別御開帳「新春夢めぐり」を開きます。期間中は、ふだんは拝むことのできない各寺の七福神の秘仏にお参りでき、六ヶ寺をめぐって御朱印を集めると七福神の福を一枚の色紙に納められます。今年は例年より期間を延ばして10日（日）までとし、混み合う三が日を避けて、週末や平日にもゆっくりお参りい…",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 50,
+        "category": "秘仏・御開帳・特別公開",
+        "duplicate": true,
+        "reason": "ぎふ七福神めぐり特別御開帳は配信済みと重複。期間延長の続報",
+        "event": {
+          "event_name": "ぎふ七福神めぐり 新春夢めぐり 特別御開帳",
+          "place": "岐阜市・各務原市の六ヶ寺",
+          "start_date": "2027-01-03",
+          "end_date": "2027-01-10"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-26T12:14:56+09:00",
+        "score_version": 12,
+        "page_checked": true,
+        "page_date": "2026-12-26"
+      }
+    },
     {
       "title": "東京藝術大学大学美術館 「出光美術館開館60周年記念　藝大でみる珠玉の出光コレクション」（3月27日~5月23日）",
       "url": "https://museum.geidai.ac.jp/",
@@ -12998,140 +13127,6 @@
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-25T07:16:45+09:00",
         "score_version": 12
-      }
-    },
-    {
-      "id": "1f02935b1a0f",
-      "title": "鎌倉歴史文化交流館 館外初出陳の『沙石集』など展示 企画展「無住がみた鎌倉」 ２月27日まで - タウンニュース",
-      "url": "https://www.townnews.co.jp/0602/2026/12/25/867473.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-25T07:12:20.310010+09:00",
-      "published_at": "2026-12-25T00:00:00+09:00",
-      "image_url": "https://www.townnews.co.jp/0602/images/a001501340_01.jpg",
-      "description": "鎌倉歴史文化交流館（扇ガ谷１の５の１）で、企画展「無住がみた鎌倉―仏法と世俗をつなぐ遁世僧のまなざし―」が開催されている。期間は来年２月27日（土）まで。 今年、生誕８...",
-      "search_query": "\"鎌倉大仏\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 58,
-        "category": "展覧会",
-        "duplicate": false,
-        "reason": "中世の僧・無住の企画展。仏像主役でなく開催中で2月まで",
-        "event": {
-          "event_name": "企画展「無住がみた鎌倉」",
-          "place": "鎌倉歴史文化交流館（神奈川県鎌倉市）",
-          "start_date": "",
-          "end_date": "2027-02-27"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-25T07:16:45+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "bc0232d7af9d",
-      "title": "脳科学者・茂木健一郎が語るマリア観音 弾圧を生き抜いた日本独自の知恵となごみの精神 (2026年12月25日掲載) - ライブドアニュース",
-      "url": "https://news.livedoor.com/topics/detail/33149574/?_clicked=echoes_list",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-25T07:12:18.563438+09:00",
-      "published_at": "2026-12-25T05:31:46+09:00",
-      "image_url": "https://image.news.livedoor.com/newsimage/stf/3/2/329f5_1845_a321ff64_21a7914e.jpg",
-      "description": "茂木健一郎氏が動画で、AI制作のアニメ「マリア観音のなごみ」について語った。弾圧下でも観音と称して祈った日本の知恵を、国際的にも広まってほしいと主張。まつりずしや着物の裏勝りも例に挙げ、反発せず工夫する「なごみ」の道を説いた",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "AIアニメと動画の話で仏像の公開や行事と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-25T07:16:45+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "5b554ba8936e",
-      "title": "NHK名古屋、クリスマス当日夜に“仏教”テーマのドキュメンタリー放送『歩き出すブッダ』 - Infoseek",
-      "url": "https://news.infoseek.co.jp/article/oricon_2500555/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-25T07:12:17.240474+09:00",
-      "published_at": "2026-12-25T07:00:00+09:00",
-      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/oricon/oricon_2500555_0-enlarge.jpg",
-      "description": "NHK名古屋放送局はドキュメンタリー番組『歩き出すブッダ～愛知・大仏師の挑戦～』を25日午後10時から総合テレビ（",
-      "search_query": "(寺宝 OR 仏師)",
-      "ai": {
-        "score": 55,
-        "category": "その他の仏像関連",
-        "duplicate": true,
-        "reason": "本日夜放送の大仏師の番組。配信済みと重複",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "breaking",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-25T07:16:45+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "3f8ceed16d89",
-      "title": "NHK名古屋、クリスマス当日夜に“仏教”テーマのドキュメンタリー放送『歩き出すブッダ』 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/oricon/entertainment/oricon-2500555",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-25T07:12:15.826612+09:00",
-      "published_at": "2026-12-25T07:03:18+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/oricon/m_oricon-2500555.jpg",
-      "description": "NHK名古屋放送局はドキュメンタリー番組『歩き出すブッダ 〜愛知・大仏師の挑戦〜』を25日午後10時から総…",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 50,
-        "category": "その他の仏像関連",
-        "duplicate": true,
-        "reason": "同じ番組の記事で重複",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "breaking",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-25T07:16:45+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-25"
       }
     },
     {
