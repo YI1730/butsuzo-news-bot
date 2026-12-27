@@ -1,6 +1,70 @@
 {
-  "last_updated": "2026-12-28T04:42:36.562183+09:00",
+  "last_updated": "2026-12-28T05:12:02.682063+09:00",
   "items": [
+    {
+      "id": "94bb26c1c3ab",
+      "title": "日向薬師 初薬師 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/eventbank/region/eventbank-10661370",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-28T05:12:02.680263+09:00",
+      "published_at": "2026-12-26T10:00:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/eventbank/m_eventbank-10661370.jpg",
+      "description": "一年間の無病息災と身体健全を祈念 毎月8日は薬師如来の縁日。その中でも一年で最初の1月8日は「初薬師…",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 40,
+        "category": "寺院の行事",
+        "duplicate": true,
+        "reason": "日向薬師の初薬師は配信済みと同じ出来事。配信43時間経過で重複のため大幅減点",
+        "event": {
+          "event_name": "日向薬師 初薬師",
+          "place": "日向薬師宝城坊（神奈川県伊勢原市）",
+          "start_date": "2027-01-08",
+          "end_date": "2027-01-08"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-28T05:15:14+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "f988f2f3435f",
+      "title": "新年に向け「お札さし」 唐招提寺 [奈良県] - 朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDT3SXYVDTPOMB002M.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-28T05:12:01.201584+09:00",
+      "published_at": "2026-12-26T10:45:01+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(千手観音 OR 十一面観音 OR 愛染明王)",
+      "ai": {
+        "score": 45,
+        "category": "寺院の行事",
+        "duplicate": true,
+        "reason": "唐招提寺の初詣準備は配信済みの千手観音守護札作りと同じ話題。重複で減点",
+        "event": {
+          "event_name": "",
+          "place": "唐招提寺（奈良市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-28T05:15:14+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "c862b10927e8",
       "title": "成田市長選　あす投開票 - ｄメニューニュース",
@@ -12778,74 +12842,6 @@
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-26T13:15:01+09:00",
         "score_version": 12
-      }
-    },
-    {
-      "id": "ca2da9360738",
-      "title": "雨降山 大山寺　除夜の鐘 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/eventbank/region/eventbank-10661418",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T13:12:12.235722+09:00",
-      "published_at": "2026-12-26T10:00:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/-/20261218013440/img/dmenu_service-brand-logo_200x200.png",
-      "description": "鐘を撞かなきゃ一年は終われない 伊勢原市の大山寺で行われる除夜の鐘の行事である。大晦日の夜、参拝者…",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 50,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "大晦日の除夜の鐘の案内。仏像には触れず、5日後の行事",
-        "event": {
-          "event_name": "大山寺 除夜の鐘",
-          "place": "大山寺（神奈川県伊勢原市）",
-          "start_date": "2026-12-31",
-          "end_date": "2026-12-31"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-26T13:15:01+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-26"
-      }
-    },
-    {
-      "id": "eaa2b0f3084a",
-      "title": "日向薬師　除夜の鐘 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/eventbank/region/eventbank-10661444",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T13:12:10.263794+09:00",
-      "published_at": "2026-12-26T10:00:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/eventbank/m_eventbank-10661444.jpg",
-      "description": "終わりと始まりに感謝を込めて 伊勢原市にある日本三大薬師のひとつ、日向薬師（日向山 宝城坊）で行わ…",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 50,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "日向薬師の除夜の鐘の案内。数日後で仏像には触れない",
-        "event": {
-          "event_name": "日向薬師 除夜の鐘",
-          "place": "日向薬師宝城坊（神奈川県伊勢原市）",
-          "start_date": "2026-12-31",
-          "end_date": "2026-12-31"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-26T13:15:01+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-26"
       }
     },
     {
