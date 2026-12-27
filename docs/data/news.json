@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-27T16:07:51.357463+09:00",
+  "last_updated": "2026-12-27T16:12:09.812026+09:00",
   "items": [
+    {
+      "id": "7464a8062aca",
+      "title": "歩き出すブッダ ～愛知・大仏師の挑戦～ 令和の若者にむけた仏像とは･･･？ - NHK",
+      "url": "https://www.nhk.or.jp/nagoya/info/articles/310/081/93/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-27T16:12:09.493897+09:00",
+      "published_at": "2026-12-25T17:00:00+09:00",
+      "image_url": "https://www.nhk.or.jp/nagoya/info/articles/310/081/93/img/og.jpg",
+      "description": "【NHK】「大仏師」の称号を持つ江場琳觀さん。めざすのは、「令和に生きる若者を勇気づける仏像」。伝統の枠を超え、試行錯誤する姿を追う。 NHK ONEで見逃し配信！",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 50,
+        "category": "その他の仏像関連",
+        "duplicate": false,
+        "reason": "大仏師の新作仏像を追う番組。見逃し配信中だが公開・開催情報ではなく、配信から47時間経過",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-27T16:14:31+09:00",
+        "score_version": 12,
+        "page_checked": true,
+        "page_date": "2026-12-09"
+      }
+    },
     {
       "id": "95ea8fb355da",
       "title": "大阪市立美術館｜2026.12.26 New 大阪市立美術館 年末年始休館のお知らせ",
@@ -12802,38 +12836,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "温泉施設のラジオ紹介で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-26T01:14:40+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "54a7b41c0a6f",
-      "title": "再処理工場の審査面談に経産省 - 完成遅れで異例の原燃支援 - 奈良新聞",
-      "url": "https://www.nara-np.co.jp/global/2026122401001149.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T01:11:56.884716+09:00",
-      "published_at": "2026-12-24T17:06:17+09:00",
-      "image_url": "https://www.nara-np.co.jp/dbimage/newspack/PN/PN2026122401001155.-.-.CI0003.jpg",
-      "description": "日本原燃の使用済み核燃料再処理工場（青森県六ケ所村）を巡り、原燃と原子力規制委員会が審査会合の進め方を協議する非公開の面談に、経済産業省が同席していることが２４日、分かった。規制当局が行う個別の審査に関する面談に、原子力政策の推進を担う経産省が関わるのは異例。審査の長期化で工場の完成は遅れており、経産省として原燃の対応を支援する狙いがあるとみられる。",
-      "search_query": "\"法隆寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "再処理工場の政治ニュースで無関係",
         "event": {
           "event_name": "",
           "place": "",
