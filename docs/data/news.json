@@ -1,6 +1,196 @@
 {
-  "last_updated": "2026-12-27T15:31:50.763436+09:00",
+  "last_updated": "2026-12-27T16:07:51.357463+09:00",
   "items": [
+    {
+      "id": "95ea8fb355da",
+      "title": "大阪市立美術館｜2026.12.26 New 大阪市立美術館 年末年始休館のお知らせ",
+      "url": "https://www.osaka-art-museum.jp/info/10445",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-27T16:07:51+09:00",
+      "published_at": "2026-12-27T16:07:51+09:00",
+      "image_url": "https://www.osaka-art-museum.jp/themes/custom/osaka_museum/images/ogp.jpg",
+      "description": "大阪市立美術館は、特別展（大規模な美術展）や、館蔵品の展覧会などを開催している、歴史ある大阪の美術館です。",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "美術館の年末年始休館案内で展示内容と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-27T16:10:35+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "fa8bd9ed525b",
+      "title": "奈良でシカの体の一部新たに発見 東大寺境内で - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/2022436?kw=6%E5%8C%97",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-27T16:07:50.827088+09:00",
+      "published_at": "2026-12-26T11:27:02+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/f/9/b/d/f9bd071b65f1f0850006b38a3131c289_1.jpg",
+      "description": "奈良県は１７日、東大寺（奈良市）の境内でシカの体の一部が新たに見つかったと発表した。県によると、専門機関に照会した結果「野生動物による...",
+      "search_query": "\"興福寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "東大寺境内のシカの死骸の話で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-27T16:10:35+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "15bd863b9795",
+      "title": "【寺内大吉記念杯 韋駄天賞 予想】好調・清水裕友は目標不在でも強い！ /KEIRINグランプリシリーズ | 競輪ニュース - netkeirin（ネットケイリン） - netkeirin",
+      "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50717",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-27T16:07:47.589800+09:00",
+      "published_at": "2026-12-27T12:00:00+09:00",
+      "image_url": "https://cdnv2.netkeiba.com/keirin/news/news_image.php?type=news&id=225244",
+      "description": "28日、いわき平競輪場で「KEIRINグランプリ2026」シリーズが開幕する。3日間にわたって開催される「寺内大吉記念杯競輪」は、今年は「韋駄天賞」と「仁王賞」の2つに分かれて行われる。好調の清水裕友は「韋駄天賞」に出場。中四国の強力な機動型不在のメンバーで、自分で戦うレースが多くなりそうだが、近況の清水なら十分にVを狙えそう。今回は、清水の直近データからその戦いぶりを分析。 近況好調の清水裕友(撮影:北山宏一) 清水裕友の直近2開催の成績の詳細は以下。 【清水の直近2開催戦績】 開催着順 防府G3(11月)❶捲 1差 ①捲 ❸HB 小倉G1(11月)1捲 1差 ❻ … 「netkeirin（ネットケイリン）」の競輪予想・最新競輪ニュースをお届けします。",
+      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 競輪の予想記事で寺院・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-27T16:10:32+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "07bb27e190f9",
+      "title": "慶州・鮑石亭址、東屋が消えた跡に何が残る？ - www.famtimes.co.kr",
+      "url": "https://www.famtimes.co.kr/ja/news/articleView.html?idxno=707737",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-27T16:07:44.811159+09:00",
+      "published_at": "2026-12-27T13:10:17+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 10,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "韓国・慶州の遺跡の東屋の話で仏像と関係薄い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-27T16:10:35+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "93d74b3b49ab",
+      "title": "【寺内大吉記念杯 仁王賞 予想】6連勝中！ 年末・地元Vに挑む新田祐大の近況成績を徹底分析/KEIRINグランプリシリーズ | 競輪ニュース - netkeirin（ネットケイリン） - netkeirin",
+      "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50718",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-27T16:07:43.450613+09:00",
+      "published_at": "2026-12-27T14:00:00+09:00",
+      "image_url": "https://cdnv2.netkeiba.com/keirin/news/news_image.php?type=news&id=225242",
+      "description": "28日、いわき平競輪場で「KEIRINグランプリ2026」シリーズが開幕する。3日間にわたって開催される「寺内大吉記念杯競輪」は、今年は「韋駄天賞」と「仁王賞」の2つに分かれて行われる。地元の新田祐大は「仁王賞」に出場。11月の「競輪祭(G1)」で決勝3着、その後のF1戦で貫録の連続完全Vと、勢いをつけてオーラスの地元戦に挑む！ そんな新田の近況成績を分析した。 福島の新田祐大(撮影:北山宏一) 新田祐大の直近3開催は、小倉G1「競輪祭」、和歌山F1、豊橋F1の11走で、戦績の詳細は以下。 【新田の直近3開催戦績】 開催着順 小倉G1(11月)1差 6 4 ②ク ❸ 和歌山… 「netkeirin（ネットケイリン）」の競輪予想・最新競輪ニュースをお届けします。",
+      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 競輪選手の成績分析で寺院・仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-27T16:10:32+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "bb842b343d51",
+      "title": "建物と食、117年の歴史堪能 奈良ホテルが重文指定で記念フェア 令和9年3月末まで（産経新聞） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/6fceb744365828bb7d0f4925a93063d77ed12882",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-27T16:07:40.633487+09:00",
+      "published_at": "2026-12-27T14:17:15+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261227-00000070-san-000-1-view.jpg?exp=10800",
+      "description": "本館が国の重要文化財に指定される奈良ホテル（奈良市高畑町）は「本館・西館を楽しむ記念フェア」を来年3月31日まで開催している。同ホテルは明治42年に「関西の迎賓館」として開業。明治の建築家、辰野金吾",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 5,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "ホテル本館の重文指定記念フェアで寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-27T16:10:35+09:00",
+        "score_version": 12
+      }
+    },
     {
       "title": "九州国立博物館 特別展「菅原道真」（10月9日~12月5日）",
       "url": "https://www.kyuhaku.jp/",
@@ -12656,171 +12846,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-26T01:14:40+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "2362c07edc12",
-      "title": "声優・渡瀬結月＆佐々木李子が初タッグ！新番組『ゆづりこといっしょ』がニコニコチャンネルプラスで本日チャンネルオープン！ - ニコニコニュース",
-      "url": "https://news.nicovideo.jp/watch/nw20178807?news_ref=top_newComments",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T01:11:55.855972+09:00",
-      "published_at": "2026-12-25T22:48:21+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "\"薬師寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 声優の新番組告知で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-26T01:14:35+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "7464a8062aca",
-      "title": "歩き出すブッダ ～愛知・大仏師の挑戦～ 令和の若者にむけた仏像とは･･･？ - NHK",
-      "url": "https://www.nhk.or.jp/nagoya/info/articles/310/081/93/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T01:11:54.488200+09:00",
-      "published_at": "2026-12-26T00:01:12+09:00",
-      "image_url": "https://www.nhk.or.jp/nagoya/info/articles/310/081/93/img/og.jpg",
-      "description": "【NHK】「大仏師」の称号を持つ江場琳觀さん。めざすのは、「令和に生きる若者を勇気づける仏像」。伝統の枠を超え、試行錯誤する姿を追う。 NHK ONEで見逃し配信！",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 62,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "大仏師の挑戦を追う番組で仏像関連。配信直後だが見逃し配信のみ",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-26T01:14:40+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-09"
-      }
-    },
-    {
-      "id": "a64b1557fa4c",
-      "title": "仏像愛好家必見「歩き出すブッダ」 NHK「新たな挑戦を多くの方々に知って頂きたい」 (2026年12月24日掲載) - ライブドアニュース",
-      "url": "https://news.livedoor.com/topics/detail/33141212/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T00:12:06.519931+09:00",
-      "published_at": "2026-12-24T10:00:00+09:00",
-      "image_url": "https://image.news.livedoor.com/newsimage/stf/9/2/928fe_929_ccc0e618_1af94069.jpg",
-      "description": "NHK名古屋が仏師・江場琳觀さんに密着した番組を12月25日夜10時に放送する。大学の依頼で歩き出す新たな仏像「旅に出るブッダ」を作る9カ月を追った。語りは尾上右近が務め、放送後1週間はNHK ONEで見逃し配信されるという",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 55,
-        "category": "その他の仏像関連",
-        "duplicate": false,
-        "reason": "放送は12/25夜で終了済み。見逃し配信1週間あり。仏像制作の話題だが速報性は低い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-26T00:14:46+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "fc9c36715410",
-      "title": "世界遺産・東寺で特別ライトアップイベント「東寺月回廊」2027年2月3日から開催！優先入場券は「ＥＸ旅先予約」で販売開始！ - PR TIMES",
-      "url": "https://prtimes.com/main/html/rd/p/000000166.000026909.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T00:12:04.168796+09:00",
-      "published_at": "2026-12-24T15:00:02+09:00",
-      "image_url": "https://prcdn.freetls.fastly.net/release_image/26909/166/26909-166-df0f7a428a5b760bb9058e320d1725fc-2092x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "description": "東海旅客鉄道株式会社のプレスリリース（2026年12月24日 15時00分）世界遺産・東寺で特別ライトアップイベント「東寺月回廊」2027年2月3日から開催！優先入場券は「ＥＸ旅先予約」で販売開始！",
-      "search_query": "\"東寺\" 京都 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 55,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "ライトアップで仏像不在の上限60点。2027年2月開催で先の予定",
-        "event": {
-          "event_name": "東寺月回廊",
-          "place": "東寺（京都市南区）",
-          "start_date": "2027-02-03",
-          "end_date": "2027-03-14"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-26T00:14:46+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-24"
-      }
-    },
-    {
-      "id": "5016c6598c46",
-      "title": "京都“東寺月回廊”｜五重塔と数万個の竹あかりが彩る冬の夜 - Dtimes",
-      "url": "https://dtimes.jp/post-1522045/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T00:12:03.937272+09:00",
-      "published_at": "2026-12-24T15:20:51+09:00",
-      "image_url": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-675d49c1437978ce3c281ce39c91adc9-20261224-735179.jpg",
-      "description": "京都の世界遺産・東寺で“東寺月回廊”が2027年2月3日から3月14日まで開催されます。国宝・五重塔のライトアップと数万個の竹あかりが共演し、専用入口を使える優先入場券は「ＥＸ旅先予約」限定で販売中です。",
-      "search_query": "\"東寺\" 京都 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 40,
-        "category": "寺院の行事",
-        "duplicate": true,
-        "reason": "東寺月回廊の重複記事。ライトアップのみで仏像なし",
-        "event": {
-          "event_name": "東寺月回廊",
-          "place": "東寺（京都市南区）",
-          "start_date": "2027-02-03",
-          "end_date": "2027-03-14"
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-26T00:14:46+09:00",
         "score_version": 12
       }
     },
@@ -28488,37 +28513,6 @@
         "category": "その他の仏像関連",
         "duplicate": false,
         "reason": "結婚式案内で仏像の公開ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T16:14:58+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "dc491dae102c",
-      "title": "加西市 お知らせ｜令和9年度「地域文化財総合活用推進事業」（文化庁補助金）の募集",
-      "url": "https://www.city.kasai.hyogo.jp/site/kyoiku/65460.html",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-27T21:12:15+09:00",
-      "published_at": "2026-11-27T21:12:15+09:00",
-      "image_url": "",
-      "description": "",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "補助金募集の案内で仏像と無関係",
         "event": {
           "event_name": "",
           "place": "",
