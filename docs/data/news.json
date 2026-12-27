@@ -1,6 +1,75 @@
 {
-  "last_updated": "2026-12-28T05:12:02.682063+09:00",
+  "last_updated": "2026-12-28T06:12:19.005655+09:00",
   "items": [
+    {
+      "id": "eaa2b0f3084a",
+      "title": "日向薬師　除夜の鐘 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/eventbank/region/eventbank-10661444",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-28T06:12:19.004669+09:00",
+      "published_at": "2026-12-26T10:00:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/eventbank/m_eventbank-10661444.jpg",
+      "description": "終わりと始まりに感謝を込めて 伊勢原市にある日本三大薬師のひとつ、日向薬師（日向山 宝城坊）で行わ…",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 72,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "日向薬師の除夜の鐘。寺院行事で数日後に開催。配信から44時間経過だが日もち情報",
+        "event": {
+          "event_name": "日向薬師 除夜の鐘",
+          "place": "日向薬師 宝城坊（神奈川県伊勢原市）",
+          "start_date": "2026-12-31",
+          "end_date": "2026-12-31"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-28T06:18:34+09:00",
+        "score_version": 12,
+        "page_checked": true,
+        "page_date": "2026-12-26",
+        "post_text": "大みそかの夜、日向薬師で除夜の鐘。0時からは訪れた人みんなが撞けて、国指定重要文化財の秘仏・鉈彫薬師三尊像も御開帳されるらしい。鐘撞きは1時まで、公共交通の深夜運行はなく、かなり冷え込むそう。",
+        "post_attempts": 1,
+        "post_format": 7,
+        "notified": true
+      }
+    },
+    {
+      "id": "ab5917ec6cee",
+      "title": "マンション新設時「店舗設置を」 商店街対象に要請へ 東京・大田区 - 朝日新聞",
+      "url": "https://www.asahi.com/articles/DA3S16616149.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-28T06:12:15.689459+09:00",
+      "published_at": "2026-12-28T05:00:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: マンション新設と商店街の話で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-28T06:18:32+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "94bb26c1c3ab",
       "title": "日向薬師 初薬師 - ｄメニューニュース",
@@ -12778,70 +12847,6 @@
         "score_version": 12,
         "page_checked": true,
         "page_date": "2026-12-25"
-      }
-    },
-    {
-      "id": "bc0232d7af9d",
-      "title": "脳科学者・茂木健一郎が語るマリア観音 弾圧を生き抜いた日本独自の知恵となごみの精神 (2026年12月25日掲載) - ライブドアニュース",
-      "url": "https://news.livedoor.com/topics/detail/33149574/?_clicked=echoes_list",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T13:12:14.590522+09:00",
-      "published_at": "2026-12-25T05:31:46+09:00",
-      "image_url": "https://image.news.livedoor.com/newsimage/stf/3/2/329f5_1845_a321ff64_21a7914e.jpg",
-      "description": "茂木健一郎氏が動画で、AI制作のアニメ「マリア観音のなごみ」について語った。弾圧下でも観音と称して祈った日本の知恵を、国際的にも広まってほしいと主張。まつりずしや着物の裏勝りも例に挙げ、反発せず工夫する「なごみ」の道を説いた",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 25,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "マリア観音の語りとAIアニメの話で、実際の仏像公開ではない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-26T13:15:01+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "545ec237d0fd",
-      "title": "奈良県全39市町村・173校を網羅 小学校から探せる空手教室ガイド「奈良空手ナビ」を公開 - Howl.link",
-      "url": "https://t.co/DOgf0Ip2nY",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-26T13:12:13.448878+09:00",
-      "published_at": "2026-12-26T10:00:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "\"西大寺\" 奈良 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 2,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "空手教室ガイドで仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-26T13:15:01+09:00",
-        "score_version": 12
       }
     },
     {
