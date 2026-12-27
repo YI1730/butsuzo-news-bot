@@ -195,5 +195,17 @@
     "use_media_upload": true,
     "enabled": true,
     "until": "2026-12-29"
+  },
+  {
+    "id": "butsulog-307",
+    "label": "仏ログ（1回だけ）",
+    "weekdays": [
+      "*"
+    ],
+    "time": "23:00",
+    "text": "【仏ログ】衣文が、うろこのような変わった形をしている。下顎は大きく張っている。潮来市大生の観音寺で拝した聖観音像。訪問が珍しかったのか、「なんだ、なんだ」という不思議そうな顔で人が集まってきた。",
+    "image_url": "https://butsuzolink.com/wp-content/uploads/2026/12/butsulog-307.jpg",
+    "use_media_upload": true,
+    "enabled": false
   }
 ]
