@@ -3086,38 +3086,6 @@
    "news_candidate": true
   },
   {
-   "id": "d1bb80ca38d6",
-   "event_name": "名品ギャラリー 1F-1 彫刻 仏像入門（平成知新館）",
-   "place": "京都国立博物館（京都府京都市）",
-   "place_key": "京都国立博物館",
-   "start": "2027-01-01",
-   "end": "",
-   "category": "展覧会",
-   "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02",
-   "source_title": "京都国立博物館（京都府京都市） 名品ギャラリー 1F-1 彫刻 仏像入門（平成知新館）",
-   "source_score": 0,
-   "first_seen": "2026-12-07T11:43:09+09:00",
-   "reminded": [],
-   "origin": "museum",
-   "remind": false,
-   "exhibit_score": 62,
-   "exhibit_reason": "常設の仏像入門展示。開幕は先で仏像が主役だが小規模のため中程度"
-  },
-  {
-   "id": "b2dd96767476",
-   "event_name": "宋時代へのあこがれ―中国と日本をつなぐ美の古典―",
-   "place": "東京国立博物館 東洋館（東京都台東区）",
-   "place_key": "東京国立博物館東",
-   "start": "2027-01-01",
-   "end": "2027-03-22",
-   "category": "展覧会",
-   "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2778",
-   "source_title": "東京国立博物館｜予告 宋時代へのあこがれ―中国と日本をつなぐ美の古典― 2027年1月1日（金）～2027年3月22…",
-   "source_score": 35,
-   "first_seen": "2026-12-24T11:14:48+09:00",
-   "reminded": []
-  },
-  {
    "id": "e7949e93996b",
    "event_name": "岡寺 開帳法要・新春やくよけ護摩供法要（1月1日）",
    "place": "岡寺（奈良県明日香村）",
@@ -3187,6 +3155,24 @@
    "source_score": 62,
    "first_seen": "2026-12-28T04:14:45+09:00",
    "reminded": []
+  },
+  {
+   "id": "d1bb80ca38d6",
+   "event_name": "名品ギャラリー 1F-1 彫刻 仏像入門（平成知新館）",
+   "place": "京都国立博物館（京都府京都市）",
+   "place_key": "京都国立博物館",
+   "start": "2027-01-01",
+   "end": "",
+   "category": "展覧会",
+   "source_url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=02",
+   "source_title": "京都国立博物館（京都府京都市） 名品ギャラリー 1F-1 彫刻 仏像入門（平成知新館）",
+   "source_score": 0,
+   "first_seen": "2026-12-07T11:43:09+09:00",
+   "reminded": [],
+   "origin": "museum",
+   "remind": false,
+   "exhibit_score": 62,
+   "exhibit_reason": "常設の仏像入門展示。開幕は先で仏像が主役だが小規模のため中程度"
   },
   {
    "id": "3b5522847f48",
@@ -3882,21 +3868,6 @@
    "news_candidate": true
   },
   {
-   "id": "ad6db7368ae8",
-   "event_name": "法華経の美術――つくるとは、願うこと",
-   "place": "サントリー美術館（東京都港区）",
-   "place_key": "サントリー美術館",
-   "start": "",
-   "end": "2027-02-07",
-   "category": "展覧会",
-   "source_url": "https://artexhibition.jp/topics/news/20261227-AEJ3071463/",
-   "source_title": "【レポート】象と獅子の背には誰がいた？ 十一面観音に残る平安時代の面にも注目 サントリー美術館「法華経の美術――つくるとは、願うこと」 2月7日まで - 美術展ナビ",
-   "source_score": 72,
-   "first_seen": "2026-12-28T10:16:07+09:00",
-   "reminded": [],
-   "news_candidate": true
-  },
-  {
    "id": "ba0e81c6ab5d",
    "event_name": "中山寺 大涅槃図公開（2月11日〜2月18日）",
    "place": "中山寺（兵庫県宝塚市）",
@@ -4325,26 +4296,6 @@
    "reminded": []
   },
   {
-   "id": "ec11db7c03ec",
-   "event_name": "国宝 三井寺のすべて",
-   "place": "東京国立博物館（東京都）",
-   "place_key": "東京国立博物館",
-   "start": "2027-04-20",
-   "end": "2027-06-13",
-   "category": "展覧会",
-   "source_url": "https://www.museum.or.jp/event/127356",
-   "source_title": "特別展「国宝 三井寺のすべて」 東京国立博物館 | 東京都（2027年4月20日〜6月13日）",
-   "source_score": 50,
-   "first_seen": "2026-12-24T11:14:48+09:00",
-   "reminded": [
-    "found"
-   ],
-   "origin": "exhibition",
-   "remind": false,
-   "exhibit_score": 88,
-   "exhibit_reason": "東博の大型特別展、三井寺(園城寺)は優先寺院。先の予定でも減点なし"
-  },
-  {
    "id": "92d744c1e316",
    "event_name": "特別展「弘法大師空海―高野山の至宝と信仰のひろがり―」",
    "place": "九州国立博物館（福岡県太宰府市）",
@@ -4357,26 +4308,6 @@
    "source_score": 50,
    "first_seen": "2026-12-11T15:16:27+09:00",
    "reminded": []
-  },
-  {
-   "id": "acfc82911400",
-   "event_name": "春季特別展 「湯の街のほとけとかみ ―温泉と薬師信仰の美術―（仮称）」",
-   "place": "龍谷ミュージアム（京都府京都市）",
-   "place_key": "龍谷ミュージアム",
-   "start": "2027-04-24",
-   "end": "2027-06-20",
-   "category": "展覧会",
-   "source_url": "https://museum.ryukoku.ac.jp/exhibition/index.html",
-   "source_title": "龍谷ミュージアム（京都府京都市） 春季特別展 「湯の街のほとけとかみ ―温泉と薬師信仰の美術―（仮称）」",
-   "source_score": 0,
-   "first_seen": "2026-11-09T10:03:29+09:00",
-   "reminded": [
-    "found"
-   ],
-   "origin": "museum",
-   "remind": false,
-   "exhibit_score": 72,
-   "exhibit_reason": "薬師信仰の仏像・美術展。仮称で詳細は少なく、開幕は先だが先の予定として減点せず"
   },
   {
    "id": "7d0f0a995505",
@@ -4432,7 +4363,9 @@
    "source_title": "コラム｜京都・滋賀で開催！2027年注目展覧会【Vol.2】 - 京都新聞デジタル",
    "source_score": 72,
    "first_seen": "2026-12-25T19:17:27+09:00",
-   "reminded": [],
+   "reminded": [
+    "found"
+   ],
    "news_candidate": true
   },
   {
@@ -4562,6 +4495,20 @@
    "reminded": []
   },
   {
+   "id": "09f03d84814e",
+   "event_name": "補陀洛山寺 秘仏御本尊御開帳（7月10日）",
+   "place": "補陀洛山寺（和歌山県那智勝浦町）",
+   "place_key": "補陀洛山寺",
+   "start": "2027-07-10",
+   "end": "2027-07-10",
+   "category": "秘仏・御開帳・特別公開",
+   "source_url": "https://saikoku33.gr.jp/event_schedule_2027.pdf#page=1&09f03d84814e",
+   "source_title": "補陀洛山寺 秘仏御本尊御開帳（7月10日）｜西国三十三所 令和9年行事スケジュール",
+   "source_score": 85,
+   "first_seen": "2026-12-25T12:34:09+09:00",
+   "reminded": []
+  },
+  {
    "id": "662d6be11dcb",
    "event_name": "シリーズ展 仏教の思想と文化 特集展示：アジアの万神殿（仮称）",
    "place": "龍谷ミュージアム（京都府京都市）",
@@ -4578,20 +4525,6 @@
    "remind": false,
    "exhibit_score": 68,
    "exhibit_reason": "アジアの神々を扱う仏教美術の特集展示。仏像が含まれる見込みだが詳細不明で、開幕は遠い"
-  },
-  {
-   "id": "09f03d84814e",
-   "event_name": "補陀洛山寺 秘仏御本尊御開帳（7月10日）",
-   "place": "補陀洛山寺（和歌山県那智勝浦町）",
-   "place_key": "補陀洛山寺",
-   "start": "2027-07-10",
-   "end": "2027-07-10",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://saikoku33.gr.jp/event_schedule_2027.pdf#page=1&09f03d84814e",
-   "source_title": "補陀洛山寺 秘仏御本尊御開帳（7月10日）｜西国三十三所 令和9年行事スケジュール",
-   "source_score": 85,
-   "first_seen": "2026-12-25T12:34:09+09:00",
-   "reminded": []
   },
   {
    "id": "61dec5303d72",
@@ -4853,5 +4786,5 @@
    "reminded": []
   }
  ],
- "last_updated": "2026-12-28T10:16:07+09:00"
+ "last_updated": "2026-12-28T10:26:00+09:00"
 }
