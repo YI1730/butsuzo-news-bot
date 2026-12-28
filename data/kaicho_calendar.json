@@ -3175,6 +3175,20 @@
    "exhibit_reason": "常設の仏像入門展示。開幕は先で仏像が主役だが小規模のため中程度"
   },
   {
+   "id": "b2dd96767476",
+   "event_name": "宋時代へのあこがれ―中国と日本をつなぐ美の古典―",
+   "place": "東京国立博物館 東洋館（東京都台東区）",
+   "place_key": "東京国立博物館東",
+   "start": "2027-01-01",
+   "end": "2027-03-22",
+   "category": "展覧会",
+   "source_url": "https://www.tnm.jp/modules/r_free_page/index.php?id=2778",
+   "source_title": "東京国立博物館｜予告 宋時代へのあこがれ―中国と日本をつなぐ美の古典― 2027年1月1日（金）～2027年3月22…",
+   "source_score": 35,
+   "first_seen": "2026-12-28T11:16:17+09:00",
+   "reminded": []
+  },
+  {
    "id": "3b5522847f48",
    "event_name": "伊豆の仏像展",
    "place": "MOA美術館（静岡県熱海市）",
@@ -3433,6 +3447,20 @@
    "first_seen": "2026-12-21T13:14:45+09:00",
    "reminded": [],
    "news_candidate": true
+  },
+  {
+   "id": "8a0f575dceb0",
+   "event_name": "三好桃加 個展「仁王像たちのオフの日. 2027 冬」",
+   "place": "THE GALLERY OMOTESANDO（東京都渋谷区）",
+   "place_key": "THEGALLE",
+   "start": "2027-01-09",
+   "end": "2027-02-07",
+   "category": "展覧会",
+   "source_url": "https://news.dellows.jp/1877137/",
+   "source_title": "三好桃加、THE GALLERY OMOTESANDOで個展 2027年1月9日から - Dellows News",
+   "source_score": 58,
+   "first_seen": "2026-12-28T11:16:17+09:00",
+   "reminded": []
   },
   {
    "id": "eda5ac063e2e",
@@ -3868,6 +3896,21 @@
    "news_candidate": true
   },
   {
+   "id": "ad6db7368ae8",
+   "event_name": "法華経の美術――つくるとは、願うこと",
+   "place": "サントリー美術館（東京都港区）",
+   "place_key": "サントリー美術館",
+   "start": "",
+   "end": "2027-02-07",
+   "category": "展覧会",
+   "source_url": "https://artexhibition.jp/topics/news/20261227-AEJ3071463/",
+   "source_title": "【レポート】象と獅子の背には誰がいた？ 十一面観音に残る平安時代の面にも注目 サントリー美術館「法華経の美術――つくるとは、願うこと」 2月7日まで - 美術展ナビ",
+   "source_score": 72,
+   "first_seen": "2026-12-28T11:16:17+09:00",
+   "reminded": [],
+   "news_candidate": true
+  },
+  {
    "id": "ba0e81c6ab5d",
    "event_name": "中山寺 大涅槃図公開（2月11日〜2月18日）",
    "place": "中山寺（兵庫県宝塚市）",
@@ -4294,6 +4337,26 @@
    "source_score": 35,
    "first_seen": "2026-12-22T16:16:22+09:00",
    "reminded": []
+  },
+  {
+   "id": "ec11db7c03ec",
+   "event_name": "国宝 三井寺のすべて",
+   "place": "東京国立博物館（東京都）",
+   "place_key": "東京国立博物館",
+   "start": "2027-04-20",
+   "end": "2027-06-13",
+   "category": "展覧会",
+   "source_url": "https://www.museum.or.jp/event/127356",
+   "source_title": "特別展「国宝 三井寺のすべて」 東京国立博物館 | 東京都（2027年4月20日〜6月13日）",
+   "source_score": 50,
+   "first_seen": "2026-12-28T11:16:17+09:00",
+   "reminded": [
+    "found"
+   ],
+   "origin": "exhibition",
+   "remind": false,
+   "exhibit_score": 88,
+   "exhibit_reason": "東博の大型特別展、園城寺(三井寺)は優先寺院。先の予定でも減点なし"
   },
   {
    "id": "92d744c1e316",
@@ -4786,5 +4849,5 @@
    "reminded": []
   }
  ],
- "last_updated": "2026-12-28T10:26:00+09:00"
+ "last_updated": "2026-12-28T11:16:17+09:00"
 }
