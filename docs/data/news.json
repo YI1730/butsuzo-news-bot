@@ -1,6 +1,70 @@
 {
-  "last_updated": "2026-12-29T10:54:32.218557+09:00",
+  "last_updated": "2026-12-29T11:12:03.920881+09:00",
   "items": [
+    {
+      "id": "4a23799e619b",
+      "title": "車中で見つかった仏像 - osaka style",
+      "url": "https://osaka.style/news/81849/4-2187/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-29T11:12:03.919066+09:00",
+      "published_at": "2026-12-27T21:09:17+09:00",
+      "image_url": "https://osaka.style/news/wp-content/uploads/2026/12/4-37.jpg",
+      "description": "車中で見つかった仏像",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 25,
+        "category": "事件・被害",
+        "duplicate": false,
+        "reason": "車中で見つかった仏像。詳細不明で内容が薄く、配信から38時間経過し速報性も低い",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-29T11:14:25+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "d3ab3a6bf684",
+      "title": "平等院鳳凰堂で本尊のお身拭い式 ほこり落とし、安らかな新年を祈願 [京都府] - 朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVDX3VGWVDXPLZB006M.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-29T11:12:01.291149+09:00",
+      "published_at": "2026-12-29T10:45:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
+      "ai": {
+        "score": 30,
+        "category": "寺院の行事",
+        "duplicate": true,
+        "reason": "平等院のお身拭い式はNHKの記事が配信済みで重複。第一報ではなく大きく減点",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-29T11:14:25+09:00",
+        "score_version": 12
+      }
+    },
     {
       "title": "愛媛県歴史文化博物館 特別展「江戸時代　四国遍路の旅－「遍路日記」の世界－」（2月20日~4月5日）",
       "url": "https://www.i-rekihaku.jp/",
@@ -13697,69 +13761,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "テレビ番組情報で善光寺訪問のみ。仏像への言及なく宣伝目的",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-27T23:34:31+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "13aac3b982f2",
-      "title": "２０２６年 本宮・大玉この一年▶下◀ 大玉 自治体間絆の強化 - 47NEWS",
-      "url": "https://www.47news.jp/15436679.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-27T23:30:54.670817+09:00",
-      "published_at": "2026-12-26T05:32:00+09:00",
-      "image_url": "https://img.cf.47news.jp/public/photo/e684b1cf2ca8e234142dc50a5693d30a/photo.jpg",
-      "description": "大玉村では電子投票の復活、自治体間の絆の強化、遊休農地の解消に向けた取り組みなどが話題を呼んだ。 村議会は１２月定例会で、村長選・村議選の電子投票に関する条例に「当分実施しない」と加えていた付則を削",
-      "search_query": "\"勝常寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 地方村の一年回顧で仏教と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-27T23:34:28+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "18d8f7f141f6",
-      "title": "【準公認】国宝X崇福寺 (@sofukuji) on X - Howl.link",
-      "url": "https://t.co/9H0ZE5USkL",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-27T23:30:53.353310+09:00",
-      "published_at": "2026-12-26T08:32:05+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 15,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "X投稿へのリンクのみで内容不明。配信価値なし",
         "event": {
           "event_name": "",
           "place": "",
