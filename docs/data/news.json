@@ -1,6 +1,74 @@
 {
-  "last_updated": "2026-12-30T01:12:13.201570+09:00",
+  "last_updated": "2026-12-30T02:12:11.092359+09:00",
   "items": [
+    {
+      "id": "1e6d437c9757",
+      "title": "長野市 お知らせ｜善光寺御開帳に向けビッグサインを設置",
+      "url": "https://www.city.nagano.nagano.jp/n042000/news/p018827.html",
+      "source": "official_site",
+      "site_kind": "gov",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2026-12-30T02:12:11+09:00",
+      "published_at": "2026-12-30T02:12:11+09:00",
+      "image_url": "https://www.city.nagano.nagano.jp/shared/images/sns/logo.jpg",
+      "description": "",
+      "ai": {
+        "score": 80,
+        "category": "その他の仏像関連",
+        "duplicate": false,
+        "reason": "善光寺御開帳(2027年)の準備告知。看板設置のみで先の予定、公式の一次情報だが小話題",
+        "event": {
+          "event_name": "善光寺御開帳 ビッグサイン設置",
+          "place": "善光寺(長野県長野市)",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "公開・展示",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-30T02:17:02+09:00",
+        "score_version": 12,
+        "post_text": "令和9年4月開幕の善光寺御開帳まで100日。長野駅の善光寺口駅前広場に大きなビッグサインが立ち、12月25日に除幕式があったそう。新しいフォトスポットになるみたい。",
+        "post_attempts": 1,
+        "post_format": 7,
+        "notified": true
+      }
+    },
+    {
+      "id": "0b39411d8670",
+      "title": "奈良 薬師寺で仏像のほこり取り除く「お身拭い」 - NHKニュース",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261229de99247",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-30T02:12:09.548460+09:00",
+      "published_at": "2026-12-29T18:57:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 30,
+        "category": "寺院の行事",
+        "duplicate": true,
+        "reason": "薬師寺お身拭いは配信済みと同じ出来事。行事も終了済みで重複のため大幅減点",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-30T02:17:02+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "d977e0ba88be",
       "title": "除夜の鐘を前に１年の汚れ落とす　日本三大名鐘「三井の晩鐘」すす払い　滋賀・大津市 - ｄメニューニュース",
@@ -12730,38 +12798,6 @@
         "category": "無関係",
         "duplicate": false,
         "reason": "キャッシュレス決済の宣伝が主目的で仏像に触れない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-28T16:19:11+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "d86a3ccc263a",
-      "title": "５ 失敗や不完全は当然のこと。 | 清水の舞台で、AIの話を。 | 森清顕✕松原仁 - ほぼ日",
-      "url": "https://www.1101.com/n/s/kiyomizudera_ai/2026-12-28.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-28T16:12:39.065511+09:00",
-      "published_at": "2026-12-28T11:00:00+09:00",
-      "image_url": "https://www.1101.com/n/s/wp-content/uploads/2026/12/og_kiyomizudera_ai_ja_1797564335_ddef9e791beb.jpg",
-      "description": "清水寺でのAIの話、第５回は「失敗」についての話。失敗は人間だけのものではなく、実はAIの学習も失敗がベースなんだとか。松原さんからは「人間は逆にそこでなんでもAIにやってもらわず、タフになることも必要」なんて言葉も。",
-      "search_query": "\"清水寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "AI対談連載で仏像と無関係",
         "event": {
           "event_name": "",
           "place": "",
@@ -28698,37 +28734,6 @@
         "post_header": "【展示終了まぢか】",
         "post_format": 7,
         "notified": true
-      }
-    },
-    {
-      "id": "78e3b352cc66",
-      "title": "興福寺｜2026.11.29 【休憩所イベント】第10回個展",
-      "url": "https://www.kohfukuji.com/news/2388/",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-29T07:11:57+09:00",
-      "published_at": "2026-11-29T07:11:57+09:00",
-      "image_url": "",
-      "description": "",
-      "ai": {
-        "score": 15,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "興福寺休憩所の個展案内で仏像なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-29T13:32:07+09:00",
-        "score_version": 10
       }
     },
     {
