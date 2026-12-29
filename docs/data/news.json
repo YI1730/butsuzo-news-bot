@@ -1,6 +1,101 @@
 {
-  "last_updated": "2026-12-29T15:31:53.448053+09:00",
+  "last_updated": "2026-12-29T16:12:17.747397+09:00",
   "items": [
+    {
+      "id": "d5445b75ab3f",
+      "title": "『南田南弁護士』事務所代表・広川凪沙役の平岩紙、芦田愛菜らに感謝 感動的な集合ショット【撮了コメント】 - 朝日新聞",
+      "url": "https://www.asahi.com/and/entertainment/17168326",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-29T16:12:17.746107+09:00",
+      "published_at": "2026-12-27T19:40:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ドラマ出演者の感謝コメントで仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2026-12-29T16:15:29+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "a7c5f929c3ce",
+      "title": "【関西プレビュー】特別展示「宙～宇宙遊泳～」藤田美術館で1月6日から 国宝・曜変天目茶碗からひもとく、宇宙へのまなざし - 美術展ナビ",
+      "url": "https://artexhibition.jp/topics/news/20261216-AEJ3062688/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-29T16:12:07.227764+09:00",
+      "published_at": "2026-12-28T03:38:00+09:00",
+      "image_url": "https://artexhibition.jp/wp-content/uploads/2026/12/2761ea99d420ecca73ac4316a64a969a.jpg",
+      "description": "藤田美術館（大阪府大阪市）で「宙～宇宙遊泳～」が2027年1月6日から開催されます。 人はなぜ、空を見上げるのでしょう。 ただ美しいからでしょうか。そこに未知の世界が広がり、行くことの叶わない場所だからでしょうか。天空は",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 30,
+        "category": "展覧会",
+        "duplicate": false,
+        "reason": "曜変天目茶碗が主題の宇宙展で仏教色が薄く、仏像と関係が弱い。展覧会告知で鮮度減点なし",
+        "event": {
+          "event_name": "特別展示「宙～宇宙遊泳～」",
+          "place": "藤田美術館（大阪府大阪市）",
+          "start_date": "2027-01-06",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-29T16:15:31+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "5cf0857f9094",
+      "title": "近江八景の１つ「三井の晩鐘」年末恒例のすす払い - au Webポータル",
+      "url": "https://article.auone.jp/524e8e3b-3a5b-4a9b-b7d9-c1a207631383",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-29T16:12:05.046761+09:00",
+      "published_at": "2026-12-28T18:38:17+09:00",
+      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/28/https___news_jp_i_1510218588522086991_w1280.webp",
+      "description": "近江八景の一つ「三井の晩鐘」として知られる大津市にある三井寺では、年末恒例の釣り鐘のすす払いが行われ…",
+      "search_query": "\"三井寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 45,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "三井寺の釣鐘すす払い。優先寺院だが仏像に触れず、行事は終了済みで報告のみ",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-29T16:15:31+09:00",
+        "score_version": 12
+      }
+    },
     {
       "title": "九州国立博物館 特別展「菅原道真」（10月9日~12月5日）",
       "url": "https://www.kyuhaku.jp/",
@@ -13707,101 +13802,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-28T05:15:14+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "f988f2f3435f",
-      "title": "新年に向け「お札さし」 唐招提寺 [奈良県] - 朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVDT3SXYVDTPOMB002M.html",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-28T05:12:01.201584+09:00",
-      "published_at": "2026-12-26T10:45:01+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(千手観音 OR 十一面観音 OR 愛染明王)",
-      "ai": {
-        "score": 45,
-        "category": "寺院の行事",
-        "duplicate": true,
-        "reason": "唐招提寺の初詣準備は配信済みの千手観音守護札作りと同じ話題。重複で減点",
-        "event": {
-          "event_name": "",
-          "place": "唐招提寺（奈良市）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-28T05:15:14+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "c862b10927e8",
-      "title": "成田市長選　あす投開票 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/amp/article/tokyo/region/tokyo-537639",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-28T04:42:36.561128+09:00",
-      "published_at": "2026-12-26T07:41:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/tokyo/m_tokyo-537639.jpg",
-      "description": "千葉県の成田市長選は27日に投開票される。いずれも無所属で、6選を目指す現職の小泉一成さん（70）と、経…",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 市長選の記事で仏教・仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-28T04:45:21+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "9dfc5efbb53e",
-      "title": "冬至がおりなす神秘 《紙面未掲載の写真を紹介》今週の「もう一枚」 | 上毛新聞電子版｜群馬県のニュース・スポーツ情報 - 上毛新聞電子版",
-      "url": "https://www.jomo-news.co.jp/articles/-/1094895",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-28T04:42:34.178510+09:00",
-      "published_at": "2026-12-26T10:00:00+09:00",
-      "image_url": "https://jomo.ismcdn.jp/mwimgs/9/7/675h/img_973cb4e350f9c6d31c5c5e112f19e94f100872.jpg",
-      "description": "冬至の22日、群馬県高崎市綿貫町の国史跡「観音山古墳」で、石室の奥深くまで差し込む夕日を楽しむイベントが開かれた。約180人が訪れ、古墳時代と変わらぬ神秘的な光景を見守った（12月22日撮影）",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "古墳の夕日イベントで仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-28T04:45:26+09:00",
         "score_version": 12
       }
     },
