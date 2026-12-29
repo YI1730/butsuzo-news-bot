@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月29日 21:36<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月29日 22:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -73,7 +73,7 @@
     <div class="max-w-xl mx-auto bg-brand-900 p-1 rounded-xl flex gap-1">
       <button onclick="setTab('news')" id="tab-btn-news"
         class="tab-btn flex-1 py-1 text-[11px] font-bold rounded-lg transition-colors leading-tight">
-        📰 ニュース<span class="opacity-60 ml-0.5">478</span>
+        📰 ニュース<span class="opacity-60 ml-0.5">482</span>
       </button>
       <button onclick="setTab('replies')" id="tab-btn-replies"
         class="tab-btn flex-1 py-1 text-[11px] font-bold rounded-lg transition-colors leading-tight">
@@ -111,7 +111,7 @@
   <main class="px-4 py-4 max-w-xl mx-auto">
     <div id="tab-news" class="tab-pane space-y-3">
     <div id="candidates-box" class="rounded-2xl border-2 border-amber-300 bg-amber-50/60 p-3 space-y-3">
-      <p class="text-sm font-bold text-amber-800">⭐ 配信候補（AIが選定・11件）</p>
+      <p class="text-sm font-bold text-amber-800">⭐ 配信候補（AIが選定・12件）</p>
       <p class="text-[11px] text-amber-700 -mt-2">記事を読んで配信価値を採点し、投稿文も作成済み。「にポスト」で下書き入りのXが開きます</p>
     <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="252f8e5efcc7" data-fetched="2026-12-29T12:12:03.837437+09:00" data-url="https://www.topics.or.jp/articles/-/1549903">
       <img src="https://tokushima.ismcdn.jp/mwimgs/e/4/1200wm/img_e4ceacc304e8d63475ae9e6726dcc938168692.jpg" alt="" loading="lazy"
@@ -146,6 +146,38 @@
            data-external-url="https://www.topics.or.jp/articles/-/1549903"
            class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
         <button type="button" onclick="toggleSkip('252f8e5efcc7')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="df214cb293a9" data-fetched="2026-12-29T22:12:07.486292+09:00" data-url="https://news.dellows.jp/1871462/" data-skipped="1">
+      <img src="https://news.dellows.jp/wp-content/uploads/2026/12/1871462_1.jpg" alt="" loading="lazy"
+           class="w-full h-40 object-cover rounded-xl mb-3"
+           onerror="this.style.display='none'">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月29日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月29日 22:12</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">ぎふ七福神めぐり、令和9年1月3日から特別御開帳 - Dellows News</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 border-amber-300">⭐ 80点</span>
+        <span class="text-[11px] text-gray-500">秘仏・御開帳・特別公開・1/3から七福神の秘仏特別御開帳。数日以内で開始</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E3%81%8E%E3%81%B5%E4%B8%83%E7%A6%8F%E7%A5%9E%E3%82%81%E3%81%90%E3%82%8A%E3%80%81%E4%BB%A4%E5%92%8C9%E5%B9%B41%E6%9C%883%E6%97%A5%E3%81%8B%E3%82%89%E7%89%B9%E5%88%A5%E5%BE%A1%E9%96%8B%E5%B8%B3+-+Dellows+News%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fnews.dellows.jp%2F1871462%2F" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'df214cb293a9')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://news.dellows.jp/1871462/" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://news.dellows.jp/1871462/"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('df214cb293a9')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
     <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="80dc02e09258" data-fetched="2026-12-29T10:49:12.641749+09:00" data-url="https://www.coolkagawa.jp/news/entry-6215.html">
@@ -865,6 +897,171 @@
         </a>
       </div>
     </details>
+    <div class="separator flex items-center gap-3 my-2">
+      <div class="flex-1 h-px bg-brand-300"></div>
+      <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 px-3 py-0.5 rounded-full whitespace-nowrap shadow-sm border border-brand-200">📥 12月29日 22:12 取込</span>
+      <div class="flex-1 h-px bg-brand-300"></div>
+    </div>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="3df4732a9f40" data-fetched="2026-12-29T22:12:12.576642+09:00" data-url="https://news.yahoo.co.jp/articles/df27f85f8b99241a9131c47810b6003e6f29df2c">
+      <img src="https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261228-90031417-nbstv-000-1-view.jpg?exp=10800" alt="" loading="lazy"
+           class="w-full h-40 object-cover rounded-xl mb-3"
+           onerror="this.style.display='none'">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月28日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月29日 22:12</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">長野市の善光寺で「おすす払い」本堂を大掃除 「来年は御開帳、多くの方が安心して参拝できるよう準備したい」（NBS長野放送） - Yahoo!ニュース</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 55点</span>
+        <span class="text-[11px] text-gray-500">寺院の行事・善光寺のおすす払いは終了済み。来年の御開帳に触れる</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E9%95%B7%E9%87%8E%E5%B8%82%E3%81%AE%E5%96%84%E5%85%89%E5%AF%BA%E3%81%A7%E3%80%8C%E3%81%8A%E3%81%99%E3%81%99%E6%89%95%E3%81%84%E3%80%8D%E6%9C%AC%E5%A0%82%E3%82%92%E5%A4%A7%E6%8E%83%E9%99%A4+%E3%80%8C%E6%9D%A5%E5%B9%B4%E3%81%AF%E5%BE%A1%E9%96%8B%E5%B8%B3%E3%80%81%E5%A4%9A%E3%81%8F%E3%81%AE%E6%96%B9%E3%81%8C%E5%AE%89%E5%BF%83%E3%81%97%E3%81%A6%E5%8F%82%E6%8B%9D%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E6%BA%96%E5%82%99%E3%81%97%E3%81%9F%E3%81%84%E3%80%8D%EF%BC%88NBS%E9%95%B7%E9%87%8E%E6%94%BE%E9%80%81%EF%BC%89+-+Yahoo%21%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fnews.yahoo.co.jp%2Farticles%2Fdf27f85f8b99241a9131c47810b6003e6f29df2c" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'3df4732a9f40')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://news.yahoo.co.jp/articles/df27f85f8b99241a9131c47810b6003e6f29df2c" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://news.yahoo.co.jp/articles/df27f85f8b99241a9131c47810b6003e6f29df2c"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('3df4732a9f40')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="d649e9249fbc" data-fetched="2026-12-29T22:12:10.708046+09:00" data-url="https://www.47news.jp/15447096.html">
+      <img src="https://img.cf.47news.jp/public/photo/770cdf3d8b62030ce4007262b0376619/photo.jpg" alt="" loading="lazy"
+           class="w-full h-40 object-cover rounded-xl mb-3"
+           onerror="this.style.display='none'">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月28日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月29日 22:12</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">富山・南砺の井波別院瑞泉寺の国重文指定が正式決定 - 47NEWS</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 60点</span>
+        <span class="text-[11px] text-gray-500">発見・研究・新指定・寺院建造物の重文指定の官報告示。答申済みで後追い</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E5%AF%8C%E5%B1%B1%E3%83%BB%E5%8D%97%E7%A0%BA%E3%81%AE%E4%BA%95%E6%B3%A2%E5%88%A5%E9%99%A2%E7%91%9E%E6%B3%89%E5%AF%BA%E3%81%AE%E5%9B%BD%E9%87%8D%E6%96%87%E6%8C%87%E5%AE%9A%E3%81%8C%E6%AD%A3%E5%BC%8F%E6%B1%BA%E5%AE%9A+-+47NEWS%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fwww.47news.jp%2F15447096.html" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'d649e9249fbc')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://www.47news.jp/15447096.html" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://www.47news.jp/15447096.html"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('d649e9249fbc')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="341e11a71594" data-fetched="2026-12-29T22:12:04.792434+09:00" data-url="https://www.fukuishimbun.co.jp/articles/gallery/2781856?ph=1">
+      <img src="https://fki.ismcdn.jp/mwimgs/6/f/-/img_6fc5f97782e9a551b40d8a947cb2abbd98373.jpg" alt="" loading="lazy"
+           class="w-full h-40 object-cover rounded-xl mb-3"
+           onerror="this.style.display='none'">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月29日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月29日 22:12</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">豊臣兄弟から激動の幕末までの“国宝の謎”高橋克典が迫る 醍醐寺、日光東照宮、三十三間堂… BSテレ東で放送『THE国宝ミステリー』【コメント全文】 - 福井新聞社</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 30点</span>
+        <span class="text-[11px] text-gray-500">その他の仏像関連・国宝番組の紹介。放送は27日で終了済み</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E8%B1%8A%E8%87%A3%E5%85%84%E5%BC%9F%E3%81%8B%E3%82%89%E6%BF%80%E5%8B%95%E3%81%AE%E5%B9%95%E6%9C%AB%E3%81%BE%E3%81%A7%E3%81%AE%E2%80%9C%E5%9B%BD%E5%AE%9D%E3%81%AE%E8%AC%8E%E2%80%9D%E9%AB%98%E6%A9%8B%E5%85%8B%E5%85%B8%E3%81%8C%E8%BF%AB%E3%82%8B+%E9%86%8D%E9%86%90%E5%AF%BA%E3%80%81%E6%97%A5%E5%85%89%E6%9D%B1%E7%85%A7%E5%AE%AE%E3%80%81%E4%B8%89%E5%8D%81%E4%B8%89%E9%96%93%E5%A0%82%E2%80%A6+BS%E3%83%86%E3%83%AC%E6%9D%B1%E3%81%A7%E6%94%BE%E9%80%81%E3%80%8ETHE%E5%9B%BD%E5%AE%9D%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%83%BC%E3%80%8F%E3%80%90%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E5%85%A8%E6%96%87%E3%80%91+-+%E7%A6%8F%E4%BA%95%E6%96%B0%E8%81%9E%E7%A4%BE%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fwww.fukuishimbun.co.jp%2Farticles%2Fgallery%2F2781856%3Fph%3D1" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'341e11a71594')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://www.fukuishimbun.co.jp/articles/gallery/2781856?ph=1" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://www.fukuishimbun.co.jp/articles/gallery/2781856?ph=1"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('341e11a71594')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="138265421b29" data-fetched="2026-12-29T22:12:00.801508+09:00" data-url="https://news.infoseek.co.jp/article/yomiuri_20261229_gyt1t00231/">
+      <img src="https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261229_gyt1t00231_0-enlarge.jpg" alt="" loading="lazy"
+           class="w-full h-40 object-cover rounded-xl mb-3"
+           onerror="this.style.display='none'">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月29日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月29日 22:12</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">世界遺産の奈良・薬師寺で国宝「薬師三尊像」のお身拭い、僧侶ら４０人が１年のほこりを払う - Infoseek</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 40点・重複</span>
+        <span class="text-[11px] text-gray-500">寺院の行事・薬師寺お身拭いは配信済みと重複。当日行事で終了済み</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E3%81%AE%E5%A5%88%E8%89%AF%E3%83%BB%E8%96%AC%E5%B8%AB%E5%AF%BA%E3%81%A7%E5%9B%BD%E5%AE%9D%E3%80%8C%E8%96%AC%E5%B8%AB%E4%B8%89%E5%B0%8A%E5%83%8F%E3%80%8D%E3%81%AE%E3%81%8A%E8%BA%AB%E6%8B%AD%E3%81%84%E3%80%81%E5%83%A7%E4%BE%B6%E3%82%89%EF%BC%94%EF%BC%90%E4%BA%BA%E3%81%8C%EF%BC%91%E5%B9%B4%E3%81%AE%E3%81%BB%E3%81%93%E3%82%8A%E3%82%92%E6%89%95%E3%81%86+-+Infoseek%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fnews.infoseek.co.jp%2Farticle%2Fyomiuri_20261229_gyt1t00231%2F" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'138265421b29')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://news.infoseek.co.jp/article/yomiuri_20261229_gyt1t00231/" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://news.infoseek.co.jp/article/yomiuri_20261229_gyt1t00231/"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('138265421b29')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
+    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="d69dc322f313" data-fetched="2026-12-29T22:11:59.033717+09:00" data-url="https://www.sanyonews.jp/article/2039891?rct=okayamashi&kw=:">
+      <img src="https://static.sanyonews.jp/image/article/size1/3/2/9/a/329aba327c18353cbf491c9c3e14290f_1.jpg" alt="" loading="lazy"
+           class="w-full h-40 object-cover rounded-xl mb-3"
+           onerror="this.style.display='none'">
+      <div class="flex items-center justify-between mb-2 gap-2">
+        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <span class="text-xs text-gray-500 shrink-0">📅 12月29日</span>
+          <span class="text-gray-300">·</span>
+          <span class="text-xs text-gray-400">取込 12月29日 22:11</span>
+        </div>
+      </div>
+      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">東大寺再建と岡山のつながり紹介 岡山シティミュージアムで企画展 - 山陽新聞</p>
+      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
+        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 68点</span>
+        <span class="text-[11px] text-gray-500">展覧会・重源と栄西の企画展。東大寺関連だが仏像主役か不明</span>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%86%8D%E5%BB%BA%E3%81%A8%E5%B2%A1%E5%B1%B1%E3%81%AE%E3%81%A4%E3%81%AA%E3%81%8C%E3%82%8A%E7%B4%B9%E4%BB%8B+%E5%B2%A1%E5%B1%B1%E3%82%B7%E3%83%86%E3%82%A3%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%E3%81%A7%E4%BC%81%E7%94%BB%E5%B1%95+-+%E5%B1%B1%E9%99%BD%E6%96%B0%E8%81%9E%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fwww.sanyonews.jp%2Farticle%2F2039891%3Frct%3Dokayamashi%26kw%3D%3A" target="_blank" rel="noopener noreferrer"
+           onclick="handlePostClick(event,'d69dc322f313')"
+           data-description=""
+           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          にポスト
+        </a>
+        <a href="https://www.sanyonews.jp/article/2039891?rct=okayamashi&kw=:" target="_blank" rel="noopener noreferrer"
+           data-external-url="https://www.sanyonews.jp/article/2039891?rct=okayamashi&kw=:"
+           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
+        <button type="button" onclick="toggleSkip('d69dc322f313')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
+      </div>
+    </div>
     <div class="separator flex items-center gap-3 my-2">
       <div class="flex-1 h-px bg-brand-300"></div>
       <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 px-3 py-0.5 rounded-full whitespace-nowrap shadow-sm border border-brand-200">📥 12月29日 21:12 取込</span>
@@ -4115,75 +4312,6 @@
            data-external-url="https://tver.jp/episodes/eprmy9bdfx"
            class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
         <button type="button" onclick="toggleSkip('e1adb5645cdd')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
-      </div>
-    </div>
-    <div class="separator flex items-center gap-3 my-2">
-      <div class="flex-1 h-px bg-brand-300"></div>
-      <span class="text-[11px] font-semibold text-brand-700 bg-brand-50 px-3 py-0.5 rounded-full whitespace-nowrap shadow-sm border border-brand-200">📥 12月28日 14:12 取込</span>
-      <div class="flex-1 h-px bg-brand-300"></div>
-    </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="3598c5d6bf41" data-fetched="2026-12-28T14:12:06.935609+09:00" data-url="https://news.livedoor.com/topics/detail/33161973/">
-      <img src="https://image.news.livedoor.com/newsimage/stf/7/a/7a5a4_1734_64b446b99478284e8e61fd814460c6b3.jpg" alt="" loading="lazy"
-           class="w-full h-40 object-cover rounded-xl mb-3"
-           onerror="this.style.display='none'">
-      <div class="flex items-center justify-between mb-2 gap-2">
-        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
-        <div class="flex items-center gap-1.5 shrink-0">
-          <span class="text-xs text-gray-500 shrink-0">📅 12月26日</span>
-          <span class="text-gray-300">·</span>
-          <span class="text-xs text-gray-400">取込 12月28日 14:12</span>
-        </div>
-      </div>
-      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">石川・小松市の那谷寺で新年への準備 ”観音様のお身ぬぐい” (2026年12月26日掲載) - ライブドアニュース</p>
-      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
-        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 35点</span>
-        <span class="text-[11px] text-gray-500">寺院の行事・那谷寺のお身ぬぐいは26日に終了済みの事後報告。44時間経過</span>
-      </div>
-
-      <div class="flex items-center gap-3">
-        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E7%9F%B3%E5%B7%9D%E3%83%BB%E5%B0%8F%E6%9D%BE%E5%B8%82%E3%81%AE%E9%82%A3%E8%B0%B7%E5%AF%BA%E3%81%A7%E6%96%B0%E5%B9%B4%E3%81%B8%E3%81%AE%E6%BA%96%E5%82%99+%E2%80%9D%E8%A6%B3%E9%9F%B3%E6%A7%98%E3%81%AE%E3%81%8A%E8%BA%AB%E3%81%AC%E3%81%90%E3%81%84%E2%80%9D+%282026%E5%B9%B412%E6%9C%8826%E6%97%A5%E6%8E%B2%E8%BC%89%29+-+%E3%83%A9%E3%82%A4%E3%83%96%E3%83%89%E3%82%A2%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fnews.livedoor.com%2Ftopics%2Fdetail%2F33161973%2F" target="_blank" rel="noopener noreferrer"
-           onclick="handlePostClick(event,'3598c5d6bf41')"
-           data-description=""
-           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          にポスト
-        </a>
-        <a href="https://news.livedoor.com/topics/detail/33161973/" target="_blank" rel="noopener noreferrer"
-           data-external-url="https://news.livedoor.com/topics/detail/33161973/"
-           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
-        <button type="button" onclick="toggleSkip('3598c5d6bf41')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
-      </div>
-    </div>
-    <div class="card bg-white rounded-2xl shadow-sm p-4 border border-brand-100 transition-opacity duration-300" data-item-id="5a5d1f30e58b" data-fetched="2026-12-28T14:11:56.895928+09:00" data-url="https://prtimes.com/main/html/rd/p/000000086.000151782.html">
-      <img src="https://prcdn.freetls.fastly.net/release_image/151782/86/151782-86-8a018d7c56eca10a477c29fc5ce24ed2-809x1200.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260" alt="" loading="lazy"
-           class="w-full h-40 object-cover rounded-xl mb-3"
-           onerror="this.style.display='none'">
-      <div class="flex items-center justify-between mb-2 gap-2">
-        <span class="text-xs font-medium text-brand-800 bg-brand-50 px-2 py-0.5 rounded-full whitespace-nowrap">📰 ニュース</span>
-        <div class="flex items-center gap-1.5 shrink-0">
-          <span class="text-xs text-gray-500 shrink-0">📅 12月28日</span>
-          <span class="text-gray-300">·</span>
-          <span class="text-xs text-gray-400">取込 12月28日 14:11</span>
-        </div>
-      </div>
-      <p class="text-sm font-semibold text-gray-800 leading-relaxed mb-3">三好桃加個展「仁王像たちのオフの日. 2027 冬」 - PR TIMES</p>
-      <div class="flex items-center gap-1.5 mb-2 flex-wrap">
-        <span class="text-[11px] font-bold border px-2 py-0.5 rounded-full bg-gray-100 text-gray-500 border-gray-200">AI 30点</span>
-        <span class="text-[11px] text-gray-500">その他の仏像関連・仁王像モチーフの現代アート個展で仏像の公開ではない</span>
-      </div>
-
-      <div class="flex items-center gap-3">
-        <a href="https://x.com/intent/post?text=%E3%80%90%E4%BB%8F%E5%83%8F%E9%80%9F%E5%A0%B1%E3%80%91%0A%E4%B8%89%E5%A5%BD%E6%A1%83%E5%8A%A0%E5%80%8B%E5%B1%95%E3%80%8C%E4%BB%81%E7%8E%8B%E5%83%8F%E3%81%9F%E3%81%A1%E3%81%AE%E3%82%AA%E3%83%95%E3%81%AE%E6%97%A5.+2027+%E5%86%AC%E3%80%8D+-+PR+TIMES%0A%23%E4%BB%8F%E5%83%8F+%23%E4%BB%8F%E5%83%8F%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9&url=https%3A%2F%2Fprtimes.com%2Fmain%2Fhtml%2Frd%2Fp%2F000000086.000151782.html" target="_blank" rel="noopener noreferrer"
-           onclick="handlePostClick(event,'5a5d1f30e58b')"
-           data-description=""
-           class="post-btn flex-1 flex items-center justify-center gap-1.5 bg-black text-white text-sm font-bold py-2.5 px-4 rounded-full active:bg-gray-700 transition-colors">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          にポスト
-        </a>
-        <a href="https://prtimes.com/main/html/rd/p/000000086.000151782.html" target="_blank" rel="noopener noreferrer"
-           data-external-url="https://prtimes.com/main/html/rd/p/000000086.000151782.html"
-           class="read-btn text-xs text-gray-400 underline underline-offset-2 shrink-0">記事を読む</a>
-        <button type="button" onclick="toggleSkip('5a5d1f30e58b')" class="skip-btn text-xs text-gray-500 border border-gray-300 rounded-full px-2.5 py-1 shrink-0">スキップ</button>
       </div>
     </div>
     <div class="separator flex items-center gap-3 my-2">
@@ -16331,9 +16459,10 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・788件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・786件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
+        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://keirin.netkeiba.com/news/news_detail.html?id=50980" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【寺内大吉記念杯競輪 仁王賞】決勝(仁王賞)インタビュー/KEIRINグランプリ2026シリーズ | 競輪ニュース - netkeirin（ネットケイリン） - netkeirin</a><span class="block text-[11px] text-gray-400">12-29・「寺内」は人名で競輪の記事、仏像・寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.goo-net.com/usedcar/spread/goo/13/700050416630261224008.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">日野 ヒノレンジャー - www.goo-net.com</a><span class="block text-[11px] text-gray-400">12-29・「ヒノレンジャー」は車の情報で仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://news.yahoo.co.jp/articles/b89329b36781f7beca7a3b61956def36d6ca90ad" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【競輪】太田海也、仁王賞制覇へ前進「修正できた。フレームの感じもよくなってきた」～いわき平Ｆ１寺内大吉記念杯 - Yahoo!ニュース</a><span class="block text-[11px] text-gray-400">12-29・「寺内大吉記念杯」は競輪大会名で寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://news.yahoo.co.jp/articles/fd071709082abd81beac385c48ae8d99ae766fb3" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【寺内大吉記念杯競輪・仁王賞特選】太田海也は3車ラインの先頭「とにかくラインで決まる様に」新田祐大・佐藤慎太郎が地元タッグ！/全選手コメント（netkeirin） - Yahoo!ニュース</a><span class="block text-[11px] text-gray-400">12-29・競輪の記事で仏教や仏像と無関係</span></li>
@@ -17119,9 +17248,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://omiya.keizai.biz/gpnews/1779898/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">野党、規正法案の先行審議要求 - 大宮経済新聞</a><span class="block text-[11px] text-gray-400">12-15・政治資金規正法の国会議論で無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.mk.co.kr/jp/entertain/12233966" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">釜山の飲食店で働いていた「白い冬」のイ・ミンギュ…30億ウォンの損失を乗り越え、日韓同時発売の新曲に挑戦 - 매일경제</a><span class="block text-[11px] text-gray-400">12-15・歌手の新曲や芸能ニュースで無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://news.infoseek.co.jp/article/htb_1505105449257386549/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">今年の漢字は「嵐」 国民的アイドルグループの活動終了や災害が影響「本当に嵐のような一年」｜Infoseekニュース - Infoseek</a><span class="block text-[11px] text-gray-400">12-15・今年の漢字の話題で仏像・寺院の内容なし</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.chosun.com/jp/culture-life-jp/2026/12/14/J2POGRALBJG4HEKPN7S3JFUOHU/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">『白い冬』イ・ミンギュ、盗作疑惑でソロ活動中断…実は「被害者」だった - 조선일보</a><span class="block text-[11px] text-gray-400">12-15・韓国芸能人の盗作疑惑に関する話題で仏教要素なし</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.kyoto-np.co.jp/articles/-/1841933" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">京都市左京区の中学校で「宇宙食のサバ缶」開発した福井の高校生が出前授業 「失敗恐れずに」 - 京都新聞デジタル</a><span class="block text-[11px] text-gray-400">12-15・宇宙食サバ缶の出前授業で仏教要素なし</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.agara.co.jp/article/725874?top=oricon" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">『豊臣兄弟！』最終回で“まさかの演出” ネットざわつく - AGARA 紀伊民報</a><span class="block text-[11px] text-gray-400">12-15・大河ドラマの最終回放送に関する話題で仏像要素なし</span></li>
       </ul>
     </details>
     </div>
@@ -36295,7 +36421,7 @@ HOMSFOU 不動明王仏像 銅像 卓上仏像装飾 デスクトップ銅像 �
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-29T21:36:28.284248+09:00';
+    const PAGE_UPDATED = '2026-12-29T22:12:16.032985+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
