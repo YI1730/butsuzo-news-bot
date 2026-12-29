@@ -195,5 +195,17 @@
     "use_media_upload": true,
     "enabled": true,
     "until": "2026-12-29"
+  },
+  {
+    "id": "butsulog-197",
+    "label": "仏ログ（1回だけ）",
+    "weekdays": [
+      "*"
+    ],
+    "time": "23:00",
+    "text": "【仏ログ】二尊だけが、小さな蝋燭の炎のように、静かに揺らいで見えた。名古屋の中心にある七寺の本堂の、観音菩薩と勢至菩薩の坐像。かつての七堂伽藍も、中尊の丈六の阿弥陀如来も、戦火で焼けたと聞く。",
+    "image_url": "https://butsuzolink.com/wp-content/uploads/2026/12/butsulog-197.jpg",
+    "use_media_upload": true,
+    "enabled": false
   }
 ]
