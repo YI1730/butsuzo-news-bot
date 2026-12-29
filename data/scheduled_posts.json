@@ -195,5 +195,17 @@
     "use_media_upload": true,
     "enabled": true,
     "until": "2026-12-29"
+  },
+  {
+    "id": "butsulog-335",
+    "label": "仏ログ（1回だけ）",
+    "weekdays": [
+      "*"
+    ],
+    "time": "23:00",
+    "text": "【仏ログ】体の中心線から広がる衣文が、きれいに表れている。日が落ちていく中、静岡の一乗寺の本堂で会った典型的な鎌倉仏。端正な顔立ちで、バランスが抜群。さすが鎌倉の像だと思った。",
+    "image_url": "https://butsuzolink.com/wp-content/uploads/2026/12/butsulog-335.jpg",
+    "use_media_upload": true,
+    "enabled": false
   }
 ]
