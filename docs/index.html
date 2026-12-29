@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月29日 11:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月29日 12:06<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -16134,7 +16134,7 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・818件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・815件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.agara.co.jp/article/732907?top=oricon" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">テレ東、元日に報道特別番組を2本放送【出演者コメント全文】 - AGARA 紀伊民報</a><span class="block text-[11px] text-gray-400">12-29・テレビ番組の報道特番情報で仏教・仏像と無関係</span></li>
@@ -16952,9 +16952,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://omiya.keizai.biz/gpnews/1779873/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">数年内のパレスチナ国家樹立「ない」 - 大宮経済新聞</a><span class="block text-[11px] text-gray-400">12-15・パレスチナ外交の政治ニュースで仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://article.auone.jp/3a301865-ec15-4fc2-9971-4457cf3dd21d" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">松岡茉優「私ＮＧにしてるんです」大の苦手の“イベント”明かす 加藤浩次の対処法に「めっちゃいい！」…「人生最高レストラン」 - au Webポータル</a><span class="block text-[11px] text-gray-400">12-15・芸能人のバラエティ番組の話題で仏像と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://omiya.keizai.biz/gpnews/1779907/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">流れ星で飾り付けを - 大宮経済新聞</a><span class="block text-[11px] text-gray-400">12-15・流星群とクリスマスツリーの話題で仏像と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://president.jp/articles/-/124389?page=2" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">茶々でも寧々でもない…｢豊臣兄弟！｣には登場しなかった&quot;いつも一緒に入浴していた&quot;秀吉最愛の妻の名前 - PRESIDENT Online（プレジデントオンライン）</a><span class="block text-[11px] text-gray-400">12-15・豊臣秀吉の妻に関する歴史記事で仏像・寺院の話題なし</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.asahi.com/and/entertainment/17129362" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">明石家さんま、名曲「笑顔のまんま」の歌詞の由来 大竹しのぶとの家族生活に関連「そんな呪われた言葉だった…」 - 朝日新聞</a><span class="block text-[11px] text-gray-400">12-15・明石家さんまの芸能ニュースで仏教美術と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://omiya.keizai.biz/gpnews/1779910/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">バフェット氏遺産、友人や従業員対象 - 大宮経済新聞</a><span class="block text-[11px] text-gray-400">12-15・バフェット氏の遺産に関する経済ニュースで無関係</span></li>
       </ul>
     </details>
     </div>
@@ -36128,7 +36125,7 @@ HOMSFOU 不動明王仏像 銅像 卓上仏像装飾 デスクトップ銅像 �
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-29T11:12:03.920881+09:00';
+    const PAGE_UPDATED = '2026-12-29T12:06:50.978173+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
