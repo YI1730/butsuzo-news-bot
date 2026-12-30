@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月31日 06:18<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月31日 06:54<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -17120,7 +17120,7 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・757件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・755件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://news.yahoo.co.jp/articles/b89329b36781f7beca7a3b61956def36d6ca90ad" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【競輪】太田海也、仁王賞制覇へ前進「修正できた。フレームの感じもよくなってきた」～いわき平Ｆ１寺内大吉記念杯 - Yahoo!ニュース</a><span class="block text-[11px] text-gray-400">12-31・寺内大吉記念杯という競輪大会名の寺内が無関係</span></li>
@@ -17878,8 +17878,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.asahi.com/and/entertainment/17139407" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【名探偵津田】幸手谷うみ役の“俳優”が判明！「ミスFLASH」＆『明石屋サンタ』アシスタント経験も - 朝日新聞</a><span class="block text-[11px] text-gray-400">12-17・ドラマのキャスト情報で仏像・寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://t.co/ZAyTevuL3s" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">オトア森のオトアちゃん（Little Otoa from Otoa Forest） (@diamondmasamune) on X - Howl.Link</a><span class="block text-[11px] text-gray-400">12-17・キャラクター名の投稿で仏像・寺院と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://limo.media/articles/-/152606" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【海外マダム】茶色のもこもこの縁取りがついた黒いロングコート×赤いチェックのストール 赤紫のパンツと厚底のブーツで魅せる冬コーデ - LIMO | くらしとお金の経済メディア</a><span class="block text-[11px] text-gray-400">12-17・海外ファッションコーデの記事で仏教美術と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://t.co/ZoZhfm6lhY" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">菅原りこ✴︎RICO (@rico_sugahara) on X - Howl.Link</a><span class="block text-[11px] text-gray-400">12-17・人名・アカウント紹介のみで仏教の話題が不明</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://news.nicovideo.jp/watch/nw20128370" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">未来へ受け継ぐアートの形。代官山Tギャラリーにて「大・長沢明展」開催 - ニコニコニュース</a><span class="block text-[11px] text-gray-400">12-17・長沢明は現代アート作家で仏教美術の話題ではない可能性が高い</span></li>
       </ul>
     </details>
     </div>
@@ -37099,7 +37097,7 @@ amleso 蓮の花座付き両開き像 ゴールド調 真鍮製両開き像 自�
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-31T06:18:47.432188+09:00';
+    const PAGE_UPDATED = '2026-12-31T06:54:06.574690+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
