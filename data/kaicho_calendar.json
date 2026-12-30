@@ -1,35 +1,6 @@
 {
  "events": [
   {
-   "id": "ea789ee4e75c",
-   "event_name": "秩父札所 午歳総開帳",
-   "place": "秩父三十四カ所札所（埼玉県秩父地方）",
-   "place_key": "秩父三十四カ所札",
-   "start": "2026-03-18",
-   "end": "2026-11-30",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://news.yahoo.co.jp/articles/28c2eb3c8a5cae8e96cbbe59bd9e2c0b35fe5047",
-   "source_title": "12年ぶり総開帳、巡礼者は1万人増 秩父札所巡りは「観光」なのか (朝日新聞) - Yahoo!ニュース",
-   "source_score": 45,
-   "first_seen": "2026-12-16T01:14:34+09:00",
-   "reminded": []
-  },
-  {
-   "id": "e24a03412796",
-   "event_name": "「午年総開帳」",
-   "place": "秩父札所",
-   "place_key": "秩父札所",
-   "start": "2026-03-18",
-   "end": "2026-11-30",
-   "category": "展覧会",
-   "source_url": "https://chichibufudasho.com/news/261130/",
-   "source_title": "秩父札所連合会｜2026.11.30 みなさまへ 【御礼】令和八年秩父札所午歳総開帳の閉帳に際して",
-   "source_score": 30,
-   "first_seen": "2026-10-25T10:39:02+09:00",
-   "reminded": [],
-   "origin": "kanbutsu"
-  },
-  {
    "id": "e4ddb6cbda98",
    "event_name": "「写真で見る阿弥陀寺の二十五菩薩練供養と京仏師佐川定慶」",
    "place": "八幡生涯学習のむら町衆文化伝承の館",
@@ -301,23 +272,6 @@
    "news_candidate": true
   },
   {
-   "id": "d256fb1108b4",
-   "event_name": "醍醐寺をテーマにした特別絵画展",
-   "place": "あきた芸術村（秋田県仙北市）",
-   "place_key": "あきた芸術村",
-   "start": "2026-10-17",
-   "end": "2026-11-30",
-   "category": "展覧会",
-   "source_url": "https://www.cinemacafe.net/release/prtimes-news/20261016/104674.html",
-   "source_title": "【APAMANグループ】秋田の紅葉シーズンに、京都の歴史と美に触れる特別絵画展を開催 - cinemacafe.net",
-   "source_score": 42,
-   "first_seen": "2026-10-17T07:06:59+09:00",
-   "reminded": [
-    "start",
-    "ending"
-   ]
-  },
-  {
    "id": "30e60da57386",
    "event_name": "入門！神奈川県立歴史博物館",
    "place": "神奈川県立歴史博物館（横浜市）",
@@ -531,105 +485,6 @@
    "news_candidate": true
   },
   {
-   "id": "58298387a57a",
-   "event_name": "興福寺 東金堂後堂 特別公開（東金堂創建1300年記念）",
-   "place": "興福寺（奈良県奈良市）",
-   "place_key": "興福寺",
-   "start": "2026-11-01",
-   "end": "2026-11-30",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://artexhibition.jp/topics/news/20261029-AEJ3030613/",
-   "source_title": "奈良・興福寺で国宝「東金堂」の非公開エリア「後堂」が12年ぶりに特別公開 11月1日から…仏像を横や後ろからも拝観 - 美術展ナビ",
-   "source_score": 93,
-   "first_seen": "2026-10-27T23:55:34+09:00",
-   "reminded": [
-    "start",
-    "ending"
-   ],
-   "news_candidate": true
-  },
-  {
-   "id": "2952210a9317",
-   "event_name": "一畑山薬師寺 11月限定御朱印",
-   "place": "一畑山薬師寺（島根県出雲市）",
-   "place_key": "一畑山薬師寺",
-   "start": "2026-11-01",
-   "end": "2026-11-30",
-   "category": "寺院の行事",
-   "source_url": "http://www.excite.co.jp/news/article/Prtimes_2026-10-31-71311-51/",
-   "source_title": "11月の限定ご朱印、「文殊菩薩」様・「毘伽羅（びから）大将」様のご朱印を頒布開始【一畑山薬師寺】 - Excite エキサイト",
-   "source_score": 30,
-   "first_seen": "2026-10-31T04:24:43+09:00",
-   "reminded": [
-    "start",
-    "ending"
-   ]
-  },
-  {
-   "id": "b416424c82d7",
-   "event_name": "室生寺紅葉ライトアップ2026",
-   "place": "室生寺（奈良県宇陀市）",
-   "place_key": "室生寺",
-   "start": "2026-11-01",
-   "end": "2026-11-30",
-   "category": "寺院の行事",
-   "source_url": "https://www.atpress.ne.jp/news/4800797",
-   "source_title": "令和の保存大修復が魅せる今秋限定の絶景！改修中の国宝五重塔に青龍が降臨。 和傘アートが本堂周辺へ拡大、「室生寺紅葉ライトアップ2026」が開幕 - アットプレス",
-   "source_score": 60,
-   "first_seen": "2026-11-11T16:14:50+09:00",
-   "reminded": [
-    "ending"
-   ]
-  },
-  {
-   "id": "982637328b65",
-   "event_name": "「聖林寺秘宝マンダラ展」",
-   "place": "聖林寺",
-   "place_key": "聖林寺",
-   "start": "2026-11-01",
-   "end": "2026-11-30",
-   "category": "展覧会",
-   "source_url": "https://www.shorinji-temple.jp/",
-   "source_title": "聖林寺 「聖林寺秘宝マンダラ展」",
-   "source_score": 0,
-   "first_seen": "2026-11-05T10:32:27+09:00",
-   "reminded": [],
-   "origin": "kanbutsu",
-   "remind": false
-  },
-  {
-   "id": "dc63dc464231",
-   "event_name": "「神々のすがた－縁起絵巻から仙厓･放菴まで－」",
-   "place": "出光美術館（門司）",
-   "place_key": "出光美術館",
-   "start": "2026-11-01",
-   "end": "2026-11-30",
-   "category": "展覧会",
-   "source_url": "http://s-idemitsu-mm.or.jp/",
-   "source_title": "出光美術館（門司） 「神々のすがた－縁起絵巻から仙厓･放菴まで－」",
-   "source_score": 0,
-   "first_seen": "2026-11-26T12:40:04+09:00",
-   "reminded": [],
-   "origin": "kanbutsu",
-   "remind": false
-  },
-  {
-   "id": "0ef8ba882365",
-   "event_name": "興福寺 東金堂創建1300年記念 後堂特別公開",
-   "place": "興福寺（奈良県奈良市）",
-   "place_key": "興福寺",
-   "start": "2026-11-02",
-   "end": "2026-11-30",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://www.nara-np.co.jp/news/20261102205208_photo.html",
-   "source_title": "＜写真＞「踊り大将」正了知大将立像に会える 奈良市の興福寺東金堂創建1300年記念 11月30日まで後堂特別公開 - 奈良新聞",
-   "source_score": 84,
-   "first_seen": "2026-11-04T06:02:57+09:00",
-   "reminded": [
-    "ending"
-   ]
-  },
-  {
    "id": "2e812b5c7ef9",
    "event_name": "大和観音もみじ回廊",
    "place": "岡寺・長谷寺・壷阪寺・室生寺（奈良県）",
@@ -707,24 +562,6 @@
    "source_title": "平等院｜【重要】2026年11月13日(金)～12月6日(日) 秋の紅葉シーズンの拝観について",
    "source_score": 40,
    "first_seen": "2026-11-06T12:14:17+09:00",
-   "reminded": [
-    "start",
-    "ending"
-   ],
-   "news_candidate": true
-  },
-  {
-   "id": "08f9141c6a81",
-   "event_name": "当麻寺中之坊 大障壁画特別公開",
-   "place": "当麻寺中之坊（奈良県葛城市）",
-   "place_key": "当麻寺中之坊",
-   "start": "2026-11-13",
-   "end": "2026-11-30",
-   "category": "寺院の行事",
-   "source_url": "https://news.yahoo.co.jp/articles/d6b45437b4fb96586c5ad84791e26712a6b86346",
-   "source_title": "奈良県葛城市の当麻寺、迫力の大障壁画完成 聖徳太子から弘法大師へ、伝承描いた39面 11月13日から特別公開 - Yahoo!ニュース",
-   "source_score": 58,
-   "first_seen": "2026-11-12T10:14:22+09:00",
    "reminded": [
     "start",
     "ending"
@@ -845,23 +682,6 @@
    "news_candidate": true
   },
   {
-   "id": "f43a22d1b93b",
-   "event_name": "清水寺 秋の成就院庭園特別公開",
-   "place": "清水寺（京都府京都市）",
-   "place_key": "清水寺",
-   "start": "2026-11-21",
-   "end": "2026-11-30",
-   "category": "寺院の行事",
-   "source_url": "https://www.kyoto-np.co.jp/articles/-/1830405",
-   "source_title": "京都・清水寺で秋の夜間ライトアップ点灯 京都の夜景と紅葉、「慈悲の光」が共演 - 京都新聞デジタル",
-   "source_score": 55,
-   "first_seen": "2026-10-29T01:05:19+09:00",
-   "reminded": [
-    "start",
-    "ending"
-   ]
-  },
-  {
    "id": "f33a550d45ce",
    "event_name": "特別展「南武蔵の平安仏」関連講演会",
    "place": "横浜市歴史博物館（神奈川県横浜市）",
@@ -944,38 +764,6 @@
    "news_candidate": true
   },
   {
-   "id": "f03b663ba592",
-   "event_name": "鳥追観音如法寺 紅葉まつり",
-   "place": "鳥追観音如法寺（福島県西会津町）",
-   "place_key": "鳥追観音如法寺",
-   "start": "",
-   "end": "2026-11-30",
-   "category": "寺院の行事",
-   "source_url": "https://www.47news.jp/15199154.html",
-   "source_title": "境内のモミジ鮮やか 西会津・鳥追観音如法寺 １１月末まで「まつり」 - 47NEWS",
-   "source_score": 30,
-   "first_seen": "2026-11-08T05:54:55+09:00",
-   "reminded": [
-    "ending"
-   ]
-  },
-  {
-   "id": "9b386eb4f7f7",
-   "event_name": "興福寺東金堂 後堂「踊り大将」公開",
-   "place": "興福寺東金堂（奈良県奈良市）",
-   "place_key": "興福寺東金堂",
-   "start": "",
-   "end": "2026-11-30",
-   "category": "秘仏・御開帳・特別公開",
-   "source_url": "https://news.infoseek.co.jp/amp/article/sankein__life_history_H6DI6JDBDVMUDJ6QDV7XIVTIQU/",
-   "source_title": "奈良・興福寺の「踊り大将」12年ぶり公開　東金堂創建1300年を記念、11月末まで　 - Infoseek",
-   "source_score": 55,
-   "first_seen": "2026-11-13T05:14:13+09:00",
-   "reminded": [
-    "ending"
-   ]
-  },
-  {
    "id": "f48312fb875c",
    "event_name": "特別展「大徳寺 本朝無双之禅苑」",
    "place": "東京国立博物館 平成館（東京都台東区）",
@@ -992,34 +780,6 @@
     "ending"
    ],
    "news_candidate": true
-  },
-  {
-   "id": "00ddbc42f2b2",
-   "event_name": "秩父札所午歳総開帳",
-   "place": "常楽寺ほか秩父札所（埼玉県秩父市）",
-   "place_key": "常楽寺ほか秩父札",
-   "start": "",
-   "end": "2026-11-30",
-   "category": "寺院の行事",
-   "source_url": "https://chichibu.keizai.biz/photoflash/6778/",
-   "source_title": "秩父札所連合会会長の常楽寺・柴原住職 - 秩父経済新聞",
-   "source_score": 55,
-   "first_seen": "2026-12-07T21:16:22+09:00",
-   "reminded": []
-  },
-  {
-   "id": "309485a6dd61",
-   "event_name": "秩父札所午歳総開帳 結願",
-   "place": "常楽寺（埼玉県秩父市）",
-   "place_key": "常楽寺",
-   "start": "",
-   "end": "2026-11-30",
-   "category": "寺院の行事",
-   "source_url": "https://chichibu.keizai.biz/photoflash/6771/",
-   "source_title": "常楽寺で厨子の扉を閉じる柴原住職 - 秩父経済新聞",
-   "source_score": 42,
-   "first_seen": "2026-12-07T22:14:57+09:00",
-   "reminded": []
   },
   {
    "id": "4254e01fb740",
@@ -4747,5 +4507,5 @@
    "reminded": []
   }
  ],
- "last_updated": "2026-12-30T23:21:23+09:00"
+ "last_updated": "2026-12-31T00:14:20+09:00"
 }
