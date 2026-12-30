@@ -208,5 +208,17 @@
     "use_media_upload": false,
     "enabled": true,
     "until": "2026-12-31"
+  },
+  {
+    "id": "butsulog-279",
+    "label": "仏ログ（1回だけ）",
+    "weekdays": [
+      "*"
+    ],
+    "time": "23:00",
+    "text": "【仏ログ】均整のとれた、美しい聖観音坐像。像高79cm、桧の寄木で、鎌倉後半の作と見た。福岡市の油山にある正覚寺は、像の名の「油山観音」で親しまれる寺。朗らかに迎えてくださった住職のおおらかさに、こちらの心もなごんだ。",
+    "image_url": "https://butsuzolink.com/wp-content/uploads/2026/12/butsulog-279.jpg",
+    "use_media_upload": true,
+    "enabled": false
   }
 ]
