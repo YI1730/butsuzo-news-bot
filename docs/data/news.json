@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-31T06:12:20.715719+09:00",
+  "last_updated": "2026-12-31T06:18:47.432188+09:00",
   "items": [
+    {
+      "id": "e8ae57d71c02",
+      "title": "【星野リゾート】待ち時間ゼロで「東寺月回廊」ライトアップツアーを満喫! OMO3京都東寺で冬限定「月夜の東寺ととのいステイ」を初開催 - au Webポータル",
+      "url": "https://article.auone.jp/aa27d220-333f-4f4b-bcfd-5ae0d22c2e79",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2026-12-31T06:18:44.887929+09:00",
+      "published_at": "2026-12-31T06:11:00+09:00",
+      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/30/https___news_mynavi_jp_article_20261231-5600050__w600.webp",
+      "description": "「OMO3(おも)京都東寺 by 星野リゾート」(京都府京都市)は2027年2月3日～3月14日の間、冬限定「月夜の東寺ととのいステイ」を初開催する。 京都の冬は空気が澄み、夜間にライトアップされ",
+      "search_query": "\"東寺\" 京都 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 30,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "ホテル宿泊プランの宣伝が主目的。仏像に触れず、ライトアップ中心で先の予定",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2026-12-31T06:21:05+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "ef6f44f62ebb",
       "title": "常識にとらわれない禅の心を伝える「禅と根付」展 - PR TIMES",
@@ -12954,38 +12986,6 @@
         "model": "claude-haiku-5-5",
         "prefiltered": true,
         "scored_at": "2026-12-29T22:15:05+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "138265421b29",
-      "title": "世界遺産の奈良・薬師寺で国宝「薬師三尊像」のお身拭い、僧侶ら４０人が１年のほこりを払う - Infoseek",
-      "url": "https://news.infoseek.co.jp/article/yomiuri_20261229_gyt1t00231/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-29T22:12:00.801508+09:00",
-      "published_at": "2026-12-29T18:58:00+09:00",
-      "image_url": "https://media.image.infoseek.co.jp/isnews/photos/yomiuri/yomiuri_20261229_gyt1t00231_0-enlarge.jpg",
-      "description": "奈良市の世界遺産・薬師寺で２９日、新春を前に薬師三尊像（国宝）などに積もったほこりを払う「お身拭い」があり、僧侶ら",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 40,
-        "category": "寺院の行事",
-        "duplicate": true,
-        "reason": "薬師寺お身拭いは配信済みと重複。当日行事で終了済み",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "breaking",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-29T22:15:12+09:00",
         "score_version": 12
       }
     },
