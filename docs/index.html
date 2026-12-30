@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月30日 21:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 12月30日 21:36<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -17362,7 +17362,7 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・763件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・760件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.ktv.jp/wadachi/260922.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">9月22日（火） | 日本の轍 - www.ktv.jp</a><span class="block text-[11px] text-gray-400">12-30・番組タイトルのみで仏像・寺院の話題が読めない</span></li>
@@ -18125,9 +18125,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://omiya.keizai.biz/gpnews/1779939/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">政治資金見直し、審議入り - 大宮経済新聞</a><span class="block text-[11px] text-gray-400">12-16・政治資金規正法の国会審議で仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.asahi.com/and/entertainment/17137592" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">SUPER EIGHT大倉忠義、ヒップホップの先駆者・いとうせいこうと語り合う ディープなトークに期待「このような番組は初めてです」 - 朝日新聞</a><span class="block text-[11px] text-gray-400">12-16・芸能番組の対談記事で仏教と無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3162601" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【経緯】野々市市の26歳女性殺害遺棄 交際トラブルから約9時間の連れまわし 裁判員裁判へ - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">12-16・殺害事件の経緯報道で仏教と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.kyoto-np.co.jp/articles/-/1844762" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">ニセ警察詐欺１億円超被害 - 京都新聞デジタル</a><span class="block text-[11px] text-gray-400">12-16・警察を騙る詐欺事件で仏像寺院と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.chosun.com/jp/culture-life-jp/2026/12/15/VXZ4Z36RTFGFLCIPAEJDBZYHIA/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">17歳から伝統刺繍一筋、「刺繍匠」保持者チェ・ユヒョンさん死去 - 조선일보</a><span class="block text-[11px] text-gray-400">12-16・韓国の刺繍工芸保持者の訃報で仏教美術と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.chosun.com/jp/culture-life-jp/2026/12/14/AMNFDCWBR5D37LMD7BVBZUWCAA/" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">一人息子亡くし8カ月後に夫も…イ・スグンら「自分を責めないで」 - 조선일보</a><span class="block text-[11px] text-gray-400">12-16・芸能人の家族の不幸で仏像・寺院と無関係</span></li>
       </ul>
     </details>
     </div>
@@ -37347,7 +37344,7 @@ amleso 蓮の花座付き両開き像 ゴールド調 真鍮製両開き像 自�
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2026-12-30T21:12:16.415231+09:00';
+    const PAGE_UPDATED = '2026-12-30T21:36:18.427190+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
