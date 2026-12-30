@@ -208,5 +208,17 @@
     "use_media_upload": false,
     "enabled": true,
     "until": "2026-12-31"
+  },
+  {
+    "id": "butsulog-305",
+    "label": "仏ログ（1回だけ）",
+    "weekdays": [
+      "*"
+    ],
+    "time": "23:00",
+    "text": "【仏ログ】伏し目がちで、思ったより大きい。行方の西蓮寺、薬師堂の裏に厳重にしまわれた薬師如来さんを、住職の奥様が開けてくださった。古様の穏やかな像を前に、同行者は口をぽかんと開けていた。",
+    "image_url": "https://butsuzolink.com/wp-content/uploads/2026/12/butsulog-305.jpg",
+    "use_media_upload": true,
+    "enabled": false
   }
 ]
