@@ -2822,6 +2822,20 @@
    "news_candidate": true
   },
   {
+   "id": "781a089aed86",
+   "event_name": "薬師寺 国宝・吉祥天女画像公開",
+   "place": "薬師寺（奈良市）",
+   "place_key": "薬師寺",
+   "start": "2027-01-01",
+   "end": "",
+   "category": "秘仏・御開帳・特別公開",
+   "source_url": "https://news.yahoo.co.jp/articles/6666c9703f3b9d3ea24ca695d30421f6f4a9c2e8",
+   "source_title": "奈良の令和9年初詣スポット 東大寺で大仏殿無料拝観、薬師寺は国宝・吉祥天女画像を公開 (産経新聞) - Yahoo!ニュース",
+   "source_score": 62,
+   "first_seen": "2027-01-01T02:16:00+09:00",
+   "reminded": []
+  },
+  {
    "id": "3b5522847f48",
    "event_name": "伊豆の仏像展",
    "place": "MOA美術館（静岡県熱海市）",
@@ -2963,7 +2977,8 @@
    "source_title": "神奈川県立金沢文庫 湛睿 ―国宝を繋いだ称名寺長老― 1/5～17 他 - 横浜金沢観光協会",
    "source_score": 66,
    "first_seen": "2027-01-01T01:14:39+09:00",
-   "reminded": []
+   "reminded": [],
+   "news_candidate": true
   },
   {
    "id": "bd269bb0c829",
@@ -3225,21 +3240,6 @@
    "news_candidate": true
   },
   {
-   "id": "41c719bf731d",
-   "event_name": "特別展 湛睿 ―国宝を繋いだ称名寺長老―",
-   "place": "神奈川県立金沢文庫（横浜市金沢区）",
-   "place_key": "神奈川県立金沢文",
-   "start": "",
-   "end": "2027-01-17",
-   "category": "展覧会",
-   "source_url": "https://www.townnews.co.jp/0110/2027/01/01/867871.html",
-   "source_title": "学僧の生涯と思想に迫る 県立金沢文庫で特別展 - タウンニュース",
-   "source_score": 70,
-   "first_seen": "2026-12-01T01:14:49+09:00",
-   "reminded": [],
-   "news_candidate": true
-  },
-  {
    "id": "0edb56add869",
    "event_name": "楊枝のお加持",
    "place": "三十三間堂（京都市東山区）",
@@ -3336,6 +3336,21 @@
    "source_title": "如意輪寺で1月17日に初観音・柴燈護摩供火渡り - Dellows News",
    "source_score": 72,
    "first_seen": "2026-12-25T19:24:18+09:00",
+   "reminded": [],
+   "news_candidate": true
+  },
+  {
+   "id": "41c719bf731d",
+   "event_name": "特別展「湛睿―国宝を繋いだ称名寺長老―」",
+   "place": "神奈川県立金沢文庫（横浜市金沢区）",
+   "place_key": "神奈川県立金沢文",
+   "start": "",
+   "end": "2027-01-17",
+   "category": "展覧会",
+   "source_url": "https://www.townnews.co.jp/0110/2027/01/01/867871.html",
+   "source_title": "学僧の生涯と思想に迫る 県立金沢文庫で特別展 - タウンニュース",
+   "source_score": 70,
+   "first_seen": "2027-01-01T02:16:00+09:00",
    "reminded": [],
    "news_candidate": true
   },
@@ -4538,5 +4553,5 @@
    "reminded": []
   }
  ],
- "last_updated": "2027-01-01T01:14:39+09:00"
+ "last_updated": "2027-01-01T02:16:00+09:00"
 }
