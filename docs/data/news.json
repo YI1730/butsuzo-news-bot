@@ -1,6 +1,458 @@
 {
-  "last_updated": "2026-12-31T23:50:06.376327+09:00",
+  "last_updated": "2027-01-01T00:12:16.965685+09:00",
   "items": [
+    {
+      "id": "4099d5598e9d",
+      "title": "東福寺｜2027年1月1日 管長法話「時間を使っていく」",
+      "url": "https://tofukuji.jp/news/%e7%ae%a1%e9%95%b7%e6%b3%95%e8%a9%b1%e3%80%8c%e4%b8%bb%e4%ba%ba%e5%85%ac%e3%80%8d-2/",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2027-01-01T00:12:17+09:00",
+      "published_at": "2027-01-01T00:12:17+09:00",
+      "image_url": "",
+      "description": "臨済宗大本山 東福寺 -日本最古の最大級の伽藍",
+      "ai": {
+        "score": 50,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "管長法話の掲載で対象外寄り。元日の一次情報だが仏像に触れず",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "8157229e7816",
+      "title": "石山寺｜お知らせ 2027年1月1日 石山寺 1月の行事予定",
+      "url": "https://www.ishiyamadera.or.jp/info/news/13030",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2027-01-01T00:12:17+09:00",
+      "published_at": "2027-01-01T00:12:17+09:00",
+      "image_url": "https://www.ishiyamadera.or.jp/cmscp/wp-content/uploads/2026/12/c16f651c10ada0467157d0fa6f9dda9c-scaled.jpg",
+      "description": "石山寺 1月の行事予定 | 大本山石山寺（滋賀県大津市）は奈良時代創建の安産・福徳・厄除・縁結に霊験あらたかな観音霊場として信仰を集めるお寺。西国三十三所第13番札所、紫式部が源氏物語を起筆した寺、また花の寺としても知られています。HPでは観光情報も案内しております。",
+      "ai": {
+        "score": 76,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "石山寺の1月行事予定、公式の一次情報で行事案内",
+        "event": {
+          "event_name": "石山寺 1月の行事",
+          "place": "石山寺（滋賀県大津市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "寺院の行事",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12,
+        "post_text": "石山寺は元日の午前0時に開門。1〜3日は初詣で、元旦の入山料は無料とのこと。駐車場は大混雑の見込みで、電車やバスが良さそう。",
+        "post_attempts": 1,
+        "post_format": 7,
+        "notified": true
+      }
+    },
+    {
+      "id": "646fb2cec141",
+      "title": "浅草寺｜成道会 成道会が本堂と五重塔院にて執り行われました。",
+      "url": "https://www.senso-ji.jp/news/20270101_8269.html",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2027-01-01T00:12:17+09:00",
+      "published_at": "2027-01-01T00:12:17+09:00",
+      "image_url": "",
+      "description": "12月8日は、お釈迦さまが菩提樹の下で悟りを開かれた日とされ、各地の仏教寺院において、その成道を記念する「成道",
+      "ai": {
+        "score": 25,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "終了済み行事の報告（成道会）",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "c0984bd497f3",
+      "title": "浅草寺｜歳末助け合い運動募金 歳末助け合い募金を、参道にて呼びかけました。",
+      "url": "https://www.senso-ji.jp/news/20270101_8268.html",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2027-01-01T00:12:17+09:00",
+      "published_at": "2027-01-01T00:12:17+09:00",
+      "image_url": "",
+      "description": "当山では毎年12月1日から8日にかけて、境内において「歳末助け合い運動募金」を実施しており、ご信徒の皆さまより",
+      "ai": {
+        "score": 10,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "募金活動の終了報告",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "1b7c679dfbdb",
+      "title": "浅草寺｜福島県安達地方物産展 福島県安達地方物産展が西参道にて開催されました。",
+      "url": "https://www.senso-ji.jp/news/20270101_8267.html",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2027-01-01T00:12:17+09:00",
+      "published_at": "2027-01-01T00:12:17+09:00",
+      "image_url": "",
+      "description": "11月28・29日の2日間にわたり、当寺境内において「福島県と安達地方の観光物産展」が開催された。この物産展は",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "物産展の終了報告",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "50643acd8edd",
+      "title": "浅草寺｜天台会 天台会が本堂で執り行われました。",
+      "url": "https://www.senso-ji.jp/news/20270101_8259.html",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2027-01-01T00:12:17+09:00",
+      "published_at": "2027-01-01T00:12:17+09:00",
+      "image_url": "",
+      "description": "天台会は霜月会とも称し、今から約1400年前に入滅された中国における天台宗の開祖・天台大師智顗さまを追福して、",
+      "ai": {
+        "score": 25,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "終了済み法要の報告",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "d05c03bf0108",
+      "title": "浅草寺｜山形県村山市観光物産展 村山市物産展が境内にて開催されました。",
+      "url": "https://www.senso-ji.jp/news/20270101_8251.html",
+      "source": "official_site",
+      "site_kind": "temple",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2027-01-01T00:12:17+09:00",
+      "published_at": "2027-01-01T00:12:17+09:00",
+      "image_url": "",
+      "description": "宝蔵門裏（本堂側）に掛けられている「大わらじ」は、山形県村山市の有志の方々の深い信心により製作・奉納され、昭和",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "物産展の終了報告",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "23ba16e8b1d2",
+      "title": "東京国立博物館｜2027年1月1日（金・祝） 2027年 新年のご挨拶 あけましておめでとうございます。",
+      "url": "https://www.tnm.jp/modules/rblog/index.php/1/2027/01/01/NewYear2027/",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2027-01-01T00:12:17+09:00",
+      "published_at": "2027-01-01T00:12:17+09:00",
+      "image_url": "",
+      "description": "2027年1月1日（金・祝） 2027年 新年のご挨拶 あけましておめでとうございます。 皆様が健やかに、実り多い一年を過ごされますことを心よりお祈り申し上げます。...",
+      "ai": {
+        "score": 10,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "博物館の新年挨拶のみ",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "c09d7680be6e",
+      "title": "【西日本版】「お寺年間総合トレンドアクセス」ランキング！ 第2位は「音羽山 清水寺」、1位は？（ねとらぼ） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/0dda15c49605bb7078c468b545fe556754dde9f2",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-01T00:12:16.078651+09:00",
+      "published_at": "2026-12-30T11:50:00+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261230-10182539-it_nlab-000-1-view.jpg?exp=10800",
+      "description": "2026年も終わりに近づき、「来年の初詣はどこに参拝しよう」と考えている人もいるでしょう。旅行は帰省とあわせて、初詣に行く予定の人もいるかもしれません。【画像：ランキング20位～1位を見る】 神社や",
+      "search_query": "\"南禅寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 25,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "寺院アクセスランキング。仏像に触れず経過36時間",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "eebea9e21ee1",
+      "title": "学業成就の米、27年も販売 岡山・西大寺観音院で1月6日に祈願祭 [岡山県] - 朝日新聞",
+      "url": "https://www.asahi.com/sp/articles/photo/AS20261230003437.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-01T00:12:12.654824+09:00",
+      "published_at": "2026-12-31T10:15:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 45,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "西大寺観音院の祈願祭、1/6。仏像言及なし",
+        "event": {
+          "event_name": "学業成就の米 祈願祭",
+          "place": "西大寺観音院（岡山市）",
+          "start_date": "2027-01-06",
+          "end_date": "2027-01-06"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "67805f3fa0b0",
+      "title": "大みそか恒例 国の重要文化財「江川邸」で正月飾りつけ 静岡・伊豆の国市（LOOK） - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/look/region/look-106553",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-01T00:12:03.069217+09:00",
+      "published_at": "2026-12-31T18:01:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/look/m_look-106553.jpg",
+      "description": "静岡県伊豆の国市にある国の重要文化財・江川邸で正月飾りつけが行われました。 地元の13人が竹竿にしめ縄を…",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 5,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "寺院と無関係の民家の重文",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "0cee81789852",
+      "title": "【福岡県初詣】2027年は未年！ぜひ参拝したい“ひつじ”にゆかりの神社仏閣3選 - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/arne/region/arne-20261231-709050",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-01T00:12:00.923799+09:00",
+      "published_at": "2026-12-31T20:00:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/arne/m_arne-20261231-709050.jpg",
+      "description": "2027年の初詣、せっかくなら2027年の干支「未（ひつじ）」にちなんだ寺社へ参拝に行きませんか？ 神社仏閣…",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 42,
+        "category": "その他の仏像関連",
+        "duplicate": true,
+        "reason": "干支の初詣まとめ、羊の像の記事と近く重複",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "31936431691f",
+      "title": "ナムタンロンの町で、貴重な王室勅令のコレクションを発見してください。 - Vietnam.vn",
+      "url": "https://www.vietnam.vn/ja/kham-pha-kho-sac-phong-quy-hiem-cua-tran-nam-thang-long",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-01T00:11:58.689694+09:00",
+      "published_at": "2026-12-31T20:51:17+09:00",
+      "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/31/1798714368735_ndo_br-img-jpg.webp",
+      "description": "勅令はベトナム文化において他に類を見ない貴重な文書遺産です。しかし、宗教的・精神的な信仰のため、この遺産の価値を認識している人はごくわずかです。2027年の新年を迎えるにあたり、南部タンロン地方から発掘された33の勅令という宝庫を、一般の方々が鑑賞し、その価値について学ぶ機会が設けられます。",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 5,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "ベトナムの勅令展示で仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "4b5f12fee039",
+      "title": "千葉県成田市の成田観音 円応寺と連携をスタート。家族の思い出のデータを未来へ守り継ぐ、新たな取り組みの検討を開始 - PR TIMES",
+      "url": "https://prtimes.com/main/html/rd/p/000000008.000175942.html",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-01T00:11:56.184472+09:00",
+      "published_at": "2026-12-31T21:41:48+09:00",
+      "image_url": "https://prcdn.freetls.fastly.net/release_image/175942/8/175942-8-e6d41862bc39c80b6b42f9ce4d7e4a1e-1536x1024.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "description": "株式会社WISERAのプレスリリース（2026年12月31日 21時41分）千葉県成田市の成田観音 円応寺と連携をスタート。家族の思い出のデータを未来へ守り継ぐ、新たな取り組みの検討を開始",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "企業の宣伝プレスリリース",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T00:14:47+09:00",
+        "score_version": 12
+      }
+    },
     {
       "title": "龍谷ミュージアム 企画展「トルファン文書の世界－出口常順コレクションと大谷探検隊－」（9月18日~11月21日）",
       "url": "https://museum.ryukoku.ac.jp/",
@@ -12747,203 +13199,6 @@
         "prefiltered": true,
         "scored_at": "2026-12-30T13:15:09+09:00",
         "score_version": 12
-      }
-    },
-    {
-      "id": "0c770346c191",
-      "title": "「炭鉱電車」4両が国の重要文化財に ボディは凸形、運転席は横向き [福岡県] - 朝日新聞",
-      "url": "https://www.asahi.com/articles/ASVDT33KQVDTTIPE02BM.html?iref=_area_area_list_n",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-30T13:12:01.417934+09:00",
-      "published_at": "2026-12-30T13:00:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "炭鉱電車の重文指定で無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-30T13:15:19+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "0c109e47c4d7",
-      "title": "【独自】能登地震被災文化財、５割未修復 ３県２１８件、市町村アンケート - 静岡新聞DIGITAL",
-      "url": "https://news.at-s.com/article/2130166",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-30T12:12:17.616408+09:00",
-      "published_at": "2026-12-28T21:00:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 45,
-        "category": "修理・保存",
-        "duplicate": false,
-        "reason": "被災文化財の修復状況の調査。仏像と明示なし、日もち情報",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-30T12:15:39+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "66d8e97dccec",
-      "title": "『開運！なんでも鑑定団』総重量約700キロの宝石→驚きの鑑定結果へ - 朝日新聞",
-      "url": "https://www.asahi.com/and/entertainment/17171260",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-30T12:12:17.499904+09:00",
-      "published_at": "2026-12-29T07:00:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "国宝 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 宝石の鑑定番組で仏教美術や仏像の話題は見当たらない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-30T12:15:32+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "bd43be0f4bec",
-      "title": "岡田准一＆松坂桃李が重要文化財とご対面！『上田と女が吠える夜･笑う女には福来る！2027年新春！最強開運SP』 - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/3cdd69f47658b68fa402a399290885663c7cc6ab",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-30T12:12:08.155781+09:00",
-      "published_at": "2026-12-30T07:46:30+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000030-mnet-000-1-view.jpg?exp=10800",
-      "description": "2027年1月1日08:55から『上田と女が吠える夜・笑う女には福来る！2027年新春！最強開運SP』が新年の運気爆上げ間違いなし!? の豪華企画が目白押しで放送される。【画像】番組の様子■岡田准一",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 10,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "芸能バラエティ番組の紹介で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-30T12:15:39+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "2703763e08bf",
-      "title": "善光寺御開帳へ向け機運高まる JR長野駅前に「ナガノ」輝く新フォトスポットが登場「にぎわいを街の隅々まで」【長野市】 - Excite エキサイト",
-      "url": "http://www.excite.co.jp/news/article/abn_1510816719885729971/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-30T12:12:06.167241+09:00",
-      "published_at": "2026-12-30T10:26:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(仏像 OR 如来 OR 開帳)",
-      "ai": {
-        "score": 35,
-        "category": "その他の仏像関連",
-        "duplicate": true,
-        "reason": "善光寺御開帳のフォトスポット。配信済みの長野市記事と重複",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-30T12:15:39+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "29bccb4ab0dc",
-      "title": "県指定文化財、新たに3点　鎌倉時代の彫刻や江戸時代の工芸品 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/asahi_region/nation/asahi_region-ASVDY3TFCVDYUJHB006M?fm=latestnews",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-30T12:12:04.735527+09:00",
-      "published_at": "2026-12-30T11:15:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/asahi_region/m_asahi_region-ASVDY3TFCVDYUJHB006M.jpg",
-      "description": "茨城県教育委員会は28日、鎌倉時代の彫刻2点と江戸時代の工芸品1点の計3点を県指定文化財に指定した。今回…",
-      "search_query": "(開扉 OR 菩薩 OR 秘仏)",
-      "ai": {
-        "score": 88,
-        "category": "発見・研究・新指定",
-        "duplicate": false,
-        "reason": "鎌倉時代の彫刻2点の県指定。新指定で72時間内、第一報",
-        "event": {
-          "event_name": "",
-          "place": "茨城県",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": true,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-30T12:15:39+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-30",
-        "post_text": "茨城県が新たに指定した3点のうち、守谷市・永泉寺の木造聖徳太子立像は、父の平癒を祈る16歳の姿を写実的に表したもの。常陸大宮市の聖観音菩薩立像も同じ13世紀の作で、京や鎌倉風の作風らしい。",
-        "post_attempts": 1,
-        "post_format": 7,
-        "notified": true
       }
     },
     {
@@ -28463,37 +28718,6 @@
       }
     },
     {
-      "id": "062967fea294",
-      "title": "醍醐寺｜ご祈願・ご供養",
-      "url": "https://www.daigoji.or.jp/pray/index.html",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-30T21:12:12+09:00",
-      "published_at": "2026-11-30T21:12:12+09:00",
-      "image_url": "",
-      "description": "世界遺産醍醐寺。真言宗醍醐派總本山。京都市伏見区。国宝五重塔をはじめ数々の国宝・重要文化財を蔵する醍醐寺の境内、行事、略縁起などを紹介。",
-      "ai": {
-        "score": 6,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "祈願・供養の案内で仏像と関係が薄い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T21:16:19+09:00",
-        "score_version": 10
-      }
-    },
-    {
       "title": "笑い飯哲夫のおもしろ社寺めぐり #3（11月30日 月曜 21:00 MONDO TV）",
       "url": "https://bangumi.org/tv_events/AmXwEnrN4AI",
       "source": "bangumi_tv",
@@ -28502,130 +28726,6 @@
       "image_url": "",
       "id": "34de286ba86b",
       "fetched_at": "2026-11-30T20:25:46.936060+09:00"
-    },
-    {
-      "id": "d03b1b04fdca",
-      "title": "室生寺｜2026.11.30 拝観時間の変更について NEW",
-      "url": "https://www.murouji.or.jp/news/534/",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-30T17:07:44+09:00",
-      "published_at": "2026-11-30T17:07:44+09:00",
-      "image_url": "",
-      "description": "",
-      "ai": {
-        "score": 15,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "拝観時間変更の案内のみで仏像の公開に触れない。速報性も加点なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T17:10:26+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "cd3f584519e7",
-      "title": "九州国立博物館｜ひつじどし、よきよき！",
-      "url": "https://www.kyuhaku.jp/exhibition/exhibition_t09.html",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-30T17:07:44+09:00",
-      "published_at": "2026-11-30T17:07:44+09:00",
-      "image_url": "https://www.kyuhaku.jp/img/ogp/ogp.png",
-      "description": "九州国立博物館の公式サイトです。福岡県太宰府市、太宰府天満宮の隣りに出来た国内４つ目の国立博物館。",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "干支の挨拶と思われるページで仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T17:10:26+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "4483ed50fa7f",
-      "title": "東京国立博物館｜2026年11月30日（月） 展示室で名所をめぐる 特別展 内山晋コレクション受贈記念「歌川広重 江…",
-      "url": "https://www.tnm.jp/modules/rblog/index.php/1/2026/11/30/hiroshige03/",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-30T15:12:41+09:00",
-      "published_at": "2026-11-30T15:12:41+09:00",
-      "image_url": "https://www.tnm.jp/uploads/rblog/ogp_image/OGP1596.jpg",
-      "description": "特別展 内山晋コレクション受贈記念「歌川広重 江戸のベストアングル」は、ビジュアルから会場デザインまで東博のデザインチームが担当しました。今回はその裏側を少しご紹介しま...",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "浮世絵の特別展で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T15:15:08+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "2ff7a5ef293e",
-      "title": "京都国立博物館｜2026. 11. 18 国立アイヌ民族博物館に行ってきたリン！",
-      "url": "https://www.kyohaku.go.jp/jp/torarin/blog/2026/11/261118.html",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-30T14:12:18+09:00",
-      "published_at": "2026-11-30T14:12:18+09:00",
-      "image_url": "https://www.kyohaku.go.jp/jp/torarin/blog/uploads/261113/blog261118_tmb.jpg",
-      "description": "",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "アイヌ博物館訪問の子ども向け記事で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T14:14:45+09:00",
-        "score_version": 10
-      }
     },
     {
       "id": "gallery-digest-20261130",
@@ -28646,99 +28746,6 @@
         "post_header": "【今週の展示替え】",
         "post_format": 7,
         "notified": true
-      }
-    },
-    {
-      "id": "82ed576bf3a7",
-      "title": "東大寺｜(12/1、12/16～17、12/26～1/3)東大寺図書館 休館のお知らせ",
-      "url": "https://www.todaiji.or.jp/news-261130/",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-30T12:12:18+09:00",
-      "published_at": "2026-11-30T12:12:18+09:00",
-      "image_url": "https://www.todaiji.or.jp/wp-content/uploads/2022/05/daibutsuden00.jpg",
-      "description": "東大寺図書館は、下記日程を調査と冬期休館のため休館日といたします。ご理解いただきますようお願い申し上げます。",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "図書館の休館案内で仏像と無関係。速報性も関係なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T12:14:39+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "2dc4c9e7ef47",
-      "title": "敦賀市 お知らせ｜敦賀市文化財センターについて",
-      "url": "https://www.city.tsuruga.lg.jp/page/3637.html",
-      "source": "official_site",
-      "site_kind": "gov",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-30T11:12:15+09:00",
-      "published_at": "2026-11-30T11:12:15+09:00",
-      "image_url": "https://www.city.tsuruga.lg.jp/img/ogimage.png",
-      "description": "",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "文化財センターの一般案内で内容不明、仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T11:15:53+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "4feab77afd8d",
-      "title": "東京国立博物館｜2026年11月30日（月） 大徳寺展の裏テーマⅡ 大徳寺をめぐる人びと こんにちは、現在開催中の開…",
-      "url": "https://www.tnm.jp/modules/rblog/index.php/1/2026/11/30/Daitokuji_02/",
-      "source": "official_site",
-      "site_kind": "museum",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-11-30T11:12:15+09:00",
-      "published_at": "2026-11-30T11:12:15+09:00",
-      "image_url": "https://www.tnm.jp/uploads/rblog/ogp_image/OGP1595.jpg",
-      "description": "こんにちは、現在開催中の開創700年記念 特別展「大徳寺展 本朝無双之禅苑」を担当しました三笠です。 今から8年近く前になりますが、大徳寺をテーマにした展覧会を開催しようとい...",
-      "ai": {
-        "score": 38,
-        "category": "展覧会",
-        "duplicate": false,
-        "reason": "大徳寺展の担当者ブログ。展覧会関連の読み物で仏像主役でない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-11-30T11:15:53+09:00",
-        "score_version": 10
       }
     },
     {
