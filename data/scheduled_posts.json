@@ -208,5 +208,17 @@
     "use_media_upload": false,
     "enabled": true,
     "until": "2026-12-31"
+  },
+  {
+    "id": "butsulog-173",
+    "label": "仏ログ（1回だけ）",
+    "weekdays": [
+      "*"
+    ],
+    "time": "23:00",
+    "text": "【仏ログ】丸顔の中に、筋肉の張りがある。島根・万福寺の真新しい大日堂で、金剛界と胎蔵界の大日如来さんが並んで中央に坐っていた。ともに藤原彫刻らしい顔立ち。金胎両界の大日如来がそろって迎えてくれる寺は、めずらしい。",
+    "image_url": "https://butsuzolink.com/wp-content/uploads/2026/12/butsulog-173.jpg",
+    "use_media_upload": true,
+    "enabled": false
   }
 ]
