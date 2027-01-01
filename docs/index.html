@@ -64,7 +64,7 @@
     <div class="flex items-center justify-between py-3 max-w-xl mx-auto">
       <div>
         <h1 class="text-base font-bold leading-tight">🛕 仏像ニュース</h1>
-        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 1月1日 21:12<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
+        <p class="text-xs text-brand-200 mt-0.5" onclick="location.reload()">更新: 1月1日 21:36<span id="stale-note" class="hidden ml-1 font-bold text-amber-300"></span></p>
       </div>
       <span id="count" class="text-xs bg-brand-500 text-white px-2 py-1 rounded-full font-medium">0件</span>
     </div>
@@ -17033,7 +17033,7 @@
     </div>
       <div id="news-time-list" class="space-y-3"></div>
     <details id="prefiltered-box" class="rounded-xl border border-gray-200 bg-white px-3 py-2 mt-6">
-      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・724件）</summary>
+      <summary class="text-xs text-gray-500 cursor-pointer">一次判定で落とした記事（直近14日・721件）</summary>
       <p class="text-[11px] text-gray-400 mt-1">仏像と関係ありそうなのに落ちていたら教えてください</p>
       <ul class="mt-1">
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.minyu-net.com/news/detail/2026123109063759001" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">仁王賞制した新田祐大「声援が力になった」 ケイリンGPシリーズ - 福島民友新聞社</a><span class="block text-[11px] text-gray-400">01-01・寺内大吉記念杯の競輪記事で仏教と無関係</span></li>
@@ -17757,9 +17757,6 @@
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3167878" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">石川ミリオンスターズに15人新加入 リーグチャンピオンシップ敗退から「守り勝つ野球」へ - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">12-18・独立リーグ野球の新加入選手の話題で無関係</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://topics.smt.docomo.ne.jp/amp/article/mro/region/mro-3167917" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">幸せを呼ぶ淡いピンクの「さくら貝」 駅員が海岸で拾い祈祷し受験生に手渡し - ｄメニューニュース</a><span class="block text-[11px] text-gray-400">12-18・合格祈願のお守り配布で仏像・寺院の話題なし</span></li>
         <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://youtu.be/9nWJowkGEVw" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【12/18日本株】安川電機は逆三尊完成！住友電気工業・イメージワンの買い時と注意点 - YouTube</a><span class="block text-[11px] text-gray-400">12-18・株式市況の動画で仏教と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.asahi.com/and/entertainment/17141175" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">友近、急性声帯炎・偽膜性声帯炎と診断 - 朝日新聞</a><span class="block text-[11px] text-gray-400">12-18・芸能人の声帯炎の診断で仏像・寺院と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://www.townnews.co.jp/0110/2026/12/17/865689.html" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">そごう横浜店 思い出の「大時計」がプロジェクションマッピングで復活 クリスマス仕様は25日まで - タウンニュース</a><span class="block text-[11px] text-gray-400">12-18・横浜のデパートの大時計とクリスマス映像で仏像・寺院と無関係</span></li>
-        <li class="py-1.5 border-t border-gray-100 first:border-t-0"><a href="https://news.nicovideo.jp/watch/nw20146241" target="_blank" rel="noopener" class="text-xs text-gray-700 underline break-words">【名古屋タカシマヤ】2千万円超からお値打ちな福袋まで幅広くご用意「2027 新春福袋」を販売 - ニコニコニュース</a><span class="block text-[11px] text-gray-400">12-18・百貨店の福袋販売で仏像・寺院と無関係</span></li>
       </ul>
     </details>
     </div>
@@ -37022,7 +37019,7 @@ SOLUSTRE 卓上仏像 真鍮の置物 仏像彫刻 レトロな真鍮装飾 ホ�
 
     // 表示中のページより新しい版が公開されていれば読み直す（data/version.json と比べる）。
     // スマホによっては、アプリを開き直しても前の表示のまま残ることがあるため
-    const PAGE_UPDATED = '2027-01-01T21:12:26.573838+09:00';
+    const PAGE_UPDATED = '2027-01-01T21:36:12.510583+09:00';
     function checkFreshness() {
       fetch('data/version.json?t=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
