@@ -1,6 +1,101 @@
 {
-  "last_updated": "2027-01-02T07:43:17.123250+09:00",
+  "last_updated": "2027-01-02T08:12:06.398935+09:00",
   "items": [
+    {
+      "id": "02ebbe02ad83",
+      "title": "回顧２０２６東備・玉野＜９～１２月＞ - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/2044554?kw=:",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-02T08:11:53.727591+09:00",
+      "published_at": "2027-01-01T13:55:38+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/0/9/4/9/0949b366c4fded4c1290cd7653b8c679_1.jpg",
+      "description": "■９月４日 旧服部家住宅 国重要文化財に指定 木材流通事業などで栄えた商家の屋敷「旧服部家住宅」（瀬戸内市牛窓町牛窓）が、国重要文化...",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 12,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "旧服部家住宅は商家の民家で寺院と無関係。年末回顧で低評価",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-02T08:14:32+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "0c405b534319",
+      "title": "サンド伊達みきお、『帰れマンデー見っけ隊!!』復帰へ ロケ動画に反響「はやっ！」「おかえりなさい」 - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/2015075?kw=.izgh",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-02T08:11:51.438869+09:00",
+      "published_at": "2027-01-02T01:40:55+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/8/2/4/8/8248865713f51fa0666dd9b6f54e26ef_1.jpg",
+      "description": "脳梗塞と診断され休養し、10月31日に活動再開を発表したお笑いコンビ・サンドウィッチマンの伊達みきおが、11月9日放送のMCを務めるテ...",
+      "search_query": "\"深大寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 芸能ニュースで仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2027-01-02T08:14:29+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "31e3056fb520",
+      "title": "吉沢亮、映画「国宝」地上波初放送へ 横浜流星との「二人道成寺」、未公開シーンの魅力を語る（TVガイドWeb） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/d513fe47bd9e8e6fcd370b268bb130e6918d200a",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-02T08:11:48.936632+09:00",
+      "published_at": "2027-01-02T08:04:04+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270102-00000002-tvguidew-000-1-view.jpg?exp=10800",
+      "description": "吉沢亮が主演を務め、横浜流星が共演する映画「国宝」（2025年）が、日本テレビ系で本日・1月2日と3日（ともに午後9：00）の2夜連続で地上波初放送される。今回は本編を完全ノーカットで届けるほか、前",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 5,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "映画「国宝」の放送情報で仏像と無関係。芸能ニュース",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-02T08:14:32+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "697b1b4c502a",
       "title": "仁王賞制した新田祐大「声援が力になった」 ケイリンGPシリーズ (福島民友新聞) - Yahoo!ニュース",
@@ -13867,102 +13962,6 @@
         "score_version": 12,
         "page_checked": true,
         "page_date": "2026-12-19"
-      }
-    },
-    {
-      "id": "5c6277d6c2c5",
-      "title": "大みそか恒例 国の重要文化財「江川邸」で正月飾りつけ 静岡・伊豆の国市（静岡朝日テレビ） - Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/8920717d7e3c03bc4d94d5da914df426466ed916",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-31T19:12:02.236400+09:00",
-      "published_at": "2026-12-31T18:01:37+09:00",
-      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00106553-satvv-000-1-thumb.jpg?exp=10800",
-      "description": "静岡県伊豆の国市にある国の重要文化財・江川邸で正月飾りつけが行われました。地元の13人が竹竿にしめ縄を付け、縁起物のユズリハやイダイなどのお飾りを取り付けました。また、手作りの門松やお飾りを玄関など",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "江川邸は寺院と無関係の民家",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-31T19:14:46+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "aa15cb2ed2e4",
-      "title": "加子母の木材、全国へ販路拡大 株式会社中島工務店 代表取締役 中島紀于氏 - 岐阜新聞デジタル",
-      "url": "https://www.gifu-np.co.jp/articles/-/825915",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-31T19:11:59.378344+09:00",
-      "published_at": "2026-12-31T18:44:00+09:00",
-      "image_url": "https://gifu-np.ismcdn.jp/mwimgs/0/6/-/img_067a99d5a26a8a38f8a564fe37d2339b84649.jpg",
-      "description": "―２０２６年を振り返って。国重要文化財の修復を全国各地で進めています。特に昨年から継続している岩手県一戸町の旧朴舘家住宅の修復工事は、雪対策の仮設屋根だけでも２億５千万円、という大規模なものです...",
-      "search_query": "\"建長寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "工務店の年末インタビューで仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-31T19:14:46+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "1b3d312f1541",
-      "title": "常識にとらわれない禅の心を伝える「禅と根付」展 - CLASSY.[クラッシィ]",
-      "url": "https://classy-online.jp/prtimes/item-241786/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-31T18:12:09.741926+09:00",
-      "published_at": "2026-12-29T20:00:07+09:00",
-      "image_url": "https://prtimes.jp/img/173985/39/thumb/d173985-39-827a4f7d244fd5fa24c3-11.jpg",
-      "description": "3カ月連続「根付のしゃれ心」展の第一弾、1月の企画展は権威や形式にとらわれない人間本来の深い精神性を表す根付を紹介 清宗根付館は、現代根付を中心に根付を専門に紹介する美術館として企画展を開催しています。 根付にはさまざまな魅力がありますが、今回の企画展では「しゃれ心」をテーマに、常識にとらわれない禅の心、人生の機…",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 30,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "根付の企画展で禅は題材だが仏像でなく仏教美術の主役でもない。",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-31T18:14:27+09:00",
-        "score_version": 12
       }
     },
     {
