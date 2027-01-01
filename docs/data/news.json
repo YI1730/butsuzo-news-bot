@@ -1,6 +1,38 @@
 {
-  "last_updated": "2027-01-01T17:11:14.863681+09:00",
+  "last_updated": "2027-01-01T17:15:23.652404+09:00",
   "items": [
+    {
+      "id": "3e136f438782",
+      "title": "馬に会える神社へ行こう！ 個性豊かなご神馬が迎える五方山熊野神社 - netkeiba",
+      "url": "https://news.netkeiba.com/?pid=news_view&no=353589",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-01T17:15:23.651346+09:00",
+      "published_at": "2026-12-30T17:15:00+09:00",
+      "image_url": "https://cdnv2.netkeiba.com/img.news/?pid=news_img&id=1115230",
+      "description": "古くから神様の使いとして大切にされてきた「ご神馬(ごしんめ)」。かつては生きた馬を神社に奉納する風習があったが、時代とともに木像や銅像、絵馬などに代わり、現在も実際に馬を飼育している神社は全国的にも… No.1競馬情報サイト「netkeiba」の競馬ニュース。",
+      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
+      "ai": {
+        "score": 25,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "神社のご神馬の紹介で、仏像・神像の話題ではない。配信から48時間で速報性もなし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-01T17:18:59+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "e74600996a3a",
       "title": "天皇ご一家、特別展鑑賞 皇居三の丸尚蔵館 - 山陽新聞",
@@ -14088,38 +14120,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-31T07:14:25+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "e8ae57d71c02",
-      "title": "【星野リゾート】待ち時間ゼロで「東寺月回廊」ライトアップツアーを満喫! OMO3京都東寺で冬限定「月夜の東寺ととのいステイ」を初開催 - au Webポータル",
-      "url": "https://article.auone.jp/aa27d220-333f-4f4b-bcfd-5ae0d22c2e79",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-31T06:18:44.887929+09:00",
-      "published_at": "2026-12-31T06:11:00+09:00",
-      "image_url": "https://portal.auone.jp/media/thumbnails/2026/12/30/https___news_mynavi_jp_article_20261231-5600050__w600.webp",
-      "description": "「OMO3(おも)京都東寺 by 星野リゾート」(京都府京都市)は2027年2月3日～3月14日の間、冬限定「月夜の東寺ととのいステイ」を初開催する。 京都の冬は空気が澄み、夜間にライトアップされ",
-      "search_query": "\"東寺\" 京都 (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 30,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "ホテル宿泊プランの宣伝が主目的。仏像に触れず、ライトアップ中心で先の予定",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-31T06:21:05+09:00",
         "score_version": 12
       }
     },
