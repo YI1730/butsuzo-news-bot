@@ -1,6 +1,69 @@
 {
-  "last_updated": "2027-01-02T07:12:10.734498+09:00",
+  "last_updated": "2027-01-02T07:43:17.123250+09:00",
   "items": [
+    {
+      "id": "697b1b4c502a",
+      "title": "仁王賞制した新田祐大「声援が力になった」 ケイリンGPシリーズ (福島民友新聞) - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/90e171c7de55f059a121b9d094d541dec66819c0",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-02T07:43:17.122095+09:00",
+      "published_at": "2026-12-31T09:14:01+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00010008-minyu-000-1-view.jpg?exp=10800",
+      "description": "30日に福島県いわき市のいわき平競輪場で行われたKEIRINグランプリ（GP）シリーズの一つ、寺内大吉記念杯・仁王賞を制した新田祐大（白河高卒）は地元のファンの後押しを受けて力走した。「バンクの内か",
+      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 「寺内」「仁王賞」は競輪の大会名で仏教と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2027-01-02T07:45:50+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "719c509baa9a",
+      "title": "【第288回】観音温泉の年越しは「鐘撞き＆餅つき」 | 観音温泉 るんるんタイム - ニッポン放送 ラジオAM1242+FM93",
+      "url": "https://www.1242.com/kannon/kannon_blog/blog20261231-372523/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-02T07:43:14.610269+09:00",
+      "published_at": "2026-12-31T15:31:34+09:00",
+      "image_url": "https://www.1242.com/lf/asset/uploads/2026/12/0b5494e5fc14e2aa02d3b8fbd9b2f01d.jpg",
+      "description": "伊豆の人里離れた奥下田にひっそりと佇む観音温泉。自家源泉を3本所有し、温泉は源泉かけ流し。泉質は超軟水でとろみのあるのが特徴。このコーナーでは、観音温泉の創業当時の苦労話や、施設やお湯の魅力、未来の展望などを、鈴木和江会長に伺います...",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 8,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "観音温泉の年越し話題で温泉紹介が主体。仏像に触れておらず無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-02T07:45:52+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "rem-3b5522847f48-start",
       "title": "河津・南禅寺 薬師如来坐像など平安期作の重文１２体― 熱海・ＭＯＡ美術館で「伊豆の仏像」展・初回 - 伊豆新聞デジタル",
@@ -13897,70 +13960,6 @@
         "buddha_main": false,
         "own_topic": "対象外",
         "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-31T18:14:27+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "5dcaf1a56992",
-      "title": "奈良ホテル本館、国の重要文化財に指定 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2045802?kw=%E7%A6%8F%E7%A5%8F",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-31T18:12:07.840519+09:00",
-      "published_at": "2026-12-30T04:13:48+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1https://prtimes.jp/img/95932/1418/resize/d95932-1418-df6869e7df0908b02094-0.jpg",
-      "description": "JR西日本ホテルズ文部科学省告示により正式指定 創業117年の歴史的建築を次世代へ継承 株式会社JR西日本ホテルズ（京都府京都市下京区...",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 15,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "ホテル建築の重文指定で寺院と無関係。",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-31T18:14:27+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "73b6324fae6c",
-      "title": "善光寺･諏訪大社･北向観音･穂高神社 二年参りと初詣の交通規制 【時間表と地図付き】 - 信濃毎日新聞デジタル",
-      "url": "https://www.shinmai.co.jp/news/article/gf01dcnm84epokgmr5rqj0v0",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-31T18:12:06.710133+09:00",
-      "published_at": "2026-12-30T06:01:00+09:00",
-      "image_url": "https://image.shinmai.co.jp/web-image/20261230/gf01dcp3n7epokgmr5rqo40g_M.jpg",
-      "description": "二年参りや初詣に合わせ、県内の主な寺社周辺で交通規制が行われる。混雑状況のライブ中継などを活用し、分散参拝するよう呼びかけている。長野電鉄と上田電鉄別所線は二年参りや初詣のための臨時列車を7年ぶりに運行する。",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 45,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "善光寺など二年参り・初詣の交通規制。仏像に触れず今夜が対象で実用情報。",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "breaking",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-31T18:14:27+09:00",
         "score_version": 12
