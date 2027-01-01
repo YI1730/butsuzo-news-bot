@@ -1,6 +1,103 @@
 {
-  "last_updated": "2027-01-02T01:43:51.581482+09:00",
+  "last_updated": "2027-01-02T02:11:54.141478+09:00",
   "items": [
+    {
+      "id": "ce0790a44244",
+      "title": "サンド伊達みきお、『帰れマンデー見っけ隊!!』復帰へ ロケ動画に反響「はやっ！」「おかえりなさい」 - 山陽新聞",
+      "url": "https://www.sanyonews.jp/article/2015075?rct=oricon_geino&kw=2024%3Cbr%20/%3E%E2%80%9D%20target=%E2%80%9D_blank%E2%80%9D%3Eht",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-02T02:11:54.140367+09:00",
+      "published_at": "2026-12-31T04:44:41+09:00",
+      "image_url": "https://static.sanyonews.jp/image/article/size1/8/2/4/8/8248865713f51fa0666dd9b6f54e26ef_1.jpg",
+      "description": "脳梗塞と診断され休養し、10月31日に活動再開を発表したお笑いコンビ・サンドウィッチマンの伊達みきおが、11月9日放送のMCを務めるテ...",
+      "search_query": "\"深大寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 芸能ニュース（お笑い芸人の番組復帰）で仏教・仏像と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2027-01-02T02:14:11+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "dd30e4079811",
+      "title": "ちびまり (@chibimari3737) on X - Howl.Link",
+      "url": "https://t.co/8HcdP65mEp",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-02T02:11:53.278719+09:00",
+      "published_at": "2026-12-31T09:23:52+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 3,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "SNS投稿で内容不明、仏像との関連が確認できず無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-02T02:14:14+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "4d94a7731c4c",
+      "title": "学業成就の米、27年も販売 岡山・西大寺観音院で1月6日に祈願祭（朝日新聞） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/32130bf5e8f520a982a4f4f7c11e490dfabe4948",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-02T02:11:53.163288+09:00",
+      "published_at": "2026-12-31T10:15:00+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00000015-asahi-000-1-view.jpg?exp=10800",
+      "description": "国の重要無形民俗文化財でもある裸祭り「西大寺会陽」の会場となる西大寺観音院（岡山市東区）で1月6日、学業成就などの願いを込めた岡山県産米の祈願祭が行われる。祈願後は順次「祈願米」として市内のスーパー",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 52,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "1月6日の祈願祭の告知だが仏像に触れず商品色も強い。配信から39時間経過",
+        "event": {
+          "event_name": "西大寺観音院 学業成就祈願米 祈願祭",
+          "place": "西大寺観音院（岡山市東区）",
+          "start_date": "2027-01-06",
+          "end_date": "2027-01-06"
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-02T02:14:14+09:00",
+        "score_version": 12,
+        "page_checked": true,
+        "page_date": "2026-12-31"
+      }
+    },
     {
       "id": "f85ce297e509",
       "title": "奈良出身の声優・羊宮さんが朗読劇　興福寺東金堂1300年記念 - ｄメニューニュース",
@@ -13834,101 +13931,6 @@
         "freshness": "durable",
         "model": "claude-sonnet-5-5",
         "scored_at": "2026-12-31T15:16:10+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "8b8c21bd3ce0",
-      "title": "巨人・松井新監督の誕生や横綱・大の里の復活優勝など歓喜に沸いた石川の1年【回顧2026～スポーツ編～】 - Howl.Link",
-      "url": "https://t.co/scGahnvcJ6",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-31T15:11:58.239640+09:00",
-      "published_at": "2026-12-31T14:35:00+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 石川県のスポーツ回顧記事で仏像・寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2026-12-31T15:16:05+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "73eba70db61e",
-      "title": "Nogi-saki-_-/hera☕️🍀 (@Nogi_herabuna) on X - Howl.Link",
-      "url": "https://t.co/pdYshv7Vgi",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-31T14:12:00.410891+09:00",
-      "published_at": "2026-12-29T18:20:03+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 5,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "内容不明のSNS投稿。仏像との関連が確認できない",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-31T14:14:22+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "cc2d102fb898",
-      "title": "彫刻家三宅さん 伝統的な木工道具を解説 井原・田中美術館特別展イベント - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2025591",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2026-12-31T14:12:00.330468+09:00",
-      "published_at": "2026-12-29T18:56:03+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/2/7/c/d/27cd998d52e209e37d99cbee7c5ce87e_1.jpg",
-      "description": "井原市井原町の平櫛田中美術館で開催中の特別展「共鳴スルカタチー巨匠と現代作家が仕掛ける美の冒険」（山陽新聞社共催）の関連イベントが２２...",
-      "search_query": "\"法隆寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "田中美術館の現代彫刻展の関連イベントで仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-31T14:14:22+09:00",
         "score_version": 12
       }
     },
