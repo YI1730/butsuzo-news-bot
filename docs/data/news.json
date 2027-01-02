@@ -1,6 +1,69 @@
 {
-  "last_updated": "2027-01-03T03:18:48.644252+09:00",
+  "last_updated": "2027-01-03T04:12:11.192677+09:00",
   "items": [
+    {
+      "id": "1a69b629a425",
+      "title": "【元日】東海テレビ『スイッチ！』生放送 松平健・梅沢富美男ら豪華集合へ【一覧】 - 朝日新聞",
+      "url": "https://www.asahi.com/and/entertainment/17174687",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T04:12:05.889780+09:00",
+      "published_at": "2027-01-01T07:58:49+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 元日の芸能番組紹介で仏像・寺院・仏教美術と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2027-01-03T04:14:34+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "ec67a9b825dd",
+      "title": "善光寺7年に1度の「御開帳」へ 700万観光誘客に期待、長野 - Excite エキサイト",
+      "url": "https://www.excite.co.jp/news/article/Kyodo_1512003061413233341/image/1/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T04:11:46.495269+09:00",
+      "published_at": "2027-01-02T17:02:00+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "(仏像 OR 如来 OR 開帳)",
+      "ai": {
+        "score": 30,
+        "category": "秘仏・御開帳・特別公開",
+        "duplicate": true,
+        "reason": "善光寺御開帳は配信済みの記事と同じ出来事。後追いで重複のため大きく減点",
+        "event": {
+          "event_name": "善光寺御開帳",
+          "place": "善光寺（長野県長野市）",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-03T04:14:35+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "61693ff9b29b",
       "title": "鉄筋コンクリの大阪城天守閣が重文に 市民に愛されてきた昭和の建築 - 日本経済新聞",
@@ -12939,69 +13002,6 @@
         "category": "その他の仏像関連",
         "duplicate": false,
         "reason": "寺院出土瓦の企画展で仏像は出てこない。関連は薄い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2027-01-01T12:14:57+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "9a43bc06fc03",
-      "title": "まるで本物、野鳥の木彫 瀬戸内市立美術館「門永哲郎展」会期中盤 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2016209?kw=43",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T12:12:15.609614+09:00",
-      "published_at": "2026-12-31T04:09:16+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/3/6/a/b/36ab79405d82069adc1682890c2e2c6e_2.jpg",
-      "description": "瀬戸内市立美術館（同市牛窓町牛窓）で開催中の「門永哲郎展 木鳥（ことり）―鳥絶技巧―」（同美術館主催、山陽新聞社共催）が会期中盤を迎え...",
-      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 野鳥の木彫展で仏教美術の話題なし",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2027-01-01T12:14:49+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "10a55d696063",
-      "title": "奈良監獄ミュージアム、『2026年ヒット商品ベスト30』20位に選出 開館以来チケット完売率99％ - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2018105",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T12:12:13.321684+09:00",
-      "published_at": "2026-12-31T07:41:15+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/a/1/6/a/a16a9533cef505374e42574b80cc653e_1.jpg",
-      "description": "星野リゾートが運営する「奈良監獄ミュージアム by 星野リゾート」が、日経トレンディの「2026年ヒット商品ベスト30」で第20位にラ...",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 3,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "ヒット商品ランキングで仏像と無関係",
         "event": {
           "event_name": "",
           "place": "",
