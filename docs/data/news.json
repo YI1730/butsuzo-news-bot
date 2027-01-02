@@ -1,6 +1,290 @@
 {
-  "last_updated": "2027-01-03T01:12:19.054172+09:00",
+  "last_updated": "2027-01-03T02:12:19.711946+09:00",
   "items": [
+    {
+      "id": "6d7f2737ea3d",
+      "title": "京都国立博物館｜開催中 名品ギャラリー 考古 特別公開 和束谷の開拓者―原山古墳被葬者の実像― 2027年1月2日（…",
+      "url": "https://www.kyohaku.go.jp/jp/exhibitions/collection/2027/01/?date=03",
+      "source": "official_site",
+      "site_kind": "museum",
+      "header": "【仏像速報】",
+      "hashtags": "",
+      "fetched_at": "2027-01-03T02:12:20+09:00",
+      "published_at": "2027-01-03T02:12:20+09:00",
+      "image_url": "https://www.kyohaku.go.jp/ogp.png",
+      "description": "京都国立博物館の公式ウェブサイトです。京博の展示・イベント情報やご利用案内、ご自宅で楽しめるコンテンツ等を紹介しています。",
+      "ai": {
+        "score": 30,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "考古の特別公開で仏教と無関係。公式新着だが対象外",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-03T02:14:40+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "e65a2db64ac6",
+      "title": "MAG!C☆PRINCE平野泰新、元旦に結婚・第1子誕生を発表「グループとしても初心に立ち返り、 名古屋を背負って活動」 - 朝日新聞",
+      "url": "https://www.asahi.com/and/entertainment/17174672",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T02:12:17.115571+09:00",
+      "published_at": "2027-01-01T06:42:58+09:00",
+      "image_url": "",
+      "description": "",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: アイドルの結婚発表で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2027-01-03T02:14:36+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "91ca15cdc720",
+      "title": "深川不動堂に元日早朝から初詣客　雨上がりの参道、新年の開運や厄よけ願う - ｄメニューニュース",
+      "url": "https://topics.smt.docomo.ne.jp/article/minkei/region/minkei-koto1075",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T02:12:04.625826+09:00",
+      "published_at": "2027-01-01T09:20:00+09:00",
+      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/minkei/m_minkei-koto1075.jpg",
+      "description": "新年の開運や厄よけを願う初詣客が1月1日早朝から、成田山東京別院深川不動堂（江東区富岡1）を訪れている…",
+      "search_query": "(明王 OR 神像 OR 重要文化財)",
+      "ai": {
+        "score": 20,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "初詣の様子の事後報告で仏像に触れず。40時間経過",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-03T02:14:40+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "30abcab501f3",
+      "title": "明かり温か、穏やかな年に 鮭川・庭月観音でライトアップ始まる（山形新聞） - Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/articles/b7166aead9123412ea39be130f6cd016571eeef8",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T02:12:01.521315+09:00",
+      "published_at": "2027-01-01T10:00:39+09:00",
+      "image_url": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20270101-00015006-yamagatan-000-1-view.jpg?exp=10800",
+      "description": "鮭川村の庭月観音（庭崎賢恵住職）で31日、年末年始を彩るライトアップ「天空灯（あか）りの夕べ」が始まった。この日は1月1日午前2時まで照らされた。 極楽浄土をイメージした赤や緑色のレーザーポインター",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 30,
+        "category": "寺院の行事",
+        "duplicate": false,
+        "reason": "ライトアップで仏像の話なし、既に終了済み",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "breaking",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-03T02:14:40+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "63f261a05652",
+      "title": "京都「洛中エリア」のおすすめ初詣（2027）北野天満宮、壬生寺など - るるぶWeb",
+      "url": "https://rurubu.jp/andmore/article/5347",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T02:12:00.366444+09:00",
+      "published_at": "2027-01-01T10:37:07+09:00",
+      "image_url": "https://rurubu.jp/img_srw/andmore/images/0000690306/l_iDCwx4fZ7FaeO6GiJOuGjuRY1gENjNax4vHjss57.jpg",
+      "description": "あけましておめでとうございます。2027年の始まりは初詣に出かけませんか。北野天満宮、壬生寺など、京都「洛中エリア」で初詣におすすめのスポットをご紹介。各寺社の由来や初詣行事、「厄除け、開運、縁結び、商売繁盛…」などの主なご利益、お正月の混雑時間などをチェック。2027年のお正月にお参りしたいスポットを探してみて。",
+      "search_query": "国宝 (寺 OR 仏)",
+      "ai": {
+        "score": 25,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "初詣の一般的まとめで仏像に触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-03T02:14:40+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "fded00ffcc0e",
+      "title": "香港文化センターにも2027年を祝う言葉と映像が映し出された - 香港経済新聞",
+      "url": "https://hongkong.keizai.biz/photoflash/3780/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T02:11:56.787496+09:00",
+      "published_at": "2027-01-02T02:21:55+09:00",
+      "image_url": "https://images.keizai.biz/hongkong_keizai/photonews/1798803102607461_b.jpg",
+      "description": "香港政府観光局（HKTB）が主催し、中国銀行（香港）（BOCHK／中銀香港）が冠スポンサーを務める新年カウントダウンイベント「BOCHK 香港ニューイヤーカウントダウン 2027」が12月31日～1月1日にかけて開催された。",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 香港の新年カウントダウンイベントで仏教美術の話題なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2027-01-03T02:14:36+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "77b6656d88b6",
+      "title": "茨城県のおすすめ初詣スポット、2027年の初詣行事やご利益は？ - るるぶWeb",
+      "url": "https://rurubu.jp/andmore/article/5327",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T02:11:53.306399+09:00",
+      "published_at": "2027-01-02T10:53:22+09:00",
+      "image_url": "https://rurubu.jp/img_srw/andmore/images/thumbnail/l_vgIip2qbEvxNkT4vTAOIQba43Lz57upcenelF5NM.jpeg",
+      "description": "あけましておめでとうございます。2027年の始まりは初詣に出かけませんか。茨城県（笠間、つくば、鹿島など）で初詣におすすめの神社や寺院などをご紹介。各寺社の由来や初詣行事、「厄除け、開運、縁結び、商売繁盛…」などの主なご利益、お正月の混雑時間などをチェック。2027年のお正月にお参りしたいスポットを探してみて。",
+      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
+      "ai": {
+        "score": 25,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "初詣スポットのまとめで仏像に触れていない",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "buddha_main": false,
+        "own_topic": "対象外",
+        "freshness": "durable",
+        "model": "claude-sonnet-5-5",
+        "scored_at": "2027-01-03T02:14:40+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "74e611ba2ca2",
+      "title": "店舗外観 - 香港経済新聞",
+      "url": "https://hongkong.keizai.biz/photoflash/3764/",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T02:11:52.340072+09:00",
+      "published_at": "2027-01-02T11:02:24+09:00",
+      "image_url": "https://images.keizai.biz/hongkong_keizai/photonews/1798529117182602_b.jpg",
+      "description": "香港発のスイーツブランド「研香（GRINDIE）」が昨年12月22日、香港国際空港の制限エリア内（Near Gate 11, Departures Level （L6）, Terminal 1, Hong Kong International Airport）に新店舗をオープンした。",
+      "search_query": "特別展 (寺 OR 仏)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: 空港内スイーツ店の開店で仏像・寺院と無関係",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2027-01-03T02:14:36+09:00",
+        "score_version": 12
+      }
+    },
+    {
+      "id": "f627674bea36",
+      "title": "1000人以上が通りに繰り出し、広大な森に囲まれたマンデンは祭りの雰囲気に包まれた。 - Vietnam.vn",
+      "url": "https://www.vietnam.vn/ja/hon-1-000-nguoi-do-xuong-duong-mang-den-ron-rang-le-hoi-giua-dai-ngan",
+      "source": "google_news",
+      "header": "【仏像速報】",
+      "hashtags": "#仏像 #仏像ニュース",
+      "fetched_at": "2027-01-03T02:11:48.275799+09:00",
+      "published_at": "2027-01-02T23:57:58+09:00",
+      "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/01/02/1798898678954_img7509-17988956585841619797265-29-0-1279-2000-crop-1798896517340944385902.jpeg",
+      "description": "肌寒い気候の中、マンデン（クアンガイ省）は祝祭ムードに包まれ、1000人の職人や学生がパレードを行い、銅鑼の演奏や伝統舞踊を披露し、数千人の観光客を魅了した。",
+      "search_query": "(木像 OR 薬師如来 OR 阿弥陀如来)",
+      "ai": {
+        "score": 0,
+        "category": "無関係",
+        "duplicate": false,
+        "reason": "一次判定（Haiku）で対象外: ベトナムの祭りの話で仏像・寺院の話題なし",
+        "event": {
+          "event_name": "",
+          "place": "",
+          "start_date": "",
+          "end_date": ""
+        },
+        "buddha_designation": false,
+        "freshness": "breaking",
+        "model": "claude-haiku-5-5",
+        "prefiltered": true,
+        "scored_at": "2027-01-03T02:14:36+09:00",
+        "score_version": 12
+      }
+    },
     {
       "id": "07cc8f12d51b",
       "title": "2027年・初詣 西日本のお寺“人気アクセス”ランキング 2位「清水寺」…1位は？ - ライブドアニュース",
@@ -12757,261 +13041,6 @@
         "post_attempts": 1,
         "post_format": 7,
         "notified": true
-      }
-    },
-    {
-      "id": "dde1788876fe",
-      "title": "大韓民国歴史博物館、水・土は夜9時まで無料 - www.famtimes.co.kr",
-      "url": "https://www.famtimes.co.kr/ja/news/articleView.html?idxno=707994",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T11:12:24.312487+09:00",
-      "published_at": "2026-12-30T18:03:45+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 韓国の歴史博物館の無料開館の話で仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2027-01-01T11:14:43+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "4007d3a23d30",
-      "title": "初の2トーナメント制で実施 仁王賞は新田祐大、韋駄天賞は山﨑賢人が優勝 - More CADENCE",
-      "url": "https://morecadence.jp/keirin/263511",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T11:12:22.332888+09:00",
-      "published_at": "2026-12-30T19:55:53+09:00",
-      "image_url": "https://morecadence.jp/wp-content/uploads/2026/12/067-ST100223-261230.jpg",
-      "description": "史上初のいわき平での開催となった『KEIRINグランプリ2026』。夕方のメインレースだけでなく、日中に行われる『寺内大吉記念杯』も大いに会場を盛り上げた。",
-      "search_query": "(仁王 OR 三尊 OR 仏教美術)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 競輪レース結果で仏教・仏像と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2027-01-01T11:14:43+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "a1bb6166d459",
-      "title": "観音マルシェが２０日に開催１０周年 井原・大江地区の住民が運営 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2040821?kw=%E7%9D%80%E7%89%A9",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T11:12:21.509444+09:00",
-      "published_at": "2026-12-31T03:27:41+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/1/0/f/e/10fe8edf5b7fa9c111bddd2cda64312f_1.jpg",
-      "description": "井原市の大江まちづくり協議会が、地元の嫁いらず観音院（同市大江町）で定期開催している「観音マルシェ」が２０日、１０周年を迎える。新型コ...",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 35,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "観音院のマルシェ10周年。仏像に触れず",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2027-01-01T11:14:53+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "695da90c0ee9",
-      "title": "【奈良ホテル】泊まるだけじゃない。味わうだけでもない。117年の時に出会う体験。奈良ホテル本館 国の重要文化財指定へ 「本館・西館を楽しむ記念フェア」を開催：山陽新聞デジタル｜さんデジ - 山陽新聞",
-      "url": "https://www.sanyonews.jp/photo/detail?article_id=2032396",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T11:12:19.097233+09:00",
-      "published_at": "2026-12-31T12:53:07+09:00",
-      "image_url": "",
-      "description": "",
-      "search_query": "(明王 OR 神像 OR 重要文化財)",
-      "ai": {
-        "score": 12,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "ホテル建築の重文指定で寺院と無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2027-01-01T11:14:53+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "ad0c44e04946",
-      "title": "数字33の意味とは？ドラマ『ダーク』の33年周期から数学の難問、ダンテ『神曲』まで、謎めいた数を11の視点で解説 - ListeList",
-      "url": "https://listelist.com/suji-33-no-imi/",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T11:12:15.712211+09:00",
-      "published_at": "2027-01-01T03:56:30+09:00",
-      "image_url": "https://cdn.listelist.com/wp-content/uploads/2019/11/ana-gorsel-33-sayisi-gizemi-listelist.jpg",
-      "description": "数字33の意味を11の視点で解説。ドラマ『ダーク』の33年周期、ニュートン温度目盛り、ダンテ『神曲』、2019年に解かれた3つの立方数の和、数秘術のマスターナンバーまで紹介します。",
-      "search_query": "\"三十三間堂\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 0,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "一次判定（Haiku）で対象外: 数字33の解説で仏教美術の話題がなく無関係",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "freshness": "breaking",
-        "model": "claude-haiku-5-5",
-        "prefiltered": true,
-        "scored_at": "2027-01-01T11:14:43+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "d93ea2182608",
-      "title": "東大寺再建と岡山のつながり紹介 岡山シティミュージアムで企画展 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2039891?rct=life_culture&kw=21",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T11:12:13.799727+09:00",
-      "published_at": "2027-01-01T08:03:45+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/3/2/9/a/329aba327c18353cbf491c9c3e14290f_1.jpg",
-      "description": "東大寺（奈良市）の復興に尽力した僧・重源と臨済宗の開祖・栄西（岡山市出身）の業績をたどる企画展が、岡山シティミュージアム（北区駅元町）...",
-      "search_query": "\"東大寺\" (公開 OR 開帳 OR 仏像 OR 国宝 OR 重要文化財 OR 特別展 OR 特別拝観 OR 修理 OR 指定 OR 発見)",
-      "ai": {
-        "score": 66,
-        "category": "展覧会",
-        "duplicate": false,
-        "reason": "重源・栄西の企画展。仏像主役かは不明",
-        "event": {
-          "event_name": "東大寺再建と岡山のつながり展",
-          "place": "岡山シティミュージアム（岡山市北区）",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2027-01-01T11:14:53+09:00",
-        "score_version": 12,
-        "page_checked": true,
-        "page_date": "2026-12-19"
-      }
-    },
-    {
-      "id": "f8ceefd2b8e7",
-      "title": "東大寺再建と岡山のつながり紹介 岡山シティミュージアムで企画展 - 山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2039891?kw=%E5%88%80%E5%89%A3",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T11:12:10.773029+09:00",
-      "published_at": "2027-01-01T08:26:15+09:00",
-      "image_url": "https://static.sanyonews.jp/image/article/size1/3/2/9/a/329aba327c18353cbf491c9c3e14290f_1.jpg",
-      "description": "東大寺（奈良市）の復興に尽力した僧・重源と臨済宗の開祖・栄西（岡山市出身）の業績をたどる企画展が、岡山シティミュージアム（北区駅元町）...",
-      "search_query": "特別展 (寺 OR 仏)",
-      "ai": {
-        "score": 44,
-        "category": "展覧会",
-        "duplicate": true,
-        "reason": "同じ企画展の重複記事のため減点",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2027-01-01T11:14:53+09:00",
-        "score_version": 12
-      }
-    },
-    {
-      "id": "fb76e6012e23",
-      "title": "一年のけがれ、人形に託して　遊佐・鳥海山大物忌神社で大祓式 - ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/yamagata/region/yamagata-20270101090350?fm=latestnews",
-      "source": "google_news",
-      "header": "【仏像速報】",
-      "hashtags": "#仏像 #仏像ニュース",
-      "fetched_at": "2027-01-01T11:12:07.955330+09:00",
-      "published_at": "2027-01-01T09:03:00+09:00",
-      "image_url": "https://img.topics.smt.news.goo.ne.jp/picture/yamagata/m_yamagata-20270101090350.jpg",
-      "description": "一年の最後に心身を清める「大祓（おおはらい）式」が31日、遊佐町の鳥海山大物忌（おおものいみ）神社（…",
-      "search_query": "(弥勒菩薩 OR 孔雀明王 OR 観音)",
-      "ai": {
-        "score": 30,
-        "category": "寺院の行事",
-        "duplicate": false,
-        "reason": "神社の大祓式の事後報告で終了済み",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "own_topic": "対象外",
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2027-01-01T11:14:53+09:00",
-        "score_version": 12
       }
     },
     {
@@ -28775,37 +28804,6 @@
         "category": "寺院の行事",
         "duplicate": false,
         "reason": "五大力さんの申込案内。仏像に触れず優先度低い",
-        "event": {
-          "event_name": "",
-          "place": "",
-          "start_date": "",
-          "end_date": ""
-        },
-        "buddha_designation": false,
-        "buddha_main": false,
-        "freshness": "durable",
-        "model": "claude-sonnet-5-5",
-        "scored_at": "2026-12-01T12:15:58+09:00",
-        "score_version": 10
-      }
-    },
-    {
-      "id": "6797eec07d00",
-      "title": "東大寺｜(12/1)干支絵馬・土鈴販売開始のお知らせ",
-      "url": "https://www.todaiji.or.jp/news-261201-2/",
-      "source": "official_site",
-      "site_kind": "temple",
-      "header": "【仏像速報】",
-      "hashtags": "",
-      "fetched_at": "2026-12-01T12:12:29+09:00",
-      "published_at": "2026-12-01T12:12:29+09:00",
-      "image_url": "https://www.todaiji.or.jp/wp-content/uploads/2022/05/daibutsuden00.jpg",
-      "description": "干支の土鈴と絵馬の販売を開始いたしました。大仏殿霊名所・大仏殿授与所・二月堂受納所の他、オンラインショップにて",
-      "ai": {
-        "score": 8,
-        "category": "無関係",
-        "duplicate": false,
-        "reason": "干支絵馬・土鈴の販売案内。グッズで仏像無関係",
         "event": {
           "event_name": "",
           "place": "",
