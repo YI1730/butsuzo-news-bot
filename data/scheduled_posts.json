@@ -208,5 +208,17 @@
     "use_media_upload": false,
     "enabled": true,
     "until": "2026-12-31"
+  },
+  {
+    "id": "butsulog-94",
+    "label": "仏ログ（1回だけ）",
+    "weekdays": [
+      "*"
+    ],
+    "time": "23:00",
+    "text": "【仏ログ】頭の上に、牛がいる。堺・中仙寺の牛頭天王像は憤怒の顔で、背中側にも二つの面をもつ。疫病や怨霊を鎮める荒ぶる神のはずなのに、どことなく温かい。藤原期の作ということも一因だろうか。",
+    "image_url": "https://butsuzolink.com/wp-content/uploads/2027/01/butsulog-94.jpg",
+    "use_media_upload": true,
+    "enabled": false
   }
 ]
